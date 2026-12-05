@@ -58,16 +58,20 @@ def main():
              "[Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) "
              "· [Downloadable releases](https://github.com/aryk555/EbayBench/releases)", ""]
     for stage in ("deadline","stage20"):
-        full = runs / "original-five" / stage
-        if (full / "results.json").is_file():
-            size = "345" if stage=="deadline" else "60"
-            lines.extend([f"**[All seven models on the same {size} offers]({(full/'README.md').relative_to(ROOT)})** "
-                          f"· [Two-page report]({(full/'report.pdf').relative_to(ROOT)}) "
-                          f"· [Graph]({(full/'accuracy.png').relative_to(ROOT)})", ""])
+        reports = runs / "original-five"
+        results = reports / stage / "results.json"
+        if not results.is_file():
+            checkpoints = (reports / "checkpoints").glob(f"{stage}-*-models/results.json")
+            results = max(checkpoints, key=lambda p: int(p.parent.name.split("-")[-2]), default=None)
+        if results:
+            cohort = json.loads(results.read_text())
+            folder = results.parent.relative_to(ROOT)
+            lines.extend([f"**[{len(cohort['models'])} models on the same {cohort['offers']} offers]({folder}/README.md)** "
+                          f"· [Two-page report]({folder}/report.pdf) · [Graph]({folder}/accuracy.png)", ""])
     panels = [
         ("direct", "Direct answers with an 8,192-token allowance",
          "DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. "
-         "Astra and Luna reuse their original Codex calls on the same small cohort."),
+         "The Astra and Luna rows reuse the original isolated Codex predictions for those offers."),
         ("reasoning", "Fallback with default reasoning and a 16,384-token allowance",
          "This panel requires all four Modal models to qualify on the same fallback setting. "
          "Any Codex rows reuse the original isolated calls."),
@@ -108,7 +112,8 @@ def main():
                 lines.extend(panel_rows((standalone / 'results' / profile).glob('*_results'), profile,
                                         standalone.relative_to(ROOT)))
                 for file in sorted((standalone/'history-length/results'/profile/'glm').glob('*/README.md')):
-                    lines.extend([f"[History length, {file.parent.name.replace('-', ' ')}]({file.relative_to(ROOT)})", ""])
+                    length = json.loads((file.parent / "results.json").read_text())
+                    lines.extend([f"[GLM history length, {length['offers']} offers from {length['sellers']} sellers]({file.relative_to(ROOT)})", ""])
         else:
             lines.extend(["Awaiting development qualification.", ""])
 
@@ -126,6 +131,11 @@ def main():
             page = lengths / "results/direct" / provider / f"{sellers}-sellers/README.md"
             if page.is_file():
                 lines.append(f"- [{provider}, {3*sellers} paired offers]({page.relative_to(ROOT)})")
+        if sellers == 67:
+            claude = runs / "claude/history-length"
+            if (claude / "results.json").is_file():
+                length = json.loads((claude / "results.json").read_text())
+                lines.append(f"- [Claude Opus 5.5, five versus ten examples on {length['offers']} paired offers]({claude.relative_to(ROOT)}/README.md)")
     lines.extend(["", "## Claude on the original 345 offers", ""])
     for stage in ("deadline","stage20"):
         folder = runs / "claude/results" / stage

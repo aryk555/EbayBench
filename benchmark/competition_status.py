@@ -46,7 +46,7 @@ def make():
             a=m["arms"];g=m["paired"]["own5_minus_matched5"]
             lines.append(f"- {NAMES[model]}: {a['own5']['correct']} real / {a['matched5']['correct']} similar / {a['none']['correct']} no history; real minus similar {g['difference_pp']:+.1f} points.")
         lines+=["","[Full timed report, intervals and two examples](runs/deadline/timed750/results/README.md)",""]
-    lines+=["## Collection status","","Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.",""]
+    lines+=["## Collection status","","The 345-offer table above lists models with scored results across all three conditions. Each complete model contributes 1,035 predictions. The following receipts track the Codex and Claude runs.",""]
     for model,v in read(RUNS/"deadline/collection_status.json")["predictions"]["bounded115"]["received"].items():
         lines.append(f"- {NAMES[model]}: {v:,}/1,035 recorded.")
     ledger=RUNS/"claude/usage.json"
@@ -65,12 +65,29 @@ def make():
         else:
             f=base/f"test/direct/{model}/expanded/progress.json"
             if f.is_file():lines.append(f"- {model}: {read(f)['receipts']:,}/9,204 recorded.")
-    lines+=["","## Additional history-length experiment","","A fixed subset of 201 offers from 67 sellers supported all four history lengths. The same comparison seller was used at each length. All 4,824 predictions from the three direct-answer models were valid.","",
+    lines+=["","## Additional history-length experiment","","The table counts correct predictions using the real seller’s history on the same 201 offers from 67 sellers. Each offer kept the same comparison seller at every tested length. DeepSeek, Qwen and Kimi returned 4,824 valid predictions across four lengths and both history conditions.","",
             "| Model | 5 examples | 10 examples | 15 examples | 20 examples |","|---|---:|---:|---:|---:|"]
     for model in ("deepseek","qwen","kimi"):
         v=read(base/f"history-length/results/direct/{model}/67-sellers/results.json")
-        lines.append("| "+model+" | "+" | ".join(f"{v['lengths'][str(i)]['own']['correct']}/201" for i in (5,10,15,20))+" |")
-    lines+=["","Ten scored highest for all three models on this selected group. The similar-seller histories also became more informative. The primary benchmark keeps five examples.","",
+        lines.append("| "+NAMES[v['model']]+" | "+" | ".join(f"{v['lengths'][str(i)]['own']['correct']}/{v['offers']}" for i in (5,10,15,20))+" |")
+    claude = RUNS / "claude/history-length/results.json"
+    if claude.is_file():
+        v = read(claude)
+        lines.append(f"| [Claude Opus 5.5]({claude.parent.relative_to(ROOT)}/README.md) | "
+                     f"{v['correct']['own5']}/{v['offers']} | {v['correct']['own10']}/{v['offers']} | — | — |")
+        change = v['comparisons']['change_in_seller_specific_gain']
+        lo, hi = change['bootstrap_95_pp']
+        lines.extend(["", f"Claude tested five and ten examples. Its advantage over similar-seller history changed by "
+                      f"{change['difference_pp']:+.1f} percentage points (95% seller interval {lo:+.1f} to {hi:+.1f})."])
+    lines+=["","Ten scored highest for DeepSeek, Qwen and Kimi on this group. The primary benchmark keeps five examples."]
+    glm = base / "standalone-glm"
+    for result in sorted((glm / "history-length/results").glob("*/glm/*/results.json")):
+        v = read(result)
+        scores = ", ".join(f"{v['lengths'][str(i)]['own']['correct']}/{v['offers']}" for i in (5,10,15,20))
+        lines.extend(["", f"On a separate history-length comparison of {v['offers']} offers from {v['sellers']} sellers, "
+                      f"GLM scored {scores} at 5, 10, 15 and 20 examples, respectively. "
+                      f"[GLM report]({result.parent.relative_to(ROOT)}/README.md)."])
+    lines+=["",
         "[Length report](runs/format-repair/history-length/summary/67-sellers/report.pdf) · [Sampling and data restrictions](docs/available-run.md) · [Research assessment and track fit](docs/research-brief.md) · [All scored cohorts](RESULTS.md) · [Reproducible releases](https://github.com/aryk555/EbayBench/releases)",""]
     (ROOT/"RUN_STATUS.md").write_text("\n".join(lines))
 

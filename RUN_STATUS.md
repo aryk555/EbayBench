@@ -1,4 +1,4 @@
-# EbayBench progress · December 05, 04:51 PM Eastern
+# EbayBench progress · December 05, 04:50 PM Eastern
 
 Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
@@ -51,7 +51,7 @@ This secondary roster was frozen during collection using the original dispatch o
 
 ## Collection status
 
-Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.
+The 345-offer table above lists models with scored results across all three conditions. Each complete model contributes 1,035 predictions. The following receipts track the Codex and Claude runs.
 
 - Astra: 1,035/1,035 recorded.
 - Luna: 1,035/1,035 recorded.
@@ -68,14 +68,19 @@ The larger frozen sample adds 2,934 offers from 978 different sellers. Per model
 
 ## Additional history-length experiment
 
-A fixed subset of 201 offers from 67 sellers supported all four history lengths. The same comparison seller was used at each length. All 4,824 predictions from the three direct-answer models were valid.
+The table counts correct predictions using the real seller’s history on the same 201 offers from 67 sellers. Each offer kept the same comparison seller at every tested length. DeepSeek, Qwen and Kimi returned 4,824 valid predictions across four lengths and both history conditions.
 
 | Model | 5 examples | 10 examples | 15 examples | 20 examples |
 |---|---:|---:|---:|---:|
-| deepseek | 148/201 | 170/201 | 168/201 | 169/201 |
-| qwen | 157/201 | 174/201 | 168/201 | 169/201 |
-| kimi | 155/201 | 173/201 | 170/201 | 172/201 |
+| DeepSeek Flash | 148/201 | 170/201 | 168/201 | 169/201 |
+| Qwen 3.8 | 157/201 | 174/201 | 168/201 | 169/201 |
+| Kimi K3.1 Pro | 155/201 | 173/201 | 170/201 | 172/201 |
+| [Claude Opus 5.5](runs/claude/history-length/README.md) | 160/201 | 174/201 | — | — |
 
-Ten scored highest for all three models on this selected group. The similar-seller histories also became more informative. The primary benchmark keeps five examples.
+Claude tested five and ten examples. Its advantage over similar-seller history changed by +1.5 percentage points (95% seller interval -4.0 to +7.0).
+
+Ten scored highest for DeepSeek, Qwen and Kimi on this group. The primary benchmark keeps five examples.
+
+On a separate history-length comparison of 30 offers from 10 sellers, GLM scored 24/30, 26/30, 27/30, 27/30 at 5, 10, 15 and 20 examples, respectively. [GLM report](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md).
 
 [Length report](runs/format-repair/history-length/summary/67-sellers/report.pdf) · [Sampling and data restrictions](docs/available-run.md) · [Research assessment and track fit](docs/research-brief.md) · [All scored cohorts](RESULTS.md) · [Reproducible releases](https://github.com/aryk555/EbayBench/releases)

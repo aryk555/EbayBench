@@ -4,11 +4,13 @@ Each submitted decision is compared with the historical seller's actual manual r
 
 [Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
 
-**[All seven models on the same 60 offers](runs/original-five/stage20/README.md)** · [Two-page report](runs/original-five/stage20/report.pdf) · [Graph](runs/original-five/stage20/accuracy.png)
+**[6 models on the same 345 offers](runs/original-five/checkpoints/deadline-6-models/README.md)** · [Two-page report](runs/original-five/checkpoints/deadline-6-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-6-models/accuracy.png)
+
+**[7 models on the same 60 offers](runs/original-five/stage20/README.md)** · [Two-page report](runs/original-five/stage20/report.pdf) · [Graph](runs/original-five/stage20/accuracy.png)
 
 ## Direct answers with an 8,192-token allowance
 
-DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. Astra and Luna reuse their original Codex calls on the same small cohort.
+DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. The Astra and Luna rows reuse the original isolated Codex predictions for those offers.
 
 [Five-model brief](runs/format-repair/final/report.pdf) · [Change from the original format](runs/format-repair/comparison/direct/README.md)
 
@@ -64,7 +66,7 @@ Selected setting: direct32768. [Development replay](runs/format-repair/standalon
 |---:|---|---:|---:|---:|
 | 60 | [GLM 5.3 Flash](runs/format-repair/standalone-glm/results/direct32768/glm_stage20_results/README.md) | 46 / 35 / 12 | 58 / 59 / 58 | +18.3 pp (-1.7 to +38.3) |
 
-[History length, 10 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md)
+[GLM history length, 30 offers from 10 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md)
 
 ## How many examples help?
 
@@ -74,6 +76,7 @@ The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions fro
 - [deepseek, 201 paired offers](runs/format-repair/history-length/results/direct/deepseek/67-sellers/README.md)
 - [qwen, 201 paired offers](runs/format-repair/history-length/results/direct/qwen/67-sellers/README.md)
 - [kimi, 201 paired offers](runs/format-repair/history-length/results/direct/kimi/67-sellers/README.md)
+- [Claude Opus 5.5, five versus ten examples on 201 paired offers](runs/claude/history-length/README.md)
 - [30 offers, comparison graph](runs/format-repair/history-length/summary/10-sellers/report.pdf)
 - [deepseek, 30 paired offers](runs/format-repair/history-length/results/direct/deepseek/10-sellers/README.md)
 - [qwen, 30 paired offers](runs/format-repair/history-length/results/direct/qwen/10-sellers/README.md)
