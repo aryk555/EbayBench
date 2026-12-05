@@ -32,12 +32,13 @@ EXTENDED_PANELS = {
 }
 
 
-def sources(root, family, model, stage):
+def sources(root, family, model, stage, repair_profile=None):
     provider = PROVIDERS[model]
     if provider in ('astra', 'luna'):
         path = root / 'runs' / family / 'models' / model / 'predictions.jsonl'
         return [path] if path.exists() else []
-    base = root / 'runs/hosted' / provider / family
+    base = (root / 'runs/format-repair/test' / repair_profile / provider / family
+            if repair_profile else root / 'runs/hosted' / provider / family)
     names = {'stage20': ['stage20-*'], 'deadline': ['stage20-*', 'extension95-*'],
              'expanded': ['expanded-*']}[stage]
     return sorted(p for name in names for p in base.glob(name + '/predictions.jsonl'))
@@ -75,7 +76,7 @@ def counts_only(files, assignments, selected):
     return counts
 
 
-def verify_source(model, path, batches, cap):
+def verify_source(model, path, batches, cap, output_mode=None):
     provider = PROVIDERS[model]
     if provider in ('astra', 'luna'):
         return {'interface': 'Codex isolated respondent', 'reasoning_effort': 'low'}
@@ -92,7 +93,7 @@ def verify_source(model, path, batches, cap):
         analysis.require((model, endpoint) == hosted.EXTRA_MODELS[provider], 'Model deployment changed.')
     analysis.require(folder.name in batches, 'Unregistered inference shard.')
     batch = batches[folder.name]
-    analysis.require(hosted.recorded(folder, batch, model, endpoint, cap) == len(batch),
+    analysis.require(hosted.recorded(folder, batch, model, endpoint, cap, output_mode) == len(batch),
                      f'Incomplete or relocated shard {folder.name}.')
     return {'interface': 'Modal chat completions', 'endpoint': endpoint,
             'settings_sha256': analysis.digest(settings_file)}
@@ -115,7 +116,7 @@ def check_http_receipt(rec, settings, prompt):
                      'Projected reply, validity or model ID disagrees with the original provider envelope.')
 
 
-def seal(root, study, plan, stage, files, selected, output, cap=1024):
+def seal(root, study, plan, stage, files, selected, output, cap=1024, output_mode=None):
     """Snapshot only the selected raw replies and verify the recorded inference provenance."""
     family, _, batch_list = hosted.get_lanes(stage)
     batches = dict(batch_list)
@@ -137,7 +138,7 @@ def seal(root, study, plan, stage, files, selected, output, cap=1024):
         seen = set()
         with target.open('xb') as dest:
             for path in files[model]:
-                proof = verify_source(model, path, batches, cap)
+                proof = verify_source(model, path, batches, cap, output_mode)
                 if 'endpoint' in proof:
                     endpoints.add(proof['endpoint'])
                     settings=json.loads((path.parent/'settings.json').read_text())
@@ -181,9 +182,9 @@ def seal(root, study, plan, stage, files, selected, output, cap=1024):
     return sources_manifest, specs
 
 
-def grade(stage, check=False, root=ROOT, provider=None, extended=False):
+def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=False):
     family, planname, resultname = STAGES[stage]
-    if extended:
+    if extended or repair:
         planname, resultname = EXTENDED_PANELS[stage]
     study = root / 'runs' / family
     planfile, final = study / planname, study / resultname
@@ -194,8 +195,19 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False):
                          'Unsupported projected model.')
         plan=dict(plan,models=ids,primary_model=ids[0])
         final=study/(provider+'_'+stage+'_results')
+    repair_profile, mode, cap = None, None, 1024
+    if repair:
+        import format_lane
+        repair_profile = format_lane.selected()
+        if not repair_profile:
+            print(packed(dict(cohort=stage, state='awaiting_common_format_qualification')))
+            return False
+        mode, cap = format_lane.OPTIONS[repair_profile]
+        final = root / 'runs/format-repair' / 'results' / repair_profile / final.name
+        if not check:
+            final.parent.mkdir(parents=True, exist_ok=True)
     assignments, expected = selected_ids(study, plan)
-    files = {model: sources(root, family, model, stage) for model in plan['models']}
+    files = {model: sources(root, family, model, stage, repair_profile) for model in plan['models']}
     totals = counts_only(files, assignments, expected)
     opened = all(n == len(expected) for n in totals.values())
     status = dict(cohort=stage, requests_per_model=len(expected), received=totals,
@@ -211,7 +223,7 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False):
         # A later invocation replays the source receipts, including native HTTP
         # envelope extraction, before confirming an existing publication.
         with TemporaryDirectory() as folder:
-            source_proof,_=seal(root,study,plan,stage,files,expected,Path(folder))
+            source_proof,_=seal(root,study,plan,stage,files,expected,Path(folder),cap,mode)
         analysis.require(source_proof==proof['models'],'Published source snapshots or model settings changed.')
         status.update(state='already_published', output=str(final.relative_to(root)))
         print(packed(status))
@@ -221,7 +233,7 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False):
     from hosted_diagnostics import produce, appendix, landing_page
     with TemporaryDirectory(dir=study) as folder:
         temp = Path(folder)
-        proof, logs = seal(root, study, plan, stage, files, expected, temp)
+        proof, logs = seal(root, study, plan, stage, files, expected, temp, cap, mode)
         scored = temp / 'scored'
         score_plan=planfile
         if provider:
@@ -235,8 +247,16 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False):
         diagnostics=produce(scored, json.loads((scored/'results.json').read_text()), files)
         with (scored/'report.md').open('a') as report:
             report.write(appendix(diagnostics))
-        (scored/'README.md').write_text(landing_page(json.loads((scored/'results.json').read_text()),diagnostics))
-        publish(scored, stage, diagnostics)
+        landing=landing_page(json.loads((scored/'results.json').read_text()),diagnostics)
+        explanation=None
+        if repair:
+            explanation=(f"Development-qualified Modal setting: {repair_profile}, {cap:,} total output tokens, "
+                         "enforced JSON schema. Any included Codex results reuse the original isolated calls.")
+            landing=explanation+"\n\n"+landing.replace('a 1,024-token generation cap',f'a {cap:,}-token generation cap')
+            with (scored/'report.md').open('a') as report:
+                report.write("\n## Corrected serving configuration\n\n"+explanation+"\n")
+        (scored/'README.md').write_text(landing)
+        publish(scored, stage, diagnostics, configuration=explanation)
         checks = {p.relative_to(scored).as_posix(): analysis.digest(p) for p in sorted(scored.rglob('*')) if p.is_file()}
         analysis.write_json(scored/'source_proof.json', dict(scoring_plan_sha256=analysis.digest(planfile),
                                                             cohort=stage, models=proof, outputs_sha256=checks))
@@ -251,10 +271,11 @@ if __name__ == '__main__':
     ap.add_argument('stage', choices=[*STAGES, 'all'])
     ap.add_argument('--provider',choices=('deepseek','qwen',*hosted.EXTRA_MODELS),help='Grade one open model on the identical frozen cohort.')
     ap.add_argument('--extended',action='store_true',help='Use the separately frozen panel including Kimi and GLM.')
+    ap.add_argument('--repair',action='store_true',help='Grade the separate development-qualified responses.')
     ap.add_argument('--check',action='store_true', help='Only count receipt IDs and verify prompt hashes. Never grade.')
     ap.add_argument('--require-complete',action='store_true',help='Exit 3 if any requested cohort is outstanding.')
     args=ap.parse_args()
     stages=list(STAGES) if args.stage=='all' else [args.stage]
-    outcomes=[grade(stage,args.check,provider=args.provider,extended=args.extended) for stage in stages]
+    outcomes=[grade(stage,args.check,provider=args.provider,extended=args.extended,repair=args.repair) for stage in stages]
     if args.require_complete and not all(outcomes):
         raise SystemExit(3)
