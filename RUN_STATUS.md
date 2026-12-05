@@ -1,4 +1,4 @@
-# EbayBench progress · December 05, 04:07 PM Eastern
+# EbayBench progress · December 05, 04:09 PM Eastern
 
 Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
@@ -9,10 +9,11 @@ Can an AI learn how one particular seller responds to offers? The answer key is 
 | DeepSeek Flash | 245/345 | 191/345 | 71/345 | +15.7 pp (+8.7, +22.9) | +50.4 pp | 86 / 32 | 1035/1035 |
 | Qwen 3.8 | 259/345 | 193/345 | 66/345 | +19.1 pp (+12.2, +26.1) | +55.9 pp | 98 / 32 | 1035/1035 |
 | Kimi K3.1 Pro | 252/345 | 206/345 | 90/345 | +13.3 pp (+6.1, +20.6) | +47.0 pp | 83 / 37 | 1035/1035 |
+| Claude Opus 5.5 | 267/345 | 207/345 | 112/345 | +17.4 pp (+10.4, +24.1) | +44.9 pp | 88 / 28 | 1035/1035 |
 
 Human decisions: 264 accepts, 20 declines, 61 counters. Counts show correct actions. Interval estimates resample whole sellers.
 
-[Two-page report](runs/original-five/checkpoints/deadline-3-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-3-models/accuracy.png) · [All action-specific and price results](runs/original-five/checkpoints/deadline-3-models/results.json)
+[Two-page report](runs/original-five/checkpoints/deadline-4-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-4-models/accuracy.png) · [All action-specific and price results](runs/original-five/checkpoints/deadline-4-models/results.json)
 
 ## 60 identical offers from 20 sellers
 
@@ -34,18 +35,18 @@ Human decisions: 49 accepts, 3 declines, 8 counters. Counts show correct actions
 
 Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.
 
-- Astra: 728/1,035 recorded.
-- Luna: 727/1,035 recorded.
-- Claude Opus 5.5: 960/1,035 recorded. Settled Claude API use including development: USD 2.92.
+- Astra: 745/1,035 recorded.
+- Luna: 743/1,035 recorded.
+- Claude Opus 5.5: 1,035/1,035 recorded. Settled Claude API use including development: USD 3.13.
 - GLM uses its separately qualified 32,768-token serving configuration. [Raw development qualification](runs/format-repair/standalone-glm/qualification.json).
 
 ## Disjoint replication
 
 The larger frozen sample adds 2,934 offers from 978 different sellers. Per model, 8,802 calls cover the three primary conditions and 402 additional calls cover a twenty-example subset.
 
-- deepseek: 7,800/9,204 recorded.
-- qwen: 7,800/9,204 recorded.
-- kimi: 6,900/9,204 recorded.
+- deepseek: 3,300/9,204 recorded.
+- qwen: 8,700/9,204 recorded.
+- kimi: 7,800/9,204 recorded.
 
 ## Additional history-length experiment
 
