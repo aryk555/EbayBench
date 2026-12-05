@@ -48,7 +48,9 @@ The Modal endpoints shared a 1,024-token generation budget. Invalid final replie
 
 GLM has an independent development gate and uses its own serving configuration. [Registered addendum](runs/format-repair/standalone-glm/plan.json)
 
-Awaiting development qualification.
+Selected setting: direct32768. [Development replay](runs/format-repair/standalone-glm/qualification.json)
+
+Awaiting completed, verified predictions.
 
 ## How many examples help?
 
@@ -56,6 +58,7 @@ The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions fro
 
 - [qwen, 201 paired offers](runs/format-repair/history-length/results/direct/qwen/67-sellers/README.md)
 - [kimi, 201 paired offers](runs/format-repair/history-length/results/direct/kimi/67-sellers/README.md)
+- [30 offers, comparison graph](runs/format-repair/history-length/summary/10-sellers/report.pdf)
 - [deepseek, 30 paired offers](runs/format-repair/history-length/results/direct/deepseek/10-sellers/README.md)
 - [qwen, 30 paired offers](runs/format-repair/history-length/results/direct/qwen/10-sellers/README.md)
 - [kimi, 30 paired offers](runs/format-repair/history-length/results/direct/kimi/10-sellers/README.md)
