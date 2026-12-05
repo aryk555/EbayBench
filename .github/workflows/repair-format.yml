@@ -35,7 +35,8 @@ jobs:
         run: python3 -u benchmark/format_lane.py dev --provider "$MODEL" --profile direct
       - name: Publish development probes and validity counts
         if: always()
-        env: {MODEL: ${{ matrix.model }}}
+        env:
+          MODEL: ${{ matrix.model }}
         run: bash benchmark/publish_format.sh "dev/direct/$MODEL"
   fallback:
     needs: direct
