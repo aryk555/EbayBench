@@ -34,6 +34,9 @@ def make():
         mix=d["actual_counts"]
         lines.extend(["",f"Human decisions: {mix.get('accept',0)} accepts, {mix.get('decline',0)} declines, {mix.get('counter',0)} counters. Counts show correct actions. Interval estimates resample whole sellers.", "",
                       f"[Two-page report]({path}/report.pdf) · [Graph]({path}/accuracy.png) · [All action-specific and price results]({path}/results.json)",""])
+    if (RUNS/"claude/results/deadline/audit.json").is_file():
+        lines+=["## Descriptive comparison requested after scoring","",
+                "The human sellers accepted 264 of 345 offers (76.5%). Always accepting would get those 264 right. Claude with genuine history got 267 right: it correctly identified 48 declines or counters while missing 45 accepts. Its net edge is three offers, +0.9 points (95% whole-seller interval −5.2 to +7.2). Qwen got 259, Kimi 252, and DeepSeek 245. The evidence is stronger for learning this seller relative to another seller than for improving total accuracy over always accepting.",""]
     timed=RUNS/"deadline/timed750/results/results.json"
     if timed.is_file():
         t=read(timed);models=t["models"]
