@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "provider": "modal",
+  "utc": "2026-12-05T21:57:14.916756+00:00",
+  "planned": 60,
+  "terminal": 60,
+  "valid": 38,
+  "invalid": 22,
+  "pending": 0,
+  "session_terminal_per_minute": 78.85,
+  "remaining_minutes_at_session_rate": 0.0
+}

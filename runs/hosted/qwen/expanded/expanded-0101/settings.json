@@ -1,0 +1,14 @@
+{
+  "provider": "modal",
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+  "api": "chat",
+  "temperature": 0.0,
+  "effort": null,
+  "json_object": false,
+  "max_output_tokens": 1024,
+  "request_count": 60,
+  "prompt_set_sha256": "777f8d6f073fb1195bccc354f77f7fcb10c5f1b09a54211da4636f885b0585e5",
+  "response_validation": "first provider response, strict JSON; invalid recorded as incorrect",
+  "max_attempts_per_invocation": 3
+}

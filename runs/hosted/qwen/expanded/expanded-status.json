@@ -1,0 +1,16 @@
+{
+  "cohort": "expanded",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+  "frame_sha256": "fbf793ac1208adceb651e8131e9ff0cee5bd6227c902627b140bd3378923780c",
+  "github_run_attempt": "1",
+  "github_run_id": "47562447943",
+  "github_sha": "9b2cd2f7f76a7518133c3c60499fb6d39cc1e9c0",
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "outstanding": 0,
+  "phase": "complete",
+  "planned": 9204,
+  "shards": 154,
+  "task": "qwen",
+  "terminal": 9204,
+  "utc": "2026-12-05T22:00:54.556887+00:00"
+}
