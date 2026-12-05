@@ -57,6 +57,13 @@ def main():
              "A missing entry means a registered cohort has yet to be scored.", "",
              "[Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) "
              "· [Downloadable releases](https://github.com/aryk555/EbayBench/releases)", ""]
+    for stage in ("deadline","stage20"):
+        full = runs / "original-five" / stage
+        if (full / "results.json").is_file():
+            size = "345" if stage=="deadline" else "60"
+            lines.extend([f"**[All seven models on the same {size} offers]({(full/'README.md').relative_to(ROOT)})** "
+                          f"· [Two-page report]({(full/'report.pdf').relative_to(ROOT)}) "
+                          f"· [Graph]({(full/'accuracy.png').relative_to(ROOT)})", ""])
     panels = [
         ("direct", "Direct answers with an 8,192-token allowance",
          "DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. "
