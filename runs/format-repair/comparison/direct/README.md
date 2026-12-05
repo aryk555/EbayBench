@@ -22,5 +22,8 @@ The original 1,024-token run and the corrected 8,192-token direct run used the s
 | 345 | moonshotai/Kimi-K3.1-Pro | own5 | 250/345 → 345/345 | 212/345 → 252/345 | +11.6 (+7.5 to +15.9) |
 | 345 | moonshotai/Kimi-K3.1-Pro | matched5 | 237/345 → 345/345 | 175/345 → 206/345 | +9.0 (+5.5 to +12.8) |
 | 345 | moonshotai/Kimi-K3.1-Pro | none | 249/345 → 345/345 | 65/345 → 90/345 | +7.2 (+3.8 to +11.0) |
+| 2,934 | moonshotai/Kimi-K3.1-Pro | own5 | 2115/2934 → 2934/2934 | 1710/2934 → 2143/2934 | +14.8 (+13.1 to +16.4) |
+| 2,934 | moonshotai/Kimi-K3.1-Pro | matched5 | 2083/2934 → 2934/2934 | 1472/2934 → 1813/2934 | +11.6 (+10.2 to +13.1) |
+| 2,934 | moonshotai/Kimi-K3.1-Pro | none | 1951/2934 → 2934/2934 | 609/2934 → 912/2934 | +10.3 (+9.0 to +11.7) |
 
 The JSON includes the change in the real-minus-similar advantage and the number of previously invalid answers that became correct. Invalid first responses count as incorrect in both configurations.

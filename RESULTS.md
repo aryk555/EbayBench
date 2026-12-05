@@ -38,6 +38,7 @@ The Modal endpoints shared a 1,024-token generation budget. Invalid final replie
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
+| 2,934 | [Kimi K3.1 Pro](runs/expanded/kimi_expanded_results/README.md) | 1710 / 1472 / 609 | 2115 / 2083 / 1951 | +8.1 pp (+5.8 to +10.5) |
 | 345 | [DeepSeek Flash](runs/deadline/deepseek_deadline_results/README.md) | 210 / 164 / 26 | 240 / 215 / 107 | +13.3 pp (+6.7 to +20.0) |
 | 345 | [Qwen 3.8](runs/deadline/qwen_deadline_results/README.md) | 199 / 155 / 21 | 226 / 197 / 135 | +12.8 pp (+5.8 to +19.7) |
 | 345 | [Kimi K3.1 Pro](runs/deadline/kimi_deadline_results/README.md) | 212 / 175 / 65 | 250 / 237 / 249 | +10.7 pp (+3.5 to +18.0) |

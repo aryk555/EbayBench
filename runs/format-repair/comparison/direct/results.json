@@ -460,5 +460,82 @@
       "original": "deadline/kimi_deadline_results/source_proof.json",
       "corrected": "format-repair/results/direct/kimi_deadline_results/source_proof.json"
     }
+  },
+  "expanded/kimi": {
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "sellers": 978,
+    "arms": {
+      "own5": {
+        "offers": 2934,
+        "original_correct": 1710,
+        "corrected_correct": 2143,
+        "original_valid": 2115,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 447,
+        "original_correct_now_invalid": 0,
+        "common_valid": 2115,
+        "delta": {
+          "difference_pp": 14.758009543285617,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            13.087934560327199,
+            16.394001363326517
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 2934,
+        "original_correct": 1472,
+        "corrected_correct": 1813,
+        "original_valid": 2083,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 353,
+        "original_correct_now_invalid": 0,
+        "common_valid": 2083,
+        "delta": {
+          "difference_pp": 11.622358554873893,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            10.190865712338105,
+            13.087934560327199
+          ]
+        }
+      },
+      "none": {
+        "offers": 2934,
+        "original_correct": 609,
+        "corrected_correct": 912,
+        "original_valid": 1951,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 281,
+        "original_correct_now_invalid": 0,
+        "common_valid": 1951,
+        "delta": {
+          "difference_pp": 10.32719836400818,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            9.032038173142467,
+            11.69052488070893
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 3.1356509884117245,
+      "offers": 2934,
+      "sellers": 978,
+      "bootstrap_95_pp": [
+        1.1929107021131562,
+        5.045160190865638
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "expanded/kimi_expanded_results/source_proof.json",
+      "corrected": "format-repair/results/direct/kimi_expanded_results/source_proof.json"
+    }
   }
 }
