@@ -1853,6 +1853,17 @@
       "reserve_micro_usd": 617328,
       "returned": 10,
       "shard": "test/extension95-0014/part-0"
+    },
+    {
+      "request_ids": [
+        "ff4082d2a771c20ba74c3250",
+        "ff65854bd5f0d1da95fde497",
+        "ff8a3dc0a1ee9b302d561885",
+        "ffd3d31a0e63463a9ff4d092",
+        "ffd7c0ac17c1715f6d24322e"
+      ],
+      "reserve_micro_usd": 305720,
+      "shard": "test/extension95-0014/part-1"
     }
   ],
   "development_micro_usd": 250460
