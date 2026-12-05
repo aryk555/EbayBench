@@ -146,8 +146,10 @@ def render(folder, d):
 
 
 def main():
+    completed = {}
     for stage in ("stage20","deadline"):
         data=take(stage)
+        completed[stage]=data
         if data is None: continue
         count=len(data["models"])
         folder=hosted.RUNS/"original-five"
@@ -162,6 +164,10 @@ def main():
             "[Two-page report](report.pdf) · [Accuracy graph](accuracy.png) · "
             "[Full numerics and pairwise comparisons](results.json)\n\n"
             "## Verifiable sources\n\n"+sources+"\n")
+
+    if (Path(__file__).parent/"hackathon_brief.py").is_file():
+        from hackathon_brief import build
+        build(completed.get("deadline"),completed.get("stage20"))
 
 
 if __name__=="__main__":
