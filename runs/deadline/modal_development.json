@@ -1,0 +1,13 @@
+{
+  "split": "development",
+  "scored": false,
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "request": "020f2dd05c7c095974b15a2a",
+  "prompt_sha256": "15f27d4fb152f2883467cd1fed9a0ccfec8ddaa365dc68249fc0430320fda6e8",
+  "interface": "Modal Endpoint Testing, one user message",
+  "temperature": 0,
+  "max_tokens": 1024,
+  "stream": false,
+  "observed_date_utc": "2026-12-05",
+  "raw": "{\"action\":\"accept\",\"counter_price\":null}"
+}
