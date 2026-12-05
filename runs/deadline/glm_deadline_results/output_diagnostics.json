@@ -1,0 +1,73 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "zai-org/GLM-5.3-Flash": {
+      "arms": {
+        "matched5": {
+          "n": 345,
+          "valid": 298,
+          "invalid": 47,
+          "finish_reasons": {
+            "stop": 299,
+            "length": 46
+          },
+          "invalid_finish_reasons": {
+            "length": 46,
+            "stop": 1
+          }
+        },
+        "none": {
+          "n": 345,
+          "valid": 313,
+          "invalid": 32,
+          "finish_reasons": {
+            "stop": 313,
+            "length": 32
+          },
+          "invalid_finish_reasons": {
+            "length": 32
+          }
+        },
+        "own5": {
+          "n": 345,
+          "valid": 308,
+          "invalid": 37,
+          "finish_reasons": {
+            "length": 30,
+            "stop": 315
+          },
+          "invalid_finish_reasons": {
+            "length": 30,
+            "stop": 7
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 268,
+          "correct_left": 209,
+          "correct_right": 167,
+          "sellers_with_valid_pairs": 111,
+          "difference_pp": 15.671641791044776,
+          "bootstrap_95_pp": [
+            8.424908424908425,
+            22.98398683722654
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 278,
+          "correct_left": 214,
+          "correct_right": 71,
+          "sellers_with_valid_pairs": 113,
+          "difference_pp": 51.43884892086331,
+          "bootstrap_95_pp": [
+            42.46551309781303,
+            60.07194244604317
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}

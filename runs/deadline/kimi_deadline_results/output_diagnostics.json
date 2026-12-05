@@ -1,0 +1,71 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "moonshotai/Kimi-K3.1-Pro": {
+      "arms": {
+        "matched5": {
+          "n": 345,
+          "valid": 237,
+          "invalid": 108,
+          "finish_reasons": {
+            "stop": 235,
+            "length": 110
+          },
+          "invalid_finish_reasons": {
+            "length": 108
+          }
+        },
+        "none": {
+          "n": 345,
+          "valid": 249,
+          "invalid": 96,
+          "finish_reasons": {
+            "stop": 248,
+            "length": 97
+          },
+          "invalid_finish_reasons": {
+            "length": 96
+          }
+        },
+        "own5": {
+          "n": 345,
+          "valid": 250,
+          "invalid": 95,
+          "finish_reasons": {
+            "stop": 250,
+            "length": 95
+          },
+          "invalid_finish_reasons": {
+            "length": 95
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 186,
+          "correct_left": 162,
+          "correct_right": 144,
+          "sellers_with_valid_pairs": 94,
+          "difference_pp": 9.67741935483871,
+          "bootstrap_95_pp": [
+            3.5714285714285716,
+            16.0
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 185,
+          "correct_left": 156,
+          "correct_right": 43,
+          "sellers_with_valid_pairs": 94,
+          "difference_pp": 61.08108108108108,
+          "bootstrap_95_pp": [
+            50.56164169787765,
+            70.76966292134829
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}
