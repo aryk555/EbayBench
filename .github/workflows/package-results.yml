@@ -28,6 +28,7 @@ jobs:
           items+=("direct-answers-60-v1:runs/format-repair/results/direct/five_direct_stage20_results:5")
           items+=("direct-answers-345-v1:runs/format-repair/results/direct/five_direct_deadline_results:5")
           items+=("direct-answers-2934-v1:runs/format-repair/results/direct/three_direct_expanded_results:3")
+          items+=("direct-modal-345-v1:runs/format-repair/results/direct/modal_only_deadline_results:3")
           for cfg in direct reasoning; do
             items+=("corrected-$cfg-60-v1:runs/format-repair/results/$cfg/six_stage20_results:6")
             items+=("corrected-$cfg-345-v1:runs/format-repair/results/$cfg/six_deadline_results:6")
