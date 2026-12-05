@@ -20,14 +20,14 @@ This check exported three real development offers in nine independent tasks. It 
 
 ## Run a scored model evaluation
 
-The following exports the sealed 20-seller, 180-context checkpoint. The CLI prints the generated agent directory. Set `AGENT_DIR` to that path, and `SECRET_NAME` to the provider credential already stored in the Valkyrie organization. The endpoint, temperature, and output limit match the hosted DeepSeek lane.
+The following exports the sealed 20-seller, 180-context checkpoint. The CLI prints the generated agent directory. Set `DEEPSEEK_MODEL_URL` to your deployment’s full HTTPS chat-completions URL. Set `AGENT_DIR` to that path, and `SECRET_NAME` to the provider credential already stored in the Valkyrie organization. The endpoint, temperature, and output limit match the hosted DeepSeek lane.
 
 ```sh
 "$VALK_PYTHON" benchmark/valk_grade.py prepare \
   --frame runs/deadline/frame --cases runs/deadline/stage20_cases.txt \
   --out cloud-runs/deepseek-graded-stage20 --provider modal \
   --model deepseek-ai/DeepSeek-V4.1-Flash-1017 --temperature 0 --max-output-tokens 1024 \
-  --endpoint https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions
+  --endpoint "$DEEPSEEK_MODEL_URL"
 valk run start --benchmark ebaybench \
   --dataset ./cloud-runs/deepseek-graded-stage20/dataset --agent "$AGENT_DIR" \
   --provider modal --concurrency 16 --secret EBAYBENCH_MODEL_TOKEN "$SECRET_NAME"
