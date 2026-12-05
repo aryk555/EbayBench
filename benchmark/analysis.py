@@ -221,8 +221,15 @@ def load_observed(plan, frame, logs):
     require(set(by_case) == all_keys.keys(), "Case IDs differ from the answer key.")
     keys = [all_keys[c] for c in ids]
     chosen_sellers = {k["seller"] for k in keys}
+    partial_dispatch = plan["scope"] == "checkpoint" and "schedule_sha256" in plan
+    if partial_dispatch:
+        schedule = frame.parent/"isolated_schedule.jsonl"
+        require(digest(schedule) == plan["schedule_sha256"], "Dispatch order changed.")
+        prefix = {r["request"] for r in list(lines(schedule))[:750]}
+        require(set(ids) == {c for c, arms in by_case.items() if set(arms.values()) <= prefix},
+                "Timed checkpoint differs from its frozen 750-slot rule.")
     require(
-        set(ids) == {c for c, k in all_keys.items() if k["seller"] in chosen_sellers},
+        partial_dispatch or set(ids) == {c for c, k in all_keys.items() if k["seller"] in chosen_sellers},
         "Checkpoint cuts a seller cluster. Include all of each selected seller's cases.",
     )
     strata = defaultdict(set)
