@@ -1,0 +1,143 @@
+{
+  "scoring_plan_sha256": "427b66641453c2cb2d6ec52d42ecc7e462acc0f4bd809e4e9b9922c7f3662867",
+  "cohort": "stage20",
+  "models": {
+    "gpt-6.2-astra": {
+      "sources": [
+        {
+          "path": "runs/deadline/models/gpt-6.2-astra/predictions.jsonl",
+          "selected_rows": 180,
+          "selected_bytes_sha256": "f057d822f0b9a8c1a4229b5fa1087f7633dae613e1a962f396246680cd88457b",
+          "interface": "Codex isolated respondent",
+          "reasoning_effort": "low"
+        }
+      ],
+      "model_ids_echoed": {},
+      "snapshot_sha256": "f057d822f0b9a8c1a4229b5fa1087f7633dae613e1a962f396246680cd88457b"
+    },
+    "gpt-5.6-luna": {
+      "sources": [
+        {
+          "path": "runs/deadline/models/gpt-5.6-luna/predictions.jsonl",
+          "selected_rows": 180,
+          "selected_bytes_sha256": "76b6610c4fe3c51a1dd1a3998f9dbb36c0ab03ad268aa405f00065d55f632501",
+          "interface": "Codex isolated respondent",
+          "reasoning_effort": "low"
+        }
+      ],
+      "model_ids_echoed": {},
+      "snapshot_sha256": "76b6610c4fe3c51a1dd1a3998f9dbb36c0ab03ad268aa405f00065d55f632501"
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "sources": [
+        {
+          "path": "runs/format-repair/test/direct/deepseek/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "257a80608309238c501ada7700f4df3ba8a71df22a9801ebaf53748842e5698a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "09d669829a760cc8bad53e3aae0bbe92cd0b6e8dc0e98aaba82bee667b385644"
+        },
+        {
+          "path": "runs/format-repair/test/direct/deepseek/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b53435c8ba8b83ea4f442b0b6cb3473aae69bc3da2095ebb60139b135babc0d6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d62229ec00e311546a471dc9279ad97791a5eb04d6a306152e9d37b468a80337"
+        },
+        {
+          "path": "runs/format-repair/test/direct/deepseek/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "552c93c1fda3e9e37e6e93a528f21020a194e6f01b1548940100ed6eca3e3566",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "fd9ef502922c20ec6e7eaac9172fec299945ed50c9b9e8925f207a5363739267"
+        }
+      ],
+      "model_ids_echoed": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": 180
+      },
+      "snapshot_sha256": "41db7f92cb8f7f3c857e7e697a01fa32c27a298b4bbd742aa7e8ecda1cb27c4c"
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "sources": [
+        {
+          "path": "runs/format-repair/test/direct/qwen/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9a2cc6ec01b6f90afd600168e5f46b8ebde2c0860a03ed8ccc15607124bf8378",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b5234c5c1408c0e5b00da05f0ffaa2b4bf3eaf6e2aec366377ca0c9a276d596b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "59472f7bc889114a2032ab960d3f5fb308e261eeaa39f6ad426dbb5ae275c798",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "887fd16c1bb52c123a1f763ed3b1658d7b0634614a6a68cbcb3391e6d3f3e462"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1965a94b9c37f44b7aa9fe0c5e9dda3de5cfef0662a11acffc0cee8fcde17820",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c4914ff32af1ea20fcda1d759610efd267932d0bd95fe04967fa0798e8ca41e4"
+        }
+      ],
+      "model_ids_echoed": {
+        "Qwen/Qwen3.8-2.4T-A95B": 180
+      },
+      "snapshot_sha256": "3b7f321ba9666624e83db4c479af8c7ce94ab0087ab8907172255bbee703662c"
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "sources": [
+        {
+          "path": "runs/format-repair/test/direct/kimi/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "78defb8edc14782271c1fb56767f77655e38c3d1d743979730350b1db7b3400c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "482bbe096edada34aa00285216740a5bc3efa1c5785d651de130a8dd56cbff39"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dbdf40a88c2b995d0e5f43255f71cfa68a6bf1347276b3359013c77c0fa96285",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a4893099c7929e098664e0259ec0d3014dbc42de2fbaa5f3a94e6456f4c6b951"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2250ea9271f4453b8b9461aafd44a10a4edd920f5e4609c08108607c60fb76a3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "79848cc7a788cc66b0e27065bc7046a49263bf0cb0eb23bd4ed31d52c8a9667f"
+        }
+      ],
+      "model_ids_echoed": {
+        "moonshotai/Kimi-K3.1-Pro": 180
+      },
+      "snapshot_sha256": "7fe478bc27f43cb04bc3024dd104a765479a6c775666d536420ccbab979e827e"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "c2599a19f2b478ea9b9819a6335e0909a173999bae0e6de5b4657f1ac6346784",
+    "accuracy.pdf": "469c34cdf4077f3436cb20c24be5a1e455ebcd1892c75aad7a2f6942c31d3b45",
+    "accuracy.png": "7fc9689a24481be200822e59810526b4d9b5d396494238ba0ab696514f358328",
+    "case_scores.csv": "690a3a994cfac03e38d819a34eb1bcc0bdf7c94bfb99d0955ba01fdd42881bfc",
+    "locked_predictions/astra.jsonl": "f057d822f0b9a8c1a4229b5fa1087f7633dae613e1a962f396246680cd88457b",
+    "locked_predictions/deepseek.jsonl": "41db7f92cb8f7f3c857e7e697a01fa32c27a298b4bbd742aa7e8ecda1cb27c4c",
+    "locked_predictions/kimi.jsonl": "7fe478bc27f43cb04bc3024dd104a765479a6c775666d536420ccbab979e827e",
+    "locked_predictions/luna.jsonl": "76b6610c4fe3c51a1dd1a3998f9dbb36c0ab03ad268aa405f00065d55f632501",
+    "locked_predictions/qwen.jsonl": "3b7f321ba9666624e83db4c479af8c7ce94ab0087ab8907172255bbee703662c",
+    "output_diagnostics.json": "06b8deb640320df3a281c00f99e01ce8d808c0bcba52f47880f1a8cc19303b57",
+    "report.md": "64c34fcbfd1e7ab0bc3980298b5c5b5e9b8a17d43117add55655a1072507bcd6",
+    "report.pdf": "6c8cf7a2d3a70fad947515f8ba7b1cf6fc7cfc6d4a814cf9d143a3e8437eb89e",
+    "results.json": "e295b6f32c937180817353b386a502a2b7490ff9e6bbb775b8a7b520a0dc764c"
+  }
+}

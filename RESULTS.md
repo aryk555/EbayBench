@@ -8,12 +8,18 @@ Each submitted decision is compared with the historical seller's actual manual r
 
 DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. Astra and Luna reuse their original Codex calls on the same small cohort.
 
+[Change from the original format](runs/format-repair/comparison/direct/README.md)
+
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
-| 345 | [DeepSeek Flash](runs/format-repair/results/direct/deepseek_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
-| 345 | [Qwen 3.8](runs/format-repair/results/direct/qwen_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
-| 60 | [DeepSeek Flash](runs/format-repair/results/direct/deepseek_stage20_results/README.md) | 47 / 33 / 10 | 60 / 60 / 60 | +23.3 pp (+8.3 to +38.3) |
-| 60 | [Qwen 3.8](runs/format-repair/results/direct/qwen_stage20_results/README.md) | 47 / 33 / 9 | 60 / 60 / 60 | +23.3 pp (+6.7 to +41.7) |
+| 345 | [DeepSeek Flash](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
+| 345 | [Qwen 3.8](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
+| 345 | [Kimi K3.1 Pro](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 252 / 206 / 90 | 345 / 345 / 345 | +13.3 pp (+6.1 to +20.6) |
+| 60 | [Astra](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 48 / 36 / 17 | 60 / 60 / 60 | +20.0 pp (+0.0 to +40.0) |
+| 60 | [Luna](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 50 / 36 / 13 | 60 / 60 / 60 | +23.3 pp (+5.0 to +43.3) |
+| 60 | [DeepSeek Flash](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 47 / 33 / 10 | 60 / 60 / 60 | +23.3 pp (+8.3 to +38.3) |
+| 60 | [Qwen 3.8](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 47 / 33 / 9 | 60 / 60 / 60 | +23.3 pp (+6.7 to +41.7) |
+| 60 | [Kimi K3.1 Pro](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 47 / 35 / 15 | 60 / 60 / 60 | +20.0 pp (+0.0 to +40.0) |
 
 ## Fallback with default reasoning and a 16,384-token allowance
 
@@ -37,6 +43,26 @@ The Modal endpoints shared a 1,024-token generation budget. Invalid final replie
 | 60 | [Qwen 3.8](runs/deadline/six_stage20_results/README.md) | 36 / 27 / 3 | 39 / 33 / 29 | +15.0 pp (-3.3 to +33.3) |
 | 60 | [Kimi K3.1 Pro](runs/deadline/six_stage20_results/README.md) | 39 / 33 / 10 | 45 / 45 / 46 | +10.0 pp (-10.0 to +30.0) |
 | 60 | [GLM 5.3 Flash](runs/deadline/six_stage20_results/README.md) | 43 / 32 / 15 | 52 / 54 / 58 | +18.3 pp (-1.7 to +38.3) |
+
+## Separately qualified GLM deployment
+
+GLM has an independent development gate and uses its own serving configuration. [Registered addendum](runs/format-repair/standalone-glm/plan.json)
+
+Awaiting development qualification.
+
+## How many examples help?
+
+The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions from each of the same two sellers. A first checkpoint uses 30 of those offers. The change in the real-minus-similar advantage measures whether learning more about this particular person improves the prediction.
+
+- [qwen, 201 paired offers](runs/format-repair/history-length/results/direct/qwen/67-sellers/README.md)
+- [kimi, 201 paired offers](runs/format-repair/history-length/results/direct/kimi/67-sellers/README.md)
+- [deepseek, 30 paired offers](runs/format-repair/history-length/results/direct/deepseek/10-sellers/README.md)
+- [qwen, 30 paired offers](runs/format-repair/history-length/results/direct/qwen/10-sellers/README.md)
+- [kimi, 30 paired offers](runs/format-repair/history-length/results/direct/kimi/10-sellers/README.md)
+
+## Claude on the original 345 offers
+
+Awaiting a completed first Claude checkpoint.
 
 ## Same offers with a higher reasoning budget
 

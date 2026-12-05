@@ -1,0 +1,464 @@
+{
+  "stage20/deepseek": {
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sellers": 20,
+    "arms": {
+      "own5": {
+        "offers": 60,
+        "original_correct": 38,
+        "corrected_correct": 47,
+        "original_valid": 43,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 8,
+        "original_correct_now_invalid": 0,
+        "common_valid": 43,
+        "delta": {
+          "difference_pp": 15.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            6.666666666666667,
+            23.333333333333332
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 60,
+        "original_correct": 30,
+        "corrected_correct": 33,
+        "original_valid": 35,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 5,
+        "original_correct_now_invalid": 0,
+        "common_valid": 35,
+        "delta": {
+          "difference_pp": 5.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            -3.3333333333333335,
+            13.333333333333334
+          ]
+        }
+      },
+      "none": {
+        "offers": 60,
+        "original_correct": 5,
+        "corrected_correct": 10,
+        "original_valid": 21,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 5,
+        "original_correct_now_invalid": 0,
+        "common_valid": 21,
+        "delta": {
+          "difference_pp": 8.333333333333334,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            0.0,
+            16.666666666666668
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 10.0,
+      "offers": 60,
+      "sellers": 20,
+      "bootstrap_95_pp": [
+        -1.6666666666666667,
+        21.666666666666668
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/six_stage20_results/source_proof.json",
+      "corrected": "format-repair/results/direct/deepseek_stage20_results/source_proof.json"
+    }
+  },
+  "stage20/qwen": {
+    "model": "Qwen/Qwen3.8-2.4T-A95B",
+    "sellers": 20,
+    "arms": {
+      "own5": {
+        "offers": 60,
+        "original_correct": 36,
+        "corrected_correct": 47,
+        "original_valid": 39,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 11,
+        "original_correct_now_invalid": 0,
+        "common_valid": 39,
+        "delta": {
+          "difference_pp": 18.333333333333332,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            10.0,
+            26.666666666666668
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 60,
+        "original_correct": 27,
+        "corrected_correct": 33,
+        "original_valid": 33,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 7,
+        "original_correct_now_invalid": 0,
+        "common_valid": 33,
+        "delta": {
+          "difference_pp": 10.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            1.6666666666666667,
+            18.333333333333332
+          ]
+        }
+      },
+      "none": {
+        "offers": 60,
+        "original_correct": 3,
+        "corrected_correct": 9,
+        "original_valid": 29,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 5,
+        "original_correct_now_invalid": 0,
+        "common_valid": 29,
+        "delta": {
+          "difference_pp": 10.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            3.3333333333333335,
+            18.333333333333332
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 8.333333333333334,
+      "offers": 60,
+      "sellers": 20,
+      "bootstrap_95_pp": [
+        -3.3333333333333335,
+        20.0
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/six_stage20_results/source_proof.json",
+      "corrected": "format-repair/results/direct/qwen_stage20_results/source_proof.json"
+    }
+  },
+  "stage20/kimi": {
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "sellers": 20,
+    "arms": {
+      "own5": {
+        "offers": 60,
+        "original_correct": 39,
+        "corrected_correct": 47,
+        "original_valid": 45,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 9,
+        "original_correct_now_invalid": 0,
+        "common_valid": 45,
+        "delta": {
+          "difference_pp": 13.333333333333334,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            6.666666666666667,
+            20.0
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 60,
+        "original_correct": 33,
+        "corrected_correct": 35,
+        "original_valid": 45,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 4,
+        "original_correct_now_invalid": 0,
+        "common_valid": 45,
+        "delta": {
+          "difference_pp": 3.3333333333333335,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            -3.3333333333333335,
+            10.0
+          ]
+        }
+      },
+      "none": {
+        "offers": 60,
+        "original_correct": 10,
+        "corrected_correct": 15,
+        "original_valid": 46,
+        "corrected_valid": 60,
+        "original_invalid_now_correct": 2,
+        "original_correct_now_invalid": 0,
+        "common_valid": 46,
+        "delta": {
+          "difference_pp": 8.333333333333334,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            1.6666666666666667,
+            16.666666666666668
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 10.0,
+      "offers": 60,
+      "sellers": 20,
+      "bootstrap_95_pp": [
+        1.6666666666666667,
+        18.333333333333332
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/kimi_stage20_results/source_proof.json",
+      "corrected": "format-repair/results/direct/kimi_stage20_results/source_proof.json"
+    }
+  },
+  "deadline/deepseek": {
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "sellers": 115,
+    "arms": {
+      "own5": {
+        "offers": 345,
+        "original_correct": 210,
+        "corrected_correct": 245,
+        "original_valid": 240,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 44,
+        "original_correct_now_invalid": 0,
+        "common_valid": 240,
+        "delta": {
+          "difference_pp": 10.144927536231885,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            5.507246376811594,
+            15.072463768115941
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 345,
+        "original_correct": 164,
+        "corrected_correct": 191,
+        "original_valid": 215,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 38,
+        "original_correct_now_invalid": 0,
+        "common_valid": 215,
+        "delta": {
+          "difference_pp": 7.826086956521739,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            2.898550724637681,
+            12.46376811594203
+          ]
+        }
+      },
+      "none": {
+        "offers": 345,
+        "original_correct": 26,
+        "corrected_correct": 71,
+        "original_valid": 107,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 43,
+        "original_correct_now_invalid": 0,
+        "common_valid": 107,
+        "delta": {
+          "difference_pp": 13.043478260869565,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            9.27536231884058,
+            17.391304347826086
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 2.318840579710145,
+      "offers": 345,
+      "sellers": 115,
+      "bootstrap_95_pp": [
+        -3.4782608695652173,
+        7.826086956521739
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/deepseek_deadline_results/source_proof.json",
+      "corrected": "format-repair/results/direct/deepseek_deadline_results/source_proof.json"
+    }
+  },
+  "deadline/qwen": {
+    "model": "Qwen/Qwen3.8-2.4T-A95B",
+    "sellers": 115,
+    "arms": {
+      "own5": {
+        "offers": 345,
+        "original_correct": 199,
+        "corrected_correct": 259,
+        "original_valid": 226,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 62,
+        "original_correct_now_invalid": 0,
+        "common_valid": 226,
+        "delta": {
+          "difference_pp": 17.391304347826086,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            13.043478260869565,
+            22.028985507246375
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 345,
+        "original_correct": 155,
+        "corrected_correct": 193,
+        "original_valid": 197,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 49,
+        "original_correct_now_invalid": 0,
+        "common_valid": 197,
+        "delta": {
+          "difference_pp": 11.014492753623188,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            6.956521739130435,
+            15.36231884057971
+          ]
+        }
+      },
+      "none": {
+        "offers": 345,
+        "original_correct": 21,
+        "corrected_correct": 66,
+        "original_valid": 135,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 45,
+        "original_correct_now_invalid": 0,
+        "common_valid": 135,
+        "delta": {
+          "difference_pp": 13.043478260869565,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            8.695652173913043,
+            17.681159420289855
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 6.3768115942028984,
+      "offers": 345,
+      "sellers": 115,
+      "bootstrap_95_pp": [
+        1.1594202898550725,
+        11.594202898550725
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/qwen_deadline_results/source_proof.json",
+      "corrected": "format-repair/results/direct/qwen_deadline_results/source_proof.json"
+    }
+  },
+  "deadline/kimi": {
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "sellers": 115,
+    "arms": {
+      "own5": {
+        "offers": 345,
+        "original_correct": 212,
+        "corrected_correct": 252,
+        "original_valid": 250,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 41,
+        "original_correct_now_invalid": 0,
+        "common_valid": 250,
+        "delta": {
+          "difference_pp": 11.594202898550725,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            7.536231884057971,
+            15.942028985507246
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 345,
+        "original_correct": 175,
+        "corrected_correct": 206,
+        "original_valid": 237,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 31,
+        "original_correct_now_invalid": 0,
+        "common_valid": 237,
+        "delta": {
+          "difference_pp": 8.985507246376812,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            5.507246376811594,
+            12.753623188405797
+          ]
+        }
+      },
+      "none": {
+        "offers": 345,
+        "original_correct": 65,
+        "corrected_correct": 90,
+        "original_valid": 249,
+        "corrected_valid": 345,
+        "original_invalid_now_correct": 19,
+        "original_correct_now_invalid": 0,
+        "common_valid": 249,
+        "delta": {
+          "difference_pp": 7.246376811594203,
+          "offers": 345,
+          "sellers": 115,
+          "bootstrap_95_pp": [
+            3.7681159420289854,
+            11.014492753623188
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 2.608695652173913,
+      "offers": 345,
+      "sellers": 115,
+      "bootstrap_95_pp": [
+        -1.7391304347826086,
+        6.956521739130435
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "deadline/kimi_deadline_results/source_proof.json",
+      "corrected": "format-repair/results/direct/kimi_deadline_results/source_proof.json"
+    }
+  }
+}

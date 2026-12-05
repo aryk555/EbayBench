@@ -1,0 +1,1036 @@
+case,seller,stratum,model,condition,request,category,ask,offer,actual,actual_counter,predicted,predicted_counter,correct
+01a9b6e92ae8e797dd,4525246,standard,moonshotai/Kimi-K3.1-Pro,none,cc5f7d69247f5db211ed2e62,Toys & Hobbies,30.0,15.0,decline,,counter,25.0,0
+023bb384c5be6bb474,9952932,standard,moonshotai/Kimi-K3.1-Pro,none,d9d5f75dec07767f1ca00b5b,Antiques,165.0,155.0,accept,,accept,,1
+02b452a9d728a6714e,1355153,standard,moonshotai/Kimi-K3.1-Pro,none,b93c576718fea3c4c4a011d7,Books,34.99,22.0,accept,,counter,28.99,0
+034c34fe95807def32,6592830,standard,moonshotai/Kimi-K3.1-Pro,none,d847914f7db2a0192f3130b7,Coins & Paper Money,85.95,75.0,accept,,counter,80.95,0
+04b0a3de7b6388a48c,1756644,standard,moonshotai/Kimi-K3.1-Pro,none,d640f0675b9e9e1b71d16d30,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+04d47eb79e73c56422,8412608,standard,moonshotai/Kimi-K3.1-Pro,none,24cbeb1dac12b44937a04fee,"Sports Memorabilia, Cards & Fan Shop",19.99,10.0,accept,,counter,14.99,0
+0528bcd9b046027c81,7562875,standard,moonshotai/Kimi-K3.1-Pro,none,bfe1c7e2580c9071c782a982,"Clothing, Shoes & Accessories",39.99,30.0,accept,,counter,35.0,0
+05b539c89c7082c50f,9870727,standard,moonshotai/Kimi-K3.1-Pro,none,085b05c5058d2d8e9188d701,"Sports Memorabilia, Cards & Fan Shop",59.99,40.0,accept,,counter,49.99,0
+06f372991ffd248d74,3607897,standard,moonshotai/Kimi-K3.1-Pro,none,2408f1de7941a5bd550b7349,"Sports Memorabilia, Cards & Fan Shop",44.0,10.0,decline,,decline,,1
+075d03bc0f8be946d2,2097651,standard,moonshotai/Kimi-K3.1-Pro,none,a3aacb1f8ce6690a23884457,Collectibles,10.0,5.0,accept,,counter,7.5,0
+07a0db16e05491d05c,7239290,standard,moonshotai/Kimi-K3.1-Pro,none,3cf807b2cd6353b3b8f9f89e,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,counter,3.25,0
+087e5e5bf7faebc46f,1355153,standard,moonshotai/Kimi-K3.1-Pro,none,b4bbff7cef32386b34405dfe,Books,34.99,22.0,accept,,counter,29.99,0
+09ef929d4002a90d53,8117517,standard,moonshotai/Kimi-K3.1-Pro,none,af19b2d48b98cbce35a5186f,Pottery & Glass,29.99,19.99,accept,,counter,24.99,0
+0a8a94ac4a0412d946,3607897,standard,moonshotai/Kimi-K3.1-Pro,none,907f7e459ad7da7bf0068ed5,"Sports Memorabilia, Cards & Fan Shop",12.0,9.0,accept,,counter,10.5,0
+0b0867e668dc95edf1,923775,standard,moonshotai/Kimi-K3.1-Pro,none,2ad254e087255df3c11b3c67,Coins & Paper Money,125.0,75.0,accept,,counter,110.0,0
+0cf900cec139371ff6,6345019,standard,moonshotai/Kimi-K3.1-Pro,none,ee134c2aa5e939a0c4a436ec,Books,14.95,10.5,accept,,counter,12.5,0
+0dd07e63fab5adb90d,3697287,standard,moonshotai/Kimi-K3.1-Pro,none,f150d825b93806a0c711b509,"Clothing, Shoes & Accessories",19.99,15.0,counter,17.99,counter,17.99,1
+0e94c294c7a060085d,10584705,standard,moonshotai/Kimi-K3.1-Pro,none,a5ae9aa46b2c438fbaa930d8,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,counter,39.99,counter,49.99,1
+1097b5f2c85ceee313,4981980,standard,moonshotai/Kimi-K3.1-Pro,none,51d990d05be94acef50d8001,Collectibles,125.0,50.0,counter,87.5,counter,100.0,1
+10b11cc606a941199d,7161443,standard,moonshotai/Kimi-K3.1-Pro,none,15eeedcdab3b22c11737f086,Collectibles,19.0,10.0,accept,,counter,15.0,0
+1466e9cf3f44bf6d26,3082610,standard,moonshotai/Kimi-K3.1-Pro,none,52eb9c9421037b0b175acac8,Collectibles,25.51,17.0,counter,21.0,counter,22.0,1
+1576dbfda7c0505cc9,5932143,standard,moonshotai/Kimi-K3.1-Pro,none,a4dcf84c773d9fea7ae4f50b,Collectibles,75.0,45.0,accept,,counter,60.0,0
+1601e4754102fb741e,6466959,standard,moonshotai/Kimi-K3.1-Pro,none,08668031cd4ec1e8099b4769,Antiques,395.0,300.0,accept,,counter,350,0
+1642578c0080a9a365,8951303,standard,moonshotai/Kimi-K3.1-Pro,none,a8ada0998d3e18a1f8a16a10,Collectibles,5.0,3.0,accept,,counter,4.0,0
+1674be56d57ab560aa,7039617,standard,moonshotai/Kimi-K3.1-Pro,none,2ea6ad9539549a99bb5dc6d0,Toys & Hobbies,20.0,15.0,accept,,counter,17.5,0
+16a34cf48d26edc226,7562875,standard,moonshotai/Kimi-K3.1-Pro,none,2c66462b5e84d624df842394,"Clothing, Shoes & Accessories",29.99,15.0,accept,,counter,24.99,0
+1716671177d5110487,6440333,standard,moonshotai/Kimi-K3.1-Pro,none,6a1c3a48a1be2d93b3a48a0c,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,counter,4.0,0
+177bbff788001a144e,8540501,standard,moonshotai/Kimi-K3.1-Pro,none,30f45c9cc3f549b1b7c0241b,Collectibles,28.0,15.5,accept,,counter,24.0,0
+178f42a4c28e80bd70,9206074,standard,moonshotai/Kimi-K3.1-Pro,none,6842558ec7ca8142a230e399,Collectibles,148.0,25.0,decline,,decline,,1
+189b5d3c81c6370982,724950,standard,moonshotai/Kimi-K3.1-Pro,none,54665c6663757d38d99b5605,Stamps,99.99,50.0,accept,,counter,85.0,0
+18f495c09b94c0668c,10070749,standard,moonshotai/Kimi-K3.1-Pro,none,9849ed1212340bc8fd7a4741,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,counter,18.0,0
+192821fa8757c9c6b2,5919218,standard,moonshotai/Kimi-K3.1-Pro,none,be2a2474a16490650cad672d,Music,15.0,10.0,counter,12.0,counter,12.5,1
+19770237158769705e,2887883,standard,moonshotai/Kimi-K3.1-Pro,none,bb950b5bb0dded62a1bb453f,"Sports Memorabilia, Cards & Fan Shop",150.0,125.0,counter,135.0,counter,140.0,1
+1a4b2e4123e1c31682,7097298,standard,moonshotai/Kimi-K3.1-Pro,none,1acdb4927c30129e58dee4ad,Collectibles,34.99,28.0,accept,,counter,32.0,0
+1a96a03ee89974b111,4764681,standard,moonshotai/Kimi-K3.1-Pro,none,c615ef27bfb2880c1007a5e4,"Sports Memorabilia, Cards & Fan Shop",8.99,5.0,accept,,counter,7.49,0
+1b64e324e846963987,6592830,standard,moonshotai/Kimi-K3.1-Pro,none,e8d16543fb6b08c084e07b0d,Coins & Paper Money,99.95,80.0,counter,90.0,counter,89.95,1
+1d4fa2bd12dc634d3a,7039617,standard,moonshotai/Kimi-K3.1-Pro,none,dec5e78767b39df01c3b456e,Toys & Hobbies,33.0,25.0,accept,,counter,29.0,0
+1dd49fbdcb720c31c5,4876129,standard,moonshotai/Kimi-K3.1-Pro,none,96bf24d0b859e35411a1dca9,Collectibles,29.99,20.0,counter,25.0,counter,24.99,1
+1ead83cb58b355bc1a,8466350,standard,moonshotai/Kimi-K3.1-Pro,none,994c0113586577c5ac28cf8a,Coins & Paper Money,121.99,111.0,accept,,accept,,1
+1f31c0c2d5f68273c8,490106,standard,moonshotai/Kimi-K3.1-Pro,none,dbe255b5739f42805f679d52,Coins & Paper Money,65.0,40.0,counter,50.0,counter,55.0,1
+1f35a31b1ce7e44261,1119047,standard,moonshotai/Kimi-K3.1-Pro,none,76985e38518bcaa1206e194c,"Sports Memorabilia, Cards & Fan Shop",85.0,70.0,accept,,counter,80.0,0
+1f416da44a1e7faeb7,7097298,standard,moonshotai/Kimi-K3.1-Pro,none,8fb7d38128cd64bfb7938dde,Collectibles,49.95,40.0,accept,,counter,44.95,0
+214454581477be2576,9238018,standard,moonshotai/Kimi-K3.1-Pro,none,386ede601e5e762c5ae6b01c,Collectibles,29.99,10.0,accept,,counter,24.99,0
+22a938285398453f08,4876129,standard,moonshotai/Kimi-K3.1-Pro,none,0a413283ba2e18b39ac4cf27,Collectibles,29.99,20.0,counter,25.0,counter,25.0,1
+257259f3a4fdd4a2cf,9420369,standard,moonshotai/Kimi-K3.1-Pro,none,8942a925500326cc2e9ac1e6,Collectibles,4.0,3.0,decline,,accept,,0
+257ab7ff892d0f8aaf,4662822,standard,moonshotai/Kimi-K3.1-Pro,none,1e95dd53f8d91aead399084f,"Sports Memorabilia, Cards & Fan Shop",8.0,5.0,counter,7.0,counter,6.5,1
+25dd3820ba27830ffd,9961243,standard,moonshotai/Kimi-K3.1-Pro,none,82fe8ffc57043909ce6e4cec,"Sports Memorabilia, Cards & Fan Shop",149.99,75.0,accept,,counter,125.0,0
+26c635c053cbc5c2c5,8485172,standard,moonshotai/Kimi-K3.1-Pro,none,02015a2ca0cebd25dc250867,Toys & Hobbies,15.99,13.0,accept,,counter,14.99,0
+26e543848bf67495ab,1802270,standard,moonshotai/Kimi-K3.1-Pro,none,d07f10a327887f0c76863434,Collectibles,14.95,12.5,counter,13.75,counter,13.5,1
+27200b5d1e5ff49be4,6466959,standard,moonshotai/Kimi-K3.1-Pro,none,a9d5c82b5f818da40c3e5b0e,Antiques,595.0,550.0,accept,,counter,575,0
+28d38efd85c7d93cf7,6490051,standard,moonshotai/Kimi-K3.1-Pro,none,0d7e2969aba0ed8ed0a3d402,"Sports Memorabilia, Cards & Fan Shop",59.99,42.0,accept,,counter,49.99,0
+2aab4f1659b0711485,9469203,standard,moonshotai/Kimi-K3.1-Pro,none,960598478debdab78822d7e0,Collectibles,119.0,70.0,accept,,counter,99.0,0
+2b6395abac9961e243,8466350,standard,moonshotai/Kimi-K3.1-Pro,none,c0f4997967592fa9f4d846f8,Coins & Paper Money,128.99,100.0,accept,,counter,119.99,0
+2bf12ee15bd4e7640b,1119047,standard,moonshotai/Kimi-K3.1-Pro,none,96de78718240012e409da453,Entertainment Memorabilia,25.0,15.0,accept,,counter,20.0,0
+2db5e6fa561ac65883,2600176,standard,moonshotai/Kimi-K3.1-Pro,none,2425f2df7200d2764adeed4e,Books,9.99,6.75,accept,,counter,8.5,0
+2e0ef73096ef69271b,688180,standard,moonshotai/Kimi-K3.1-Pro,none,4ceb916f6392e8f394e97a5f,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,counter,175.0,0
+2f28ff0ffc65eaea6e,3150151,standard,moonshotai/Kimi-K3.1-Pro,none,57f37c85e932f492591f5812,"Sports Memorabilia, Cards & Fan Shop",19.99,17.05,accept,,accept,,1
+2f5b066242a2c27d37,724950,standard,moonshotai/Kimi-K3.1-Pro,none,b5e0abeb818d3ea20fb35771,Stamps,99.99,83.0,accept,,counter,89.99,0
+2f6e7e0e8078668498,79285,standard,moonshotai/Kimi-K3.1-Pro,none,4277ce1afbc680aa434ba23b,Toys & Hobbies,17.0,14.0,accept,,counter,16.0,0
+2fb2450b6e46552fb2,10691052,standard,moonshotai/Kimi-K3.1-Pro,none,7759af646c3362ec35fb48e2,Sporting Goods,25.0,15.0,accept,,counter,20.0,0
+2fb8db70aab01eada7,2097651,standard,moonshotai/Kimi-K3.1-Pro,none,740e051df1a7d0748f686b9d,Collectibles,14.0,9.0,accept,,counter,12.0,0
+2fbf3543c5360521e7,3577571,standard,moonshotai/Kimi-K3.1-Pro,none,f6f96acce55b4238f0246b04,Entertainment Memorabilia,19.99,15.0,accept,,counter,17.99,0
+304b733a83722721e1,9421369,standard,moonshotai/Kimi-K3.1-Pro,none,63512b6f2e78d5433d1d2d1c,"Sports Memorabilia, Cards & Fan Shop",44.99,35.0,accept,,counter,40.0,0
+307c6d50c286f10d1e,7097298,standard,moonshotai/Kimi-K3.1-Pro,none,b51b35a9925bcc67d6497b3b,Collectibles,34.99,30.0,accept,,counter,32.99,0
+309c733428d637d2b9,10626011,standard,moonshotai/Kimi-K3.1-Pro,none,a62468f21fa72d1b614a8d93,"Sports Memorabilia, Cards & Fan Shop",24.95,20.0,accept,,counter,22.95,0
+30fa1df9f21ac7de11,6466959,standard,moonshotai/Kimi-K3.1-Pro,none,4ff6b83709f88066bddd7253,Antiques,295.0,250.0,accept,,counter,275.0,0
+310efe15ea912e80de,8540501,standard,moonshotai/Kimi-K3.1-Pro,none,3ed9cbb900cfaf106cceea3e,Collectibles,12.0,5.0,accept,,counter,9.0,0
+31422705e2100d1772,9464875,standard,moonshotai/Kimi-K3.1-Pro,none,ffd7c0ac17c1715f6d24322e,"Sports Memorabilia, Cards & Fan Shop",29.99,10.0,decline,,counter,24.99,0
+31488f2e0cfbb441a7,2644520,standard,moonshotai/Kimi-K3.1-Pro,none,4a7c4175b291f1e3aa80f217,Music,14.99,10.0,counter,12.0,counter,12.99,1
+32a028b73ecdb78f92,7333426,standard,moonshotai/Kimi-K3.1-Pro,none,147c8666cf611b2148aff2cd,Antiques,190.0,93.0,accept,,counter,150.0,0
+34e18faf7f61f46ebc,7333426,standard,moonshotai/Kimi-K3.1-Pro,none,d73c6979564bf480e3cc9579,Antiques,130.0,60.0,accept,,counter,100.0,0
+353c85ad508c7307d4,5079293,standard,moonshotai/Kimi-K3.1-Pro,none,cd46a8e5c5b1a55b08e585c4,Toys & Hobbies,38.99,26.7,accept,,counter,34.99,0
+35dcb9f13fb1c17138,3697287,standard,moonshotai/Kimi-K3.1-Pro,none,fabde7d1c54e8ae29e0c68d9,"Clothing, Shoes & Accessories",24.99,15.05,counter,19.99,counter,19.99,1
+364bd6c26710d1717d,10584705,standard,moonshotai/Kimi-K3.1-Pro,none,cba230eb8af63e12c1b16eab,"Sports Memorabilia, Cards & Fan Shop",75.0,38.0,counter,49.99,counter,60.0,1
+367e4710483f243770,5932143,standard,moonshotai/Kimi-K3.1-Pro,none,654d8862b2c61e5a03eda3bd,Collectibles,80.0,65.0,accept,,counter,72.0,0
+37901b060fb2cefa81,5932143,standard,moonshotai/Kimi-K3.1-Pro,none,3fdcf6e101466114bb58fbd5,Collectibles,45.0,30.0,accept,,counter,40.0,0
+3976dec34a04697e63,9772566,standard,moonshotai/Kimi-K3.1-Pro,none,8d7ba4cd4ff308f929b71e92,"Sports Memorabilia, Cards & Fan Shop",25.0,17.01,accept,,counter,21.0,0
+39afcda7b79f325bb6,2644520,standard,moonshotai/Kimi-K3.1-Pro,none,d5205dc510b511863523e985,Music,11.99,9.0,accept,,counter,10.99,0
+3a2f2acb6521ec2dd5,9469203,standard,moonshotai/Kimi-K3.1-Pro,none,1dd16b5318f50ccb6c89549d,Collectibles,160.0,65.0,accept,,counter,140.0,0
+3a3c51bb3186f2ab49,3150151,standard,moonshotai/Kimi-K3.1-Pro,none,30349f2a32bbcb34ef8a43bf,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,counter,15.99,0
+3a8ec290ca4e88565b,8994639,standard,moonshotai/Kimi-K3.1-Pro,none,cafc81e742921d204c245a54,"Sports Memorabilia, Cards & Fan Shop",184.99,101.0,counter,145.0,counter,160.0,1
+3b1f8b85cb8c37ba46,6733813,standard,moonshotai/Kimi-K3.1-Pro,none,08e2da945d8d404caaeb529b,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,counter,120.0,0
+3b339cd3a2d2e09695,345674,standard,moonshotai/Kimi-K3.1-Pro,none,4325fe5a5573433438775d89,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,counter,42.05,counter,39.99,1
+3b67c46244bc93b8a3,7333426,standard,moonshotai/Kimi-K3.1-Pro,none,1d3a220cd55a27c0898b1488,Antiques,70.0,30.0,accept,,counter,55.0,0
+3bd080bebe8e64db0a,9756108,standard,moonshotai/Kimi-K3.1-Pro,none,8d475ca7392507023dec4785,Toys & Hobbies,24.99,19.0,accept,,counter,22.99,0
+3c5248b7778122f0e8,7161443,standard,moonshotai/Kimi-K3.1-Pro,none,64e6279e360fc84bdf741b85,Collectibles,32.5,22.0,accept,,counter,28.0,0
+3d7244d32d13b3bb56,5630040,standard,moonshotai/Kimi-K3.1-Pro,none,49035985ea109c0b145331bc,Collectibles,28.0,15.0,accept,,counter,22.0,0
+421a50dd1ea02a7257,5747181,standard,moonshotai/Kimi-K3.1-Pro,none,12592040620f907d95fe37ae,Collectibles,95.0,55.0,accept,,counter,85.0,0
+4255b50a0141e340fb,3607897,standard,moonshotai/Kimi-K3.1-Pro,none,97faf32ab8c834cc6e9ab91f,"Sports Memorabilia, Cards & Fan Shop",19.0,13.0,accept,,counter,16.0,0
+429242323dc34536e0,4525246,standard,moonshotai/Kimi-K3.1-Pro,none,f62229c419644337e8eadc85,Toys & Hobbies,30.0,20.0,accept,,counter,25.0,0
+42ce45ac0ea5d17e74,8032648,standard,moonshotai/Kimi-K3.1-Pro,none,d9673d9fcf92e817aa0a90e1,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,accept,,1
+442d2235c2114ff76d,9445261,standard,moonshotai/Kimi-K3.1-Pro,none,aa5f698f88bcbbea71fd674a,"Sports Memorabilia, Cards & Fan Shop",39.0,25.0,accept,,counter,32.0,0
+45376e3ffbb8bf350c,5403197,standard,moonshotai/Kimi-K3.1-Pro,none,231e5c8a62e1bfa0b860f14e,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,decline,,counter,65,0
+45b0df44eb05c207d4,490106,standard,moonshotai/Kimi-K3.1-Pro,none,5849e90ef75b5a419060a4ae,Coins & Paper Money,90.0,83.0,accept,,accept,,1
+46038c2180e7a3ef75,3125943,standard,moonshotai/Kimi-K3.1-Pro,none,d181f83207642dc9a3cd8df7,"Clothing, Shoes & Accessories",17.99,15.5,accept,,accept,,1
+49e39f9712af9c6b8c,8037778,standard,moonshotai/Kimi-K3.1-Pro,none,fdba312b8f2e5fa44168d0d7,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,counter,24.99,0
+4a03d7cb971fa3c08c,6905792,standard,moonshotai/Kimi-K3.1-Pro,none,ccf63fa75b1501281687b716,Collectibles,165.0,125.0,accept,,counter,150.0,0
+4a7ef5291c90faca13,6440333,standard,moonshotai/Kimi-K3.1-Pro,none,aa0559a5855ca972bf593c06,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,counter,4.5,0
+4c14ed7061af811c75,724950,standard,moonshotai/Kimi-K3.1-Pro,none,89a2ada704908e5a2ede4345,Stamps,119.99,69.0,counter,85.0,counter,99.99,1
+4c980425098797cdc8,4613815,standard,moonshotai/Kimi-K3.1-Pro,none,44924b2f4bab8508ac0c1c25,Pottery & Glass,20.0,12.0,accept,,counter,16.0,0
+4d9cca457b652f4cc3,7085583,standard,moonshotai/Kimi-K3.1-Pro,none,eb566014056333db87287eb4,Collectibles,99.99,40.0,accept,,counter,75.0,0
+4e20064cfdc6373943,4764681,standard,moonshotai/Kimi-K3.1-Pro,none,ffd3d31a0e63463a9ff4d092,"Sports Memorabilia, Cards & Fan Shop",8.54,2.0,accept,,counter,6.0,0
+4fb4505634697f38d7,3427185,standard,moonshotai/Kimi-K3.1-Pro,none,0f7a29a0d8a1fdd9e1396458,"Sports Memorabilia, Cards & Fan Shop",40.0,25.0,counter,33.0,counter,32.5,1
+4fecbecbcadb194d44,9854100,standard,moonshotai/Kimi-K3.1-Pro,none,3254db2feb71135ffbd6dd2e,Business & Industrial,29.99,20.0,accept,,counter,25.0,0
+502d896cfb20b36d6a,8572801,standard,moonshotai/Kimi-K3.1-Pro,none,bac767c0e861952cb294e741,Collectibles,595.0,300.0,accept,,counter,495.0,0
+51dd9260fd35fcfdc1,79285,standard,moonshotai/Kimi-K3.1-Pro,none,660a9e56f9145fc1f60399a0,Toys & Hobbies,32.0,30.0,accept,,accept,,1
+51dec00a1524d034f3,3150151,standard,moonshotai/Kimi-K3.1-Pro,none,a592c68ecfd060ea0f1f5e52,"Sports Memorabilia, Cards & Fan Shop",39.99,22.5,accept,,counter,32.5,0
+524d413eaf22b75cec,4662822,standard,moonshotai/Kimi-K3.1-Pro,none,a0b5efb10b916aac81998699,"Sports Memorabilia, Cards & Fan Shop",7.0,5.0,counter,6.0,counter,6.0,1
+52851400de525adcb6,5403197,standard,moonshotai/Kimi-K3.1-Pro,none,3ad2a9c687af3796bee2791d,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,counter,18.0,0
+5356dff65c7a0f8f4f,8951303,standard,moonshotai/Kimi-K3.1-Pro,none,81ef3f989495844fb9778a6f,Collectibles,4.0,2.0,accept,,counter,3.0,0
+53738951f4bc7bf748,4415792,standard,moonshotai/Kimi-K3.1-Pro,none,55c72408088d370c351bec35,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,counter,24.99,0
+546557156db628562a,4415792,standard,moonshotai/Kimi-K3.1-Pro,none,f6f1ceca692afb04a9cc937c,"Sports Memorabilia, Cards & Fan Shop",19.99,14.0,decline,,counter,17.99,0
+55df4d37e772ded072,9236351,standard,moonshotai/Kimi-K3.1-Pro,none,98e75cd1bdd722f544b47d35,"Clothing, Shoes & Accessories",25.0,19.0,accept,,counter,22.0,0
+563a02b653b6f323d3,10408534,standard,moonshotai/Kimi-K3.1-Pro,none,61cd7e7ec9ccab27f7fc3df0,Coins & Paper Money,59.0,52.0,accept,,counter,55.0,0
+56409ef8be64b0b487,3082610,standard,moonshotai/Kimi-K3.1-Pro,none,d52970de313677aea696fa4f,Collectibles,10.52,5.0,counter,8.25,counter,8.52,1
+56601a8a46e6dc8293,4859975,standard,moonshotai/Kimi-K3.1-Pro,none,1ca6dfda784ff74d58699f35,Collectibles,7.99,7.01,accept,,accept,,1
+57f806590f5ac53131,8572801,standard,moonshotai/Kimi-K3.1-Pro,none,7b6e2e7725d58f0a58a3d1fc,Collectibles,299.99,150.0,accept,,counter,250,0
+58344d8ce398a57109,6730835,standard,moonshotai/Kimi-K3.1-Pro,none,80baf5416a41e2d60f2861a3,"Sports Memorabilia, Cards & Fan Shop",29.99,9.0,accept,,counter,24.99,0
+58c3715a0658fecf71,9445261,standard,moonshotai/Kimi-K3.1-Pro,none,f1d92a5061052c807a269b59,"Sports Memorabilia, Cards & Fan Shop",60.0,30.0,accept,,counter,45.0,0
+59316c4f796ef3b182,9772566,standard,moonshotai/Kimi-K3.1-Pro,none,b862aeca6a8eeac5cb8f64d1,"Sports Memorabilia, Cards & Fan Shop",33.0,17.0,counter,25.0,counter,28.0,1
+59cea8d087a2056de8,6730835,standard,moonshotai/Kimi-K3.1-Pro,none,ad3f6880af913fa4eee47e76,"Sports Memorabilia, Cards & Fan Shop",49.99,17.0,decline,,counter,39.99,0
+5a7ea13e160a6abf12,3427185,standard,moonshotai/Kimi-K3.1-Pro,none,5c0517ace15140b3369bb9a2,"Sports Memorabilia, Cards & Fan Shop",45.0,32.0,accept,,counter,38.0,0
+5bdcc89643c8b88227,4525246,standard,moonshotai/Kimi-K3.1-Pro,none,40d73ed3303cfff592d6c381,Toys & Hobbies,24.0,15.0,counter,20.0,counter,20.0,1
+5d535c725bf2abd399,3515660,standard,moonshotai/Kimi-K3.1-Pro,none,e73332c817e0b0b3ce9fa854,Collectibles,29.99,20.0,accept,,counter,24.99,0
+5d635b26adc3750eda,3291358,standard,moonshotai/Kimi-K3.1-Pro,none,25312fe878e6adca9f5c6702,"Sports Memorabilia, Cards & Fan Shop",14.99,8.0,decline,,counter,12.0,0
+5e058aef027f7d295f,9421369,standard,moonshotai/Kimi-K3.1-Pro,none,cbca71b3169f9b3a8945a059,"Sports Memorabilia, Cards & Fan Shop",34.99,22.0,counter,31.99,counter,29.99,1
+5e101a74945ccbbad7,9870727,standard,moonshotai/Kimi-K3.1-Pro,none,00f74ed531d7c3fb0688fc21,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,counter,75.0,0
+5e17c3b67570c124cb,7562875,standard,moonshotai/Kimi-K3.1-Pro,none,535d396b46c744bdd2867e57,"Clothing, Shoes & Accessories",29.99,17.99,accept,,counter,24.99,0
+5e5639d6a96d8b4403,9236351,standard,moonshotai/Kimi-K3.1-Pro,none,7d0530b97c7aac0405754a8a,"Clothing, Shoes & Accessories",35.0,20.0,accept,,counter,30.0,0
+5f545bd13e3d06c9e3,6345019,standard,moonshotai/Kimi-K3.1-Pro,none,bec32895ce94d0ac399b58c5,Books,14.95,5.55,accept,,counter,12.95,0
+5f5b38ef82364ba2a6,9756108,standard,moonshotai/Kimi-K3.1-Pro,none,2912fcd4e6f89576f0a09683,Toys & Hobbies,39.99,35.0,accept,,counter,37.99,0
+5fa39caea6c5ed6467,9464875,standard,moonshotai/Kimi-K3.1-Pro,none,4d2eb6ba9bdf3965a350c6c5,"Sports Memorabilia, Cards & Fan Shop",34.99,12.88,decline,,counter,24.99,0
+5faf0f2250d874341b,5919218,standard,moonshotai/Kimi-K3.1-Pro,none,326d151714f82c3d555bf2a3,Music,8.0,6.0,accept,,accept,,1
+607af9935cbb4876ee,6592830,standard,moonshotai/Kimi-K3.1-Pro,none,b3895f646f0fb0b4e5c72f71,Coins & Paper Money,139.95,120.0,accept,,counter,134.95,0
+619bf5db850d42e108,6738608,standard,moonshotai/Kimi-K3.1-Pro,none,6de0e0fc094fd078e53519df,Collectibles,41.99,22.0,accept,,counter,34.99,0
+61a2609fe198b7838d,8928770,standard,moonshotai/Kimi-K3.1-Pro,none,14735746bb1a1841e3b4dba5,Collectibles,125.0,101.0,decline,,counter,115.0,0
+61eb16118a3583899a,9854100,standard,moonshotai/Kimi-K3.1-Pro,none,786276d0e37cd99c13a349fb,Business & Industrial,49.99,40.0,accept,,counter,45.0,0
+61ec78220a9c1ebedd,10584705,standard,moonshotai/Kimi-K3.1-Pro,none,d60fe68aa1f6cd7baee75209,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,counter,35.0,counter,44.99,1
+62a65a69704795cf53,5183108,standard,moonshotai/Kimi-K3.1-Pro,none,5d54c26f524ffd537a2b0c68,Collectibles,59.99,48.0,accept,,counter,54.99,0
+63107bae785bf73c56,9420369,standard,moonshotai/Kimi-K3.1-Pro,none,abd88b2187df671fbbc12fc2,Collectibles,4.0,2.5,accept,,counter,3.5,0
+63e14ff6af638cd1e5,9333278,standard,moonshotai/Kimi-K3.1-Pro,none,174cb0b3adda9878a852137a,"Clothing, Shoes & Accessories",27.09,18.0,accept,,counter,22.54,0
+655c4abc6e047bb403,2670601,standard,moonshotai/Kimi-K3.1-Pro,none,4bdd7967b94d71abe0239d8c,"Sports Memorabilia, Cards & Fan Shop",50.0,19.99,decline,,counter,40.0,0
+68515e83fccf55b63d,9445261,standard,moonshotai/Kimi-K3.1-Pro,none,a8659767bc05523a17e7c449,"Sports Memorabilia, Cards & Fan Shop",35.0,20.0,counter,25.0,counter,28.0,1
+68901612da3c738f1a,1119047,standard,moonshotai/Kimi-K3.1-Pro,none,7dc4bb84d24d2570b0e51ed2,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,counter,12.5,0
+6b4be3dab40d86540c,8485172,standard,moonshotai/Kimi-K3.1-Pro,none,58ed7aabbd7d947c402dcf30,Toys & Hobbies,13.99,10.0,counter,12.0,counter,12.99,1
+6bc44c503083c8977d,9421369,standard,moonshotai/Kimi-K3.1-Pro,none,e03bd5d45742bee19358477f,"Sports Memorabilia, Cards & Fan Shop",34.99,25.0,counter,32.0,counter,30.0,1
+6d0244da9a7bee178f,367121,standard,moonshotai/Kimi-K3.1-Pro,none,116e08ec260f7935828c166b,Books,49.95,34.5,accept,,counter,44.95,0
+6d4975d3bcc25553ec,6905792,standard,moonshotai/Kimi-K3.1-Pro,none,0bf941b94e6e6c2fd617d8eb,Collectibles,199.0,125.0,accept,,counter,175.0,0
+6d78588f71368c96aa,5772251,standard,moonshotai/Kimi-K3.1-Pro,none,d5c1e5546c9bf23c8774fce6,Collectibles,145.0,120.0,accept,,counter,135.0,0
+6ea64a4eb22ae1303f,7739899,standard,moonshotai/Kimi-K3.1-Pro,none,b12d2b790b3a9230f1831d0a,Collectibles,75.85,44.5,accept,,counter,64.5,0
+71221ad45c51e73ac7,2887883,standard,moonshotai/Kimi-K3.1-Pro,none,6f312c83cd6931811a88a781,"Sports Memorabilia, Cards & Fan Shop",125.0,125.0,accept,,accept,,1
+716c2237b104e47232,10211804,standard,moonshotai/Kimi-K3.1-Pro,none,0ea33b5240ad5029f8423336,"Sports Memorabilia, Cards & Fan Shop",59.99,39.25,accept,,counter,49.99,0
+71c0601a075726a5cf,8064754,standard,moonshotai/Kimi-K3.1-Pro,none,6af34114f9cf250d4b3f7020,Entertainment Memorabilia,13.12,11.0,accept,,accept,,1
+770745e220a93a523b,5772251,standard,moonshotai/Kimi-K3.1-Pro,none,e9b0ee70b914d9b4ec291000,Collectibles,26.49,18.0,counter,22.0,counter,23.49,1
+7800c23e2c69936bdb,9870727,standard,moonshotai/Kimi-K3.1-Pro,none,33c5bdfa3027602973eaeffd,"Sports Memorabilia, Cards & Fan Shop",74.99,20.0,decline,,counter,64.99,0
+781db9aab8a979a4a9,79285,standard,moonshotai/Kimi-K3.1-Pro,none,3ad57cb87632bd43f840e34d,Toys & Hobbies,27.0,22.0,accept,,counter,24.0,0
+7847a0ba92d1fb5d3f,688180,standard,moonshotai/Kimi-K3.1-Pro,none,66d6ec3d558438bba22561b3,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,counter,250.0,1
+78b069aca718f7a778,8064754,standard,moonshotai/Kimi-K3.1-Pro,none,c55a7045980c98d8d7464d11,Entertainment Memorabilia,13.81,12.99,accept,,accept,,1
+791945484c3321657a,8994639,standard,moonshotai/Kimi-K3.1-Pro,none,ab27ca93b89eaba5746db167,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,counter,22.99,0
+798c1f1b5f91b83735,8994639,standard,moonshotai/Kimi-K3.1-Pro,none,fa572f037cb4f38b808d41b1,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,accept,,counter,65.0,0
+7997f9e55c18587840,7739899,standard,moonshotai/Kimi-K3.1-Pro,none,5ef735531ca0c5c5d83bb85f,Collectibles,27.45,15.0,accept,,counter,22.45,0
+7a8f2d913edef72966,10070749,standard,moonshotai/Kimi-K3.1-Pro,none,3057fd747647e84ba1df9874,"Sports Memorabilia, Cards & Fan Shop",20.0,12.0,accept,,counter,16.0,0
+7b7bfabe363ca20eef,6575705,standard,moonshotai/Kimi-K3.1-Pro,none,d28bf5062b85846827ff1562,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,counter,15.99,0
+7b9a81e30ea8f17572,10546831,standard,moonshotai/Kimi-K3.1-Pro,none,aba160da0ae279fe6da3be9e,"Sports Memorabilia, Cards & Fan Shop",18.95,17.0,accept,,accept,,1
+7bbf1daa064e9b8eda,9854100,standard,moonshotai/Kimi-K3.1-Pro,none,c82d3fc4625b876e57d07b7b,Business & Industrial,49.99,32.54,accept,,counter,44.99,0
+7c9c1a36ef641e1a60,10408534,standard,moonshotai/Kimi-K3.1-Pro,none,9abb38e1e5816b20a17d1c1a,Coins & Paper Money,299.0,279.0,accept,,accept,,1
+7cc9055a9ddc051f66,9420369,standard,moonshotai/Kimi-K3.1-Pro,none,a19878951730e953e8c53d95,Collectibles,4.0,2.25,accept,,counter,3.0,0
+7cfaafc4968b5b23ee,4205225,standard,moonshotai/Kimi-K3.1-Pro,none,5386a86da0c24716bba86f94,Pottery & Glass,295.0,200.0,counter,225.0,counter,250,1
+7daf8d1bc1653bc192,6733813,standard,moonshotai/Kimi-K3.1-Pro,none,a16d511550c26f434126dfc5,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,counter,75.0,0
+7f656a2d73b454971f,10408534,standard,moonshotai/Kimi-K3.1-Pro,none,5663bfc6815f666d80cf6c01,Coins & Paper Money,65.0,55.0,accept,,counter,60.0,0
+80734ba1fb41985df4,6078026,standard,moonshotai/Kimi-K3.1-Pro,none,400360c92bb2ba52ec63c00e,Collectibles,34.99,27.0,accept,,counter,31.99,0
+811ce125552573ea30,10315603,standard,moonshotai/Kimi-K3.1-Pro,none,2c9cb78990b8ad739ea62f10,"Clothing, Shoes & Accessories",14.99,9.99,accept,,counter,12.49,0
+819bd4015d278efbab,10626011,standard,moonshotai/Kimi-K3.1-Pro,none,386beee6925cac0328b7cba0,"Sports Memorabilia, Cards & Fan Shop",6.95,4.0,accept,,counter,5.95,0
+81af1e7cbc515a3b04,5919218,standard,moonshotai/Kimi-K3.1-Pro,none,675856c035eda295ffa1c794,Music,10.0,6.0,counter,9.0,counter,8.0,1
+824baa476ada99fd01,4482974,standard,moonshotai/Kimi-K3.1-Pro,none,998688493ecba3ade8127963,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,moonshotai/Kimi-K3.1-Pro,none,68e8e5772a7be8807f0192ca,Collectibles,76.0,65.0,accept,,counter,70.0,0
+85484e9645bad8d036,3291358,standard,moonshotai/Kimi-K3.1-Pro,none,0e4bc3a9a9d540e34a2116d0,"Sports Memorabilia, Cards & Fan Shop",9.99,3.99,counter,4.99,counter,6.99,1
+85eeffb05aee985c13,931986,standard,moonshotai/Kimi-K3.1-Pro,none,ebcaa903268b5d01c1736d4b,Stamps,3.25,2.5,accept,,accept,,1
+867e40a0a88437fa9a,8064754,standard,moonshotai/Kimi-K3.1-Pro,none,b2cc00fc52e582a9b81b33fa,Entertainment Memorabilia,17.28,11.0,accept,,counter,14.99,0
+86aad99a230deba3e5,9238018,standard,moonshotai/Kimi-K3.1-Pro,none,42180ad0e895781c2f236df8,Collectibles,169.99,140.0,counter,145.0,counter,155.0,1
+86f102718e1f2377e8,5280029,standard,moonshotai/Kimi-K3.1-Pro,none,216b91adb8a042ea3d31187f,Books,16.95,11.0,accept,,counter,13.95,0
+87ffe3f69de78d7292,2163837,standard,moonshotai/Kimi-K3.1-Pro,none,66efae94ce15318fdd8f0e6a,Pottery & Glass,275.0,200.0,accept,,counter,250.0,0
+886e528489393ff0c7,9952932,standard,moonshotai/Kimi-K3.1-Pro,none,9c6b9906696a1a7834c32ac2,Antiques,285.0,200.0,accept,,counter,250.0,0
+895f64d5314bd916e6,10211804,standard,moonshotai/Kimi-K3.1-Pro,none,1de1035d37b1138517e8524a,"Sports Memorabilia, Cards & Fan Shop",129.99,109.0,accept,,counter,119.99,0
+898fd0fc84ddf84ffc,4662822,standard,moonshotai/Kimi-K3.1-Pro,none,17586f32a81e0b3c696083f6,"Sports Memorabilia, Cards & Fan Shop",6.0,4.0,counter,5.0,counter,5.0,1
+89920a60ddf046fcc0,9236351,standard,moonshotai/Kimi-K3.1-Pro,none,87c125391a68b08c41233279,"Clothing, Shoes & Accessories",20.0,15.0,accept,,counter,18.0,0
+8adca6d1bc749bb967,4859975,standard,moonshotai/Kimi-K3.1-Pro,none,d685f970dd0e527b0d3cd688,Collectibles,15.99,14.0,accept,,accept,,1
+8ae98cc5650a9e36bb,6327358,standard,moonshotai/Kimi-K3.1-Pro,none,419da5db47e9a3a22d671f66,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,counter,28.99,0
+8b9d58d66b255f7ca7,5747181,standard,moonshotai/Kimi-K3.1-Pro,none,ae390a3db44272301df75aeb,Collectibles,65.0,35.0,accept,,counter,55.0,0
+8bfe0004ab9c5d9dee,8037778,standard,moonshotai/Kimi-K3.1-Pro,none,bba7c8329f7e6e9c3bcb422d,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,counter,44.99,0
+8cca7906136f7ede3b,5011627,standard,moonshotai/Kimi-K3.1-Pro,none,7f3b7287db8021d9829417a3,Collectibles,441.0,300.0,accept,,counter,400.0,0
+8dc3f0cb5dc4095a62,490106,standard,moonshotai/Kimi-K3.1-Pro,none,cb1657264532074c9f4e5f08,Coins & Paper Money,134.0,115.0,accept,,counter,125.0,0
+8f5ed4d74f76ab89e4,4613815,standard,moonshotai/Kimi-K3.1-Pro,none,77f93b2d7ac6ebdce9ccafd3,Pottery & Glass,50.0,35.0,accept,,counter,45.0,0
+8f863e20cee6b204e8,5183108,standard,moonshotai/Kimi-K3.1-Pro,none,e9160e46c337046ec4174c3e,Collectibles,12.99,8.0,accept,,counter,10.99,0
+8f90b8b1da2b70847a,288708,standard,moonshotai/Kimi-K3.1-Pro,none,17d180273cc95311c50508a9,"Clothing, Shoes & Accessories",19.99,15.0,accept,,counter,17.99,0
+8fa8a1184a9969b85c,5280029,standard,moonshotai/Kimi-K3.1-Pro,none,bed44c79fa2c5bbf5828735e,Books,11.95,7.5,accept,,counter,9.95,0
+908b39aa3bb27e2e2f,5183108,standard,moonshotai/Kimi-K3.1-Pro,none,57024ee5c780627927529c47,Collectibles,11.99,8.5,accept,,counter,10.5,0
+91c4eafa9563a39f42,10546831,standard,moonshotai/Kimi-K3.1-Pro,none,26470f694657d21bd39b590e,"Sports Memorabilia, Cards & Fan Shop",7.95,6.5,accept,,counter,7.25,0
+91c58d663de5405027,2670601,standard,moonshotai/Kimi-K3.1-Pro,none,bcb77cd5e8aeb1af5435c99a,"Sports Memorabilia, Cards & Fan Shop",55.0,37.0,counter,42.0,counter,48.0,1
+92be831194538519dd,2205833,standard,moonshotai/Kimi-K3.1-Pro,none,c08cd84f6656b7fbc2e0877c,"Sports Memorabilia, Cards & Fan Shop",12.99,7.01,accept,,counter,10.99,0
+93eb8d769c4563e6a5,4205225,standard,moonshotai/Kimi-K3.1-Pro,none,07a0a620e3c54ebdc4e91bb3,Pottery & Glass,169.0,85.0,decline,,counter,135.0,0
+95520d965e781edf13,8037778,standard,moonshotai/Kimi-K3.1-Pro,none,d1b947803f7a7cd72d610b29,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,counter,49.99,0
+97cd242eea01f6d977,9238018,standard,moonshotai/Kimi-K3.1-Pro,none,6cb395ae964a4434db15d741,Collectibles,29.99,18.02,accept,,counter,24.99,0
+98e62f2dfad9eb1e4f,8540501,standard,moonshotai/Kimi-K3.1-Pro,none,26083ceda078fb1f758de325,Collectibles,24.0,12.0,accept,,counter,20.0,0
+99cb50abbd0be2df0a,10211804,standard,moonshotai/Kimi-K3.1-Pro,none,1e90172fcfaa6daf273a4f74,"Sports Memorabilia, Cards & Fan Shop",99.95,90.0,accept,,counter,95.0,0
+9ece1097e7143497a4,9206074,standard,moonshotai/Kimi-K3.1-Pro,none,6382f0e801f0e39a97c16baa,Collectibles,168.0,135.5,decline,,counter,155.0,0
+9f36075dcc60e5c2d6,9952932,standard,moonshotai/Kimi-K3.1-Pro,none,94a77b70946d7eb23d4c7611,Antiques,450.0,200.0,accept,,counter,400.0,0
+a0810065f887ab3806,10626011,standard,moonshotai/Kimi-K3.1-Pro,none,139481ea96e4d2a51d66221e,"Sports Memorabilia, Cards & Fan Shop",14.95,10.23,accept,,counter,12.95,0
+a0a350f742ec978c88,2165783,standard,moonshotai/Kimi-K3.1-Pro,none,efa33fb402a1b77443827eec,Antiques,325.0,285.0,accept,,counter,305.0,0
+a0e6f7f9dd832b0047,2165783,standard,moonshotai/Kimi-K3.1-Pro,none,13e8e1e2f286e8bf4e1c5c70,Antiques,98.0,80.0,accept,,counter,90.0,0
+a1072b717131ae855e,8032648,standard,moonshotai/Kimi-K3.1-Pro,none,d4e2140356516880ba6878e9,"Sports Memorabilia, Cards & Fan Shop",59.99,52.0,accept,,counter,56.99,0
+a1cdc29a5fcf17b8f0,8928770,standard,moonshotai/Kimi-K3.1-Pro,none,4c479fe8703d5edcdbdde483,Collectibles,245.0,150.0,accept,,counter,220.0,0
+a5654b985124ae2e84,5999711,standard,moonshotai/Kimi-K3.1-Pro,none,b4abd4ccea70bc08cf214512,Antiques,55.0,35.0,counter,40.0,counter,45.0,1
+a649213cf9778f5427,8951303,standard,moonshotai/Kimi-K3.1-Pro,none,480fc6821fe73a65b43dca8e,Collectibles,5.0,3.0,accept,,counter,4.0,0
+a6cfa7bdacf54c6545,7239290,standard,moonshotai/Kimi-K3.1-Pro,none,e35f2c1104b9ec6149db3b6d,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,counter,3.25,0
+a76a4681785d035d61,7239290,standard,moonshotai/Kimi-K3.1-Pro,none,88ea2e177ae24d9332ea153f,"Sports Memorabilia, Cards & Fan Shop",3.49,1.25,counter,3.0,counter,2.75,1
+a84f05d9512f545981,254797,standard,moonshotai/Kimi-K3.1-Pro,none,e7bfdef99c8b5f5c8ca9e143,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,counter,13.49,0
+a87fbc95df0782ef12,7085583,standard,moonshotai/Kimi-K3.1-Pro,none,4854c3f9a3dce872d22d6098,Collectibles,74.99,35.0,accept,,counter,64.99,0
+a93479a6ef75fa51dd,1756644,standard,moonshotai/Kimi-K3.1-Pro,none,1bcfd584bc6fe580d3bbea8e,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+aaa586d6cb568bdca2,7164762,standard,moonshotai/Kimi-K3.1-Pro,none,20661e436604b4ce85d05b55,"Sports Memorabilia, Cards & Fan Shop",50.0,26.0,counter,35.0,counter,40.0,1
+ab02a8c4d805ec2d5a,688180,standard,moonshotai/Kimi-K3.1-Pro,none,cd2588bc9653b76a37c8a240,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,counter,75.0,1
+ac5101cc0c6e28c98d,7039617,standard,moonshotai/Kimi-K3.1-Pro,none,e3bd6a052bff71b55cc1d09d,Toys & Hobbies,17.0,14.0,accept,,counter,15.0,0
+ac808b26492c9653ca,6905792,standard,moonshotai/Kimi-K3.1-Pro,none,0b56ba5317a028c1cc07170e,Collectibles,149.95,125.0,accept,,counter,139.95,0
+ae272f1ed461838ad2,3577571,standard,moonshotai/Kimi-K3.1-Pro,none,86a0161db389713ab991183e,Entertainment Memorabilia,39.99,20.0,counter,32.5,counter,32.99,1
+aee9662523ac00b2a2,2891352,standard,moonshotai/Kimi-K3.1-Pro,none,1e0df96e8e764c1479193e07,Collectibles,12.99,9.5,accept,,counter,11.5,0
+b0454fa79b52b0aee8,1447006,standard,moonshotai/Kimi-K3.1-Pro,none,c0d31c4ba0036d77b5501c44,Collectibles,18.0,15.0,counter,16.0,accept,,0
+b0795e6acc920ad020,4613815,standard,moonshotai/Kimi-K3.1-Pro,none,7f276c44166603dafa7b640f,Pottery & Glass,20.0,8.0,counter,12.0,counter,15.0,1
+b196137c2a4e8f5ee9,3515660,standard,moonshotai/Kimi-K3.1-Pro,none,f845f65b4840025206d8e4ba,Collectibles,59.99,45.0,accept,,counter,54.99,0
+b1f57552ddd7a02761,2600176,standard,moonshotai/Kimi-K3.1-Pro,none,c840b1d5d441793f115c18de,Books,9.99,6.5,accept,,counter,8.5,0
+b231c0e1d8129b355e,5280029,standard,moonshotai/Kimi-K3.1-Pro,none,fc26e2e4219382196793fc68,Books,22.95,18.99,accept,,counter,20.99,0
+b2beeadf34b5b976d7,2600176,standard,moonshotai/Kimi-K3.1-Pro,none,3ed0c9f05f5568bde066562f,Books,9.99,6.0,accept,,counter,8.0,0
+b316f81423b4e6d032,8117517,standard,moonshotai/Kimi-K3.1-Pro,none,7153c1911e73fd7e4328d47e,Pottery & Glass,19.99,12.0,accept,,counter,16.99,0
+b3a1910ef8ac39e5e8,5403197,standard,moonshotai/Kimi-K3.1-Pro,none,4fccc0766df12c05f50752b2,"Sports Memorabilia, Cards & Fan Shop",10.0,5.0,decline,,counter,8.0,0
+b666a819d93c6e8584,8952298,standard,moonshotai/Kimi-K3.1-Pro,none,87b38490c0fb814193c7107a,"Clothing, Shoes & Accessories",19.99,16.5,decline,,counter,18.99,0
+b6b76b5c5d0444f72c,6327358,standard,moonshotai/Kimi-K3.1-Pro,none,e9f81302fa04f8cf4b3d98b8,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,counter,14.99,0
+b6d9aa166c436fc558,6490051,standard,moonshotai/Kimi-K3.1-Pro,none,56f8993d1e9dfa09d60d4a76,"Sports Memorabilia, Cards & Fan Shop",24.99,9.99,accept,,counter,19.99,0
+b769302821064bf5b2,4981980,standard,moonshotai/Kimi-K3.1-Pro,none,b3591fef8b7d1e15aa25c133,Collectibles,34.75,15.0,counter,28.0,counter,28.0,1
+b7bcc6794b33af8e2e,10691052,standard,moonshotai/Kimi-K3.1-Pro,none,f9a1ccfa9b3fa1dc977e574e,Sporting Goods,40.0,34.0,accept,,counter,37.0,0
+b888a17e2107c87b84,288708,standard,moonshotai/Kimi-K3.1-Pro,none,34cf7aa0de25e7e2854d5f2b,"Clothing, Shoes & Accessories",29.99,24.25,accept,,counter,27.0,0
+b89d0efcf02278888f,8117517,standard,moonshotai/Kimi-K3.1-Pro,none,b2f72abb7d04b7528f20b317,Pottery & Glass,19.99,14.75,accept,,counter,17.99,0
+ba6c14a57f3abb39df,923775,standard,moonshotai/Kimi-K3.1-Pro,none,9ce75fce85098971458d29f3,Coins & Paper Money,125.0,90.0,accept,,counter,110.0,0
+ba7adb8e6ddd17db20,2887883,standard,moonshotai/Kimi-K3.1-Pro,none,602359467ac1d55fdf8e1138,"Sports Memorabilia, Cards & Fan Shop",425.0,385.0,accept,,counter,405.0,0
+ba9dd2a54183395411,3515660,standard,moonshotai/Kimi-K3.1-Pro,none,de929707c5340b9118500499,Collectibles,18.0,14.0,accept,,counter,16.0,0
+bab98103f37f1c9b06,254797,standard,moonshotai/Kimi-K3.1-Pro,none,9d8c4bc23cd77212fb96be60,"Sports Memorabilia, Cards & Fan Shop",14.5,12.0,accept,,counter,13.25,0
+bad76924c6ba7cfd80,1756644,standard,moonshotai/Kimi-K3.1-Pro,none,85e5ccd95531c191260c1563,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,decline,,0
+bc0053d54b5fb540b7,8952298,standard,moonshotai/Kimi-K3.1-Pro,none,cc341a8971b60960f5e2abb3,"Clothing, Shoes & Accessories",29.99,15.0,decline,,counter,22.99,0
+bcf8d18fe763d393f2,4415792,standard,moonshotai/Kimi-K3.1-Pro,none,2ddb5fef9d80f26feb2c705c,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,counter,16.99,0
+be479dbfdbe2087ac9,6733813,standard,moonshotai/Kimi-K3.1-Pro,none,72a301c941addbf364aeccaa,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,counter,100.0,0
+bf7724f6b15f439b39,4205225,standard,moonshotai/Kimi-K3.1-Pro,none,ac5d6fe238b6202cae028640,Pottery & Glass,275.0,130.0,decline,,counter,220.0,0
+c007477858e6995e35,3082610,standard,moonshotai/Kimi-K3.1-Pro,none,bacdfed7e58d32dce5b364ac,Collectibles,14.57,9.25,counter,10.5,counter,11.99,1
+c1522f2c9968f730b4,1461416,standard,moonshotai/Kimi-K3.1-Pro,none,70ffe3131a3a0e3e99e258e4,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,counter,24.99,0
+c25b0c8fbd70f4b5dc,6345019,standard,moonshotai/Kimi-K3.1-Pro,none,7aaf74d56eff8d63ca52c28a,Books,14.95,10.0,accept,,counter,12.95,0
+c325bfdb952fc86738,2205833,standard,moonshotai/Kimi-K3.1-Pro,none,77c468e35fb6473fa56e95a6,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+c4e48bd71d28f2b18a,2191022,standard,moonshotai/Kimi-K3.1-Pro,none,9b6809830b58aacb8f27fdaf,Jewelry & Watches,28.0,22.0,accept,,counter,26.0,0
+c556f268bee3192655,5079293,standard,moonshotai/Kimi-K3.1-Pro,none,4aae0e42508f27003c3b7ca5,Toys & Hobbies,44.99,37.0,accept,,counter,40.99,0
+c5ef7ac6ec63e11c6e,5780906,standard,moonshotai/Kimi-K3.1-Pro,none,23d902a9742fd996b23dd2e3,Books,9.99,7.0,accept,,counter,8.5,0
+c9116fa017a4772822,5772251,standard,moonshotai/Kimi-K3.1-Pro,none,3415547f5f7a7df0e42f2265,Collectibles,27.49,22.5,accept,,counter,24.99,0
+ca11d4ca03d98b86f6,345674,standard,moonshotai/Kimi-K3.1-Pro,none,9baa352c3458690e71e95728,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,accept,,counter,42.99,0
+cb3ef849f2dc00cc0c,9333278,standard,moonshotai/Kimi-K3.1-Pro,none,034aff9c4722f3ca29bf608c,"Clothing, Shoes & Accessories",27.89,22.0,accept,,counter,24.95,0
+cb5628fbefbbce2bde,3125943,standard,moonshotai/Kimi-K3.1-Pro,none,719d0f9e0227ce598ac3a576,"Clothing, Shoes & Accessories",21.99,12.5,counter,17.5,counter,17.99,1
+cbb2dda2268a2421d0,923775,standard,moonshotai/Kimi-K3.1-Pro,none,b75d112d878e5070d791f69c,Coins & Paper Money,325.0,295.0,accept,,counter,310.0,0
+cbc848a68a1688c34f,7085583,standard,moonshotai/Kimi-K3.1-Pro,none,d6451031e618b3cd689102e3,Collectibles,149.0,100.0,accept,,counter,135.0,0
+cc32294775fadcd29a,3125943,standard,moonshotai/Kimi-K3.1-Pro,none,4353ad3fa04391403c85d5c2,"Clothing, Shoes & Accessories",16.99,12.5,accept,,counter,14.99,0
+cc3288ad5f28593d78,5999711,standard,moonshotai/Kimi-K3.1-Pro,none,f77ed95ea69112eec801f076,Antiques,65.0,40.0,accept,,counter,55.0,0
+cee852df1d7fc80760,5780906,standard,moonshotai/Kimi-K3.1-Pro,none,063a8edaeae669be12919b10,Books,9.99,7.0,accept,,counter,8.99,0
+cf6567e27e447195f5,2891352,standard,moonshotai/Kimi-K3.1-Pro,none,4ed3e8a936d6f2e13b5fae5b,Collectibles,12.99,11.75,accept,,accept,,1
+cfd59ea4576ff4d077,4764681,standard,moonshotai/Kimi-K3.1-Pro,none,49acc6b0553e90e5a9520d63,"Sports Memorabilia, Cards & Fan Shop",7.99,2.0,counter,4.0,counter,5.99,1
+d0a0939db72a368d77,6730835,standard,moonshotai/Kimi-K3.1-Pro,none,63b2df8e980fc68a3dbc7b31,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,counter,49.99,0
+d1089eb984c6e58bc9,6440333,standard,moonshotai/Kimi-K3.1-Pro,none,e3aceb820abc36f46fbd9cb6,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,counter,4.0,0
+d1bbec8809a46ef6a2,6575705,standard,moonshotai/Kimi-K3.1-Pro,none,0c8248c541820ffa6fa394ee,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,counter,15.99,0
+d205afd54ca0d715ec,9772566,standard,moonshotai/Kimi-K3.1-Pro,none,1f3cd3ee5627fed04b0d16ce,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,counter,13.0,0
+d24c69195733b156d4,367121,standard,moonshotai/Kimi-K3.1-Pro,none,b93ff3532cec08fa79610d22,Collectibles,29.95,20.0,accept,,counter,24.95,0
+d25c799968c2adce6c,6738608,standard,moonshotai/Kimi-K3.1-Pro,none,6096e70c3e0569a9a1c762ae,Collectibles,39.99,31.0,accept,,counter,35.99,0
+d3fba804e1c5e55c68,8466350,standard,moonshotai/Kimi-K3.1-Pro,none,458891add1ac576f052961ae,Coins & Paper Money,264.99,245.0,accept,,counter,255.0,0
+d5657956c15b064f4b,7739899,standard,moonshotai/Kimi-K3.1-Pro,none,e40174b34e3e09021d7c6caa,Collectibles,36.25,25.0,accept,,counter,31.25,0
+d5ea066813f42c7a85,9464875,standard,moonshotai/Kimi-K3.1-Pro,none,97d45a245f2a5b97975600e6,"Sports Memorabilia, Cards & Fan Shop",64.99,53.01,accept,,counter,59.99,0
+d5ebce8d1f9889de87,7164762,standard,moonshotai/Kimi-K3.1-Pro,none,8d51b8f567eaced60eebddd5,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,counter,65.0,1
+d6b0ed921f9086bf07,2644520,standard,moonshotai/Kimi-K3.1-Pro,none,58273d65d0b9ec047bd866b6,Music,9.99,4.0,accept,,counter,7.99,0
+d788a900d203bc977f,5630040,standard,moonshotai/Kimi-K3.1-Pro,none,97bcdeb00d484c2f35b8626f,Collectibles,39.0,32.0,accept,,counter,36.0,0
+d7b5097daafb5f14a8,10546831,standard,moonshotai/Kimi-K3.1-Pro,none,19fa7111c91380f4b7de7a51,"Sports Memorabilia, Cards & Fan Shop",24.95,16.25,accept,,counter,20.0,0
+d8930aa7d4e3e5220c,5011627,standard,moonshotai/Kimi-K3.1-Pro,none,dec6bc9f1ac7ab14e04ec7d3,Collectibles,341.0,240.0,accept,,counter,300.0,0
+d8cf66429803e3e0d8,1461416,standard,moonshotai/Kimi-K3.1-Pro,none,40ac890e23ca2498bcba4583,"Sports Memorabilia, Cards & Fan Shop",74.99,35.0,counter,40.0,counter,59.99,1
+d91b5f09022b1c44b5,254797,standard,moonshotai/Kimi-K3.1-Pro,none,19fc74c58a7402e059ac0f8e,"Sports Memorabilia, Cards & Fan Shop",58.99,50.0,accept,,counter,54.99,0
+d98533ced8a5376fec,2191022,standard,moonshotai/Kimi-K3.1-Pro,none,9ea7d68365250f5a42d35852,Jewelry & Watches,28.0,19.99,accept,,counter,24.99,0
+d9fe9788dba1289191,10094017,standard,moonshotai/Kimi-K3.1-Pro,none,8b450bdcb12c46b107891984,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,counter,3.49,1
+db683a88ef4203b446,5747181,standard,moonshotai/Kimi-K3.1-Pro,none,85607e9be12c0b4fbfb0ac94,Collectibles,115.0,50.0,accept,,counter,95.0,0
+db7374bcdb3058e837,4981980,standard,moonshotai/Kimi-K3.1-Pro,none,afe7cff847d75e316d6b54e2,Collectibles,24.98,19.98,accept,,counter,22.98,0
+db8bdf1d5989fd345b,7161443,standard,moonshotai/Kimi-K3.1-Pro,none,7bbc8d2e4916e549dee957de,Collectibles,17.5,10.0,accept,,counter,15.0,0
+dc0bb57d2f6652a620,8412608,standard,moonshotai/Kimi-K3.1-Pro,none,2d1f7e2e2f5ab72338dda240,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+dc1643fe1554e506d9,2205833,standard,moonshotai/Kimi-K3.1-Pro,none,fc1aa77b9bf26879847f5248,"Sports Memorabilia, Cards & Fan Shop",19.99,15.0,accept,,counter,17.99,0
+dc761525197c7b60c8,10315603,standard,moonshotai/Kimi-K3.1-Pro,none,f02952bb8acfc923ed266106,"Clothing, Shoes & Accessories",19.99,15.99,accept,,accept,,1
+dce12a6ab07ae79bb9,3697287,standard,moonshotai/Kimi-K3.1-Pro,none,f92257bed5835a590d01dabd,"Clothing, Shoes & Accessories",12.99,9.0,counter,11.0,counter,11.0,1
+dd4e1b1968c807097b,7164762,standard,moonshotai/Kimi-K3.1-Pro,none,343b89a94508532f80682e43,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,counter,65.0,1
+dd7b8ac5a56d1dc8d7,2891352,standard,moonshotai/Kimi-K3.1-Pro,none,06b6775bbbcf042f52a07c84,Music,6.99,4.5,accept,,counter,5.5,0
+df3663c058e2b08a61,5999711,standard,moonshotai/Kimi-K3.1-Pro,none,2021f5c53f807697f2a37b80,Antiques,145.0,113.63,accept,,counter,135.0,0
+df53df2948143f9e24,6078026,standard,moonshotai/Kimi-K3.1-Pro,none,12fe7bf2c28ffe8c83c49df6,Collectibles,34.99,15.0,accept,,counter,25.0,0
+dfab3c057664e7e846,10094017,standard,moonshotai/Kimi-K3.1-Pro,none,fc35d4e24f9fe17ba6dc487e,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,counter,16.99,0
+e0bab35edcbcb3be84,9333278,standard,moonshotai/Kimi-K3.1-Pro,none,b72c52c7c36368dda2a20d45,"Clothing, Shoes & Accessories",28.99,22.0,accept,,counter,25.99,0
+e1522ec1bf04a64347,4859975,standard,moonshotai/Kimi-K3.1-Pro,none,5e32cdb82cb62ec5294e0932,Collectibles,9.99,8.0,accept,,counter,9.0,0
+e1e19165925f42ab53,2097651,standard,moonshotai/Kimi-K3.1-Pro,none,77fb60653f97c51e38896651,Collectibles,22.0,19.5,accept,,counter,21.0,0
+e2211056cca933e4b3,2191022,standard,moonshotai/Kimi-K3.1-Pro,none,d513e40cab9d33621e7f0c9a,Jewelry & Watches,30.0,25.0,accept,,accept,,1
+e332b871b50cbbc1d6,2163837,standard,moonshotai/Kimi-K3.1-Pro,none,7aec50628222623b1317c012,Pottery & Glass,295.0,175.0,accept,,counter,245.0,0
+e3a7248be54fa96eb6,9469203,standard,moonshotai/Kimi-K3.1-Pro,none,eba83757f4f2a7dd0407f09a,Collectibles,55.99,30.0,accept,,counter,45.99,0
+e3cdf8cb37fe3ab998,5630040,standard,moonshotai/Kimi-K3.1-Pro,none,19ae29730d28f8c0534ee5e7,Collectibles,24.0,14.0,counter,20.0,counter,20.0,1
+e4ef4d275f367b2aa5,6327358,standard,moonshotai/Kimi-K3.1-Pro,none,18e6d7b6ebcaf82ad6d178b4,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,counter,22.99,0
+e566ee94c1c9503af7,1355153,standard,moonshotai/Kimi-K3.1-Pro,none,a5b742ac4466b60a9614efcd,Collectibles,34.99,20.0,accept,,counter,29.99,0
+e5ad61c57cff4f88b9,5780906,standard,moonshotai/Kimi-K3.1-Pro,none,27c9225940a5ff94c80f160f,Music,9.99,5.78,accept,,counter,8.99,0
+e66a9dcfb77c53a464,5011627,standard,moonshotai/Kimi-K3.1-Pro,none,1f8ee372f447338cf0b546db,Collectibles,241.0,75.0,accept,,counter,200.0,0
+e6e5cb171cb7a9e30a,1802270,standard,moonshotai/Kimi-K3.1-Pro,none,fc347297ca9b503414827c44,Collectibles,14.95,10.0,counter,13.75,counter,12.95,1
+e710376a43be884390,3577571,standard,moonshotai/Kimi-K3.1-Pro,none,364be566b36eea38302a36a2,Entertainment Memorabilia,29.99,22.5,accept,,counter,26.99,0
+e78d0297c99f84f72f,3427185,standard,moonshotai/Kimi-K3.1-Pro,none,a4585571a47545246898f0cd,"Sports Memorabilia, Cards & Fan Shop",45.0,20.0,counter,40.0,counter,35.0,1
+e7a4de855c5e98d7f4,1447006,standard,moonshotai/Kimi-K3.1-Pro,none,675dc15c8b0b48482da1026c,Collectibles,12.0,11.0,accept,,accept,,1
+e7a5c03bca428600d7,8952298,standard,moonshotai/Kimi-K3.1-Pro,none,c22ffc362b63bebbbb55367d,"Clothing, Shoes & Accessories",29.99,17.0,decline,,counter,24.99,0
+e844f6cc1443d47154,8485172,standard,moonshotai/Kimi-K3.1-Pro,none,78b0d95078fd0d0f14ac0653,Toys & Hobbies,17.99,13.0,counter,15.5,counter,15.99,1
+e9c9fee77dbb8e3c1c,1802270,standard,moonshotai/Kimi-K3.1-Pro,none,5c816d30937e02e13872065c,Collectibles,19.95,15.0,counter,18.75,counter,17.95,1
+eb2d21432b7728e00c,8928770,standard,moonshotai/Kimi-K3.1-Pro,none,353f2f9554ea2a0d1178ab3c,Collectibles,75.0,50.0,accept,,counter,65.0,0
+eb8714b44b4afbc8b3,931986,standard,moonshotai/Kimi-K3.1-Pro,none,082c6413f6135deeaed83aad,Stamps,3.25,2.5,accept,,counter,3.0,0
+ebe88c395ff2b272bb,3291358,standard,moonshotai/Kimi-K3.1-Pro,none,8648036a9362c701b6a54e06,"Sports Memorabilia, Cards & Fan Shop",11.99,8.0,accept,,counter,10.0,0
+ec8910eeaaf69a8ded,2165783,standard,moonshotai/Kimi-K3.1-Pro,none,6dbfdb9a75379714ef54969c,Antiques,295.0,245.0,accept,,counter,270.0,0
+ecc7a2b9f85afef8d7,5079293,standard,moonshotai/Kimi-K3.1-Pro,none,54c17f6314c1b2b06dd83d37,Toys & Hobbies,39.99,27.0,accept,,counter,34.99,0
+ed0fe26c924b8ae398,10315603,standard,moonshotai/Kimi-K3.1-Pro,none,f3b92496f788f6a6af699bcd,"Clothing, Shoes & Accessories",29.99,24.0,accept,,counter,26.99,0
+ed937242bbd7cf7531,931986,standard,moonshotai/Kimi-K3.1-Pro,none,1c897092d374e013eca6d1c1,Stamps,3.59,3.0,accept,,accept,,1
+edc2e0cc49895256f2,1461416,standard,moonshotai/Kimi-K3.1-Pro,none,5e921bc64898c1f858a148b3,"Sports Memorabilia, Cards & Fan Shop",59.99,30.0,accept,,counter,49.99,0
+ef2e625cb5e5706123,2670601,standard,moonshotai/Kimi-K3.1-Pro,none,8039c1280a5cfcb107c55a35,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,counter,12.5,0
+efaebeb52001a7793e,9961243,standard,moonshotai/Kimi-K3.1-Pro,none,d351008ba0e0c69983db0809,"Sports Memorabilia, Cards & Fan Shop",45.0,35.0,accept,,counter,40.0,0
+efcc73d7c31c0ba264,6078026,standard,moonshotai/Kimi-K3.1-Pro,none,a5cdce0ffeb512ff7777bb39,Collectibles,34.99,15.0,accept,,counter,29.99,0
+efef721fd83aa75af5,6490051,standard,moonshotai/Kimi-K3.1-Pro,none,2092406ddf7023a8db510334,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,accept,,counter,39.99,0
+f141bde343ebe93720,4482974,standard,moonshotai/Kimi-K3.1-Pro,none,879466537bbcb0587fffc490,Music,7.0,6.0,accept,,accept,,1
+f1750f769b9b056146,4876129,standard,moonshotai/Kimi-K3.1-Pro,none,50230f61d5bf6179d56a06a5,Collectibles,129.99,110.0,accept,,counter,120.0,0
+f2f0fbfd6f8bb68c6a,6738608,standard,moonshotai/Kimi-K3.1-Pro,none,ea757af68e8d5eca90eeb9f5,Collectibles,44.5,34.5,accept,,counter,39.5,0
+f4bf40b7c21d14f145,8032648,standard,moonshotai/Kimi-K3.1-Pro,none,b5306899745a589c2c614766,"Sports Memorabilia, Cards & Fan Shop",99.99,89.0,accept,,counter,94.99,0
+f52475fa3a7ac7f876,9756108,standard,moonshotai/Kimi-K3.1-Pro,none,457a6f0a5a508c232f3736ab,Toys & Hobbies,14.99,8.0,counter,13.0,counter,12.99,1
+f78b77a4e6a4de9d61,9961243,standard,moonshotai/Kimi-K3.1-Pro,none,f01114501c7842f19dc6af93,"Sports Memorabilia, Cards & Fan Shop",69.99,44.0,accept,,counter,59.99,0
+f7e881b4bd82ac9824,10094017,standard,moonshotai/Kimi-K3.1-Pro,none,fff3e3391e90af62034c2585,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,counter,8.99,1
+f7fbcfa48b59bef868,6575705,standard,moonshotai/Kimi-K3.1-Pro,none,91fb27acf267b5583439cdfd,"Sports Memorabilia, Cards & Fan Shop",9.99,6.0,accept,,counter,8.99,0
+f8b1ae6c4443c9dd59,367121,standard,moonshotai/Kimi-K3.1-Pro,none,08ee7ddf841eb348722456b8,Collectibles,49.95,35.0,accept,,counter,44.95,0
+f9325e56bf3614cc9f,4482974,standard,moonshotai/Kimi-K3.1-Pro,none,91df0cac305d83d8433e4778,Music,8.0,7.0,accept,,accept,,1
+f9b8d9cdb97cfb713c,8412608,standard,moonshotai/Kimi-K3.1-Pro,none,859c0210e4c0b9a95ece977e,"Sports Memorabilia, Cards & Fan Shop",14.99,9.0,accept,,counter,12.99,0
+f9e220a55c32e7f6b1,345674,standard,moonshotai/Kimi-K3.1-Pro,none,90fc00927af7642a180b537a,"Sports Memorabilia, Cards & Fan Shop",119.99,82.0,accept,,counter,99.99,0
+fa0f7a7aea9795cc34,1447006,standard,moonshotai/Kimi-K3.1-Pro,none,6ab9f60bc6ea8fffb27ed1f8,Collectibles,23.0,15.0,counter,20.0,counter,20.0,1
+fa4ffb84389d670862,2163837,standard,moonshotai/Kimi-K3.1-Pro,none,03665bf474cd2a76e80dbf1c,Pottery & Glass,350.0,275.0,accept,,counter,325.0,0
+fadff7dda042f36bb5,288708,standard,moonshotai/Kimi-K3.1-Pro,none,d9fdc02d1405af6bc7bcf7e4,"Clothing, Shoes & Accessories",17.99,15.0,accept,,accept,,1
+fdf75408d32bc6cc6d,8572801,standard,moonshotai/Kimi-K3.1-Pro,none,ee2c2ebc151b057ebb34afe4,Collectibles,149.99,135.0,accept,,counter,142.49,0
+fdfdca1f669b12d07b,10070749,standard,moonshotai/Kimi-K3.1-Pro,none,9df1ae7a6f32cf8573bd5da4,"Sports Memorabilia, Cards & Fan Shop",30.0,20.0,accept,,counter,25.0,0
+ff2f1a403a38ff9f3d,10691052,standard,moonshotai/Kimi-K3.1-Pro,none,6192ab07abcf8439ce119d47,Sporting Goods,35.0,25.0,accept,,counter,30.0,0
+01a9b6e92ae8e797dd,4525246,standard,moonshotai/Kimi-K3.1-Pro,matched5,69674dfdbf0ed6557efc60f2,Toys & Hobbies,30.0,15.0,decline,,accept,,0
+023bb384c5be6bb474,9952932,standard,moonshotai/Kimi-K3.1-Pro,matched5,7c31b3397f49b88ed0ef6194,Antiques,165.0,155.0,accept,,accept,,1
+02b452a9d728a6714e,1355153,standard,moonshotai/Kimi-K3.1-Pro,matched5,aed51cc693622d57f82a0328,Books,34.99,22.0,accept,,accept,,1
+034c34fe95807def32,6592830,standard,moonshotai/Kimi-K3.1-Pro,matched5,3068045273ebbdde87c7211f,Coins & Paper Money,85.95,75.0,accept,,accept,,1
+04b0a3de7b6388a48c,1756644,standard,moonshotai/Kimi-K3.1-Pro,matched5,5ad01babf9caa8575b278576,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+04d47eb79e73c56422,8412608,standard,moonshotai/Kimi-K3.1-Pro,matched5,30bfe35dae258e2a65947859,"Sports Memorabilia, Cards & Fan Shop",19.99,10.0,accept,,counter,15.0,0
+0528bcd9b046027c81,7562875,standard,moonshotai/Kimi-K3.1-Pro,matched5,b7fb72e7114e2050ba178712,"Clothing, Shoes & Accessories",39.99,30.0,accept,,counter,34.99,0
+05b539c89c7082c50f,9870727,standard,moonshotai/Kimi-K3.1-Pro,matched5,a42a564654f7a2a62478321d,"Sports Memorabilia, Cards & Fan Shop",59.99,40.0,accept,,accept,,1
+06f372991ffd248d74,3607897,standard,moonshotai/Kimi-K3.1-Pro,matched5,3808d40bff1c97a9d47ea82d,"Sports Memorabilia, Cards & Fan Shop",44.0,10.0,decline,,decline,,1
+075d03bc0f8be946d2,2097651,standard,moonshotai/Kimi-K3.1-Pro,matched5,e4e94957c9ebf56814c72500,Collectibles,10.0,5.0,accept,,decline,,0
+07a0db16e05491d05c,7239290,standard,moonshotai/Kimi-K3.1-Pro,matched5,ac175194736755cb0d178f60,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,counter,3.25,0
+087e5e5bf7faebc46f,1355153,standard,moonshotai/Kimi-K3.1-Pro,matched5,2b1d5038ebe9dfa7f2b41fdc,Books,34.99,22.0,accept,,accept,,1
+09ef929d4002a90d53,8117517,standard,moonshotai/Kimi-K3.1-Pro,matched5,98a846532793ae400f7c1974,Pottery & Glass,29.99,19.99,accept,,accept,,1
+0a8a94ac4a0412d946,3607897,standard,moonshotai/Kimi-K3.1-Pro,matched5,ddfa95e7022761819f0be256,"Sports Memorabilia, Cards & Fan Shop",12.0,9.0,accept,,accept,,1
+0b0867e668dc95edf1,923775,standard,moonshotai/Kimi-K3.1-Pro,matched5,1ef30fc4b818bff7cc8eae47,Coins & Paper Money,125.0,75.0,accept,,counter,100,0
+0cf900cec139371ff6,6345019,standard,moonshotai/Kimi-K3.1-Pro,matched5,d82888f574012f39a6a67937,Books,14.95,10.5,accept,,accept,,1
+0dd07e63fab5adb90d,3697287,standard,moonshotai/Kimi-K3.1-Pro,matched5,fd71faf315e1e3f64a3bfb94,"Clothing, Shoes & Accessories",19.99,15.0,counter,17.99,counter,18.0,1
+0e94c294c7a060085d,10584705,standard,moonshotai/Kimi-K3.1-Pro,matched5,9b851e2c17da1c76cf470bc1,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,counter,39.99,counter,37,1
+1097b5f2c85ceee313,4981980,standard,moonshotai/Kimi-K3.1-Pro,matched5,89ba358bf515210172b43bc3,Collectibles,125.0,50.0,counter,87.5,counter,85.0,1
+10b11cc606a941199d,7161443,standard,moonshotai/Kimi-K3.1-Pro,matched5,2dc6662134fc72097d817199,Collectibles,19.0,10.0,accept,,counter,16.0,0
+1466e9cf3f44bf6d26,3082610,standard,moonshotai/Kimi-K3.1-Pro,matched5,73c082dbc36e16f097a035c0,Collectibles,25.51,17.0,counter,21.0,counter,20.0,1
+1576dbfda7c0505cc9,5932143,standard,moonshotai/Kimi-K3.1-Pro,matched5,da0d8b2f5a262ec802e63e40,Collectibles,75.0,45.0,accept,,counter,55.0,0
+1601e4754102fb741e,6466959,standard,moonshotai/Kimi-K3.1-Pro,matched5,0b6daff2ba5611921e570be9,Antiques,395.0,300.0,accept,,accept,,1
+1642578c0080a9a365,8951303,standard,moonshotai/Kimi-K3.1-Pro,matched5,9d84793cf28d3546dd9c79b5,Collectibles,5.0,3.0,accept,,accept,,1
+1674be56d57ab560aa,7039617,standard,moonshotai/Kimi-K3.1-Pro,matched5,be1e2e8ccdcbeb50ef4f8d3b,Toys & Hobbies,20.0,15.0,accept,,counter,17.99,0
+16a34cf48d26edc226,7562875,standard,moonshotai/Kimi-K3.1-Pro,matched5,57ec3fb513c11b7c777e08f3,"Clothing, Shoes & Accessories",29.99,15.0,accept,,counter,24.99,0
+1716671177d5110487,6440333,standard,moonshotai/Kimi-K3.1-Pro,matched5,5416b5e974fd85abe736b859,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,accept,,1
+177bbff788001a144e,8540501,standard,moonshotai/Kimi-K3.1-Pro,matched5,f258a384a17079e040463f83,Collectibles,28.0,15.5,accept,,accept,,1
+178f42a4c28e80bd70,9206074,standard,moonshotai/Kimi-K3.1-Pro,matched5,6175bf214cccf3ca552d62c7,Collectibles,148.0,25.0,decline,,counter,135.0,0
+189b5d3c81c6370982,724950,standard,moonshotai/Kimi-K3.1-Pro,matched5,8a39a16358f8321d712b4d35,Stamps,99.99,50.0,accept,,accept,,1
+18f495c09b94c0668c,10070749,standard,moonshotai/Kimi-K3.1-Pro,matched5,8063b1e7a5e0dde552da5401,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,accept,,1
+192821fa8757c9c6b2,5919218,standard,moonshotai/Kimi-K3.1-Pro,matched5,2917004c507ef0b633347710,Music,15.0,10.0,counter,12.0,accept,,0
+19770237158769705e,2887883,standard,moonshotai/Kimi-K3.1-Pro,matched5,c9e76ffc221de76c899b92c9,"Sports Memorabilia, Cards & Fan Shop",150.0,125.0,counter,135.0,accept,,0
+1a4b2e4123e1c31682,7097298,standard,moonshotai/Kimi-K3.1-Pro,matched5,a3aa8c862dd54c7694674c21,Collectibles,34.99,28.0,accept,,accept,,1
+1a96a03ee89974b111,4764681,standard,moonshotai/Kimi-K3.1-Pro,matched5,d987599bb4f8f92acd181e45,"Sports Memorabilia, Cards & Fan Shop",8.99,5.0,accept,,accept,,1
+1b64e324e846963987,6592830,standard,moonshotai/Kimi-K3.1-Pro,matched5,46262b59dc5d250102a367cb,Coins & Paper Money,99.95,80.0,counter,90.0,counter,92.0,1
+1d4fa2bd12dc634d3a,7039617,standard,moonshotai/Kimi-K3.1-Pro,matched5,f1faa30f7169688bf1dba0bf,Toys & Hobbies,33.0,25.0,accept,,counter,28.0,0
+1dd49fbdcb720c31c5,4876129,standard,moonshotai/Kimi-K3.1-Pro,matched5,f43f0e063ca8a9c2b7da8acb,Collectibles,29.99,20.0,counter,25.0,counter,24.99,1
+1ead83cb58b355bc1a,8466350,standard,moonshotai/Kimi-K3.1-Pro,matched5,5ab471c9e88eb700f91701fe,Coins & Paper Money,121.99,111.0,accept,,accept,,1
+1f31c0c2d5f68273c8,490106,standard,moonshotai/Kimi-K3.1-Pro,matched5,23ea326f65545d23874f8f0d,Coins & Paper Money,65.0,40.0,counter,50.0,accept,,0
+1f35a31b1ce7e44261,1119047,standard,moonshotai/Kimi-K3.1-Pro,matched5,bb64b0fe1c8f4145f1c5a103,"Sports Memorabilia, Cards & Fan Shop",85.0,70.0,accept,,accept,,1
+1f416da44a1e7faeb7,7097298,standard,moonshotai/Kimi-K3.1-Pro,matched5,8b0f74c7a9cc539be0c386d6,Collectibles,49.95,40.0,accept,,accept,,1
+214454581477be2576,9238018,standard,moonshotai/Kimi-K3.1-Pro,matched5,6cd56aa72a705a925245c0a3,Collectibles,29.99,10.0,accept,,accept,,1
+22a938285398453f08,4876129,standard,moonshotai/Kimi-K3.1-Pro,matched5,5e0c291fe82fb09ffdd4ef23,Collectibles,29.99,20.0,counter,25.0,counter,23.0,1
+257259f3a4fdd4a2cf,9420369,standard,moonshotai/Kimi-K3.1-Pro,matched5,5916c5fd9b7dab5221a67fd0,Collectibles,4.0,3.0,decline,,accept,,0
+257ab7ff892d0f8aaf,4662822,standard,moonshotai/Kimi-K3.1-Pro,matched5,6acd63fc3bb21f7614fa3264,"Sports Memorabilia, Cards & Fan Shop",8.0,5.0,counter,7.0,counter,6.4,1
+25dd3820ba27830ffd,9961243,standard,moonshotai/Kimi-K3.1-Pro,matched5,070f949fb174347a61d4340a,"Sports Memorabilia, Cards & Fan Shop",149.99,75.0,accept,,decline,,0
+26c635c053cbc5c2c5,8485172,standard,moonshotai/Kimi-K3.1-Pro,matched5,63be87930e0b47306001ba6a,Toys & Hobbies,15.99,13.0,accept,,accept,,1
+26e543848bf67495ab,1802270,standard,moonshotai/Kimi-K3.1-Pro,matched5,9fc066de86ad4942ca929b8d,Collectibles,14.95,12.5,counter,13.75,accept,,0
+27200b5d1e5ff49be4,6466959,standard,moonshotai/Kimi-K3.1-Pro,matched5,84c7e4512ae194ac0d380095,Antiques,595.0,550.0,accept,,accept,,1
+28d38efd85c7d93cf7,6490051,standard,moonshotai/Kimi-K3.1-Pro,matched5,9b8693c47906f7390f46c9aa,"Sports Memorabilia, Cards & Fan Shop",59.99,42.0,accept,,accept,,1
+2aab4f1659b0711485,9469203,standard,moonshotai/Kimi-K3.1-Pro,matched5,a82d5935fd2f04ca279d2aa1,Collectibles,119.0,70.0,accept,,counter,85.0,0
+2b6395abac9961e243,8466350,standard,moonshotai/Kimi-K3.1-Pro,matched5,ac84714fbda8f50f42fcdaf4,Coins & Paper Money,128.99,100.0,accept,,counter,119.99,0
+2bf12ee15bd4e7640b,1119047,standard,moonshotai/Kimi-K3.1-Pro,matched5,7e53ee21cd1625063fb940be,Entertainment Memorabilia,25.0,15.0,accept,,counter,22.5,0
+2db5e6fa561ac65883,2600176,standard,moonshotai/Kimi-K3.1-Pro,matched5,cffa1bc3dff7877b9a72ca82,Books,9.99,6.75,accept,,accept,,1
+2e0ef73096ef69271b,688180,standard,moonshotai/Kimi-K3.1-Pro,matched5,8abb65720f3cdddcf945cce0,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,counter,165.0,0
+2f28ff0ffc65eaea6e,3150151,standard,moonshotai/Kimi-K3.1-Pro,matched5,8d0694e5d40c1221e10d49bf,"Sports Memorabilia, Cards & Fan Shop",19.99,17.05,accept,,accept,,1
+2f5b066242a2c27d37,724950,standard,moonshotai/Kimi-K3.1-Pro,matched5,88c5ad74db6e0316df8f5780,Stamps,99.99,83.0,accept,,accept,,1
+2f6e7e0e8078668498,79285,standard,moonshotai/Kimi-K3.1-Pro,matched5,a1d5d8959e98f5f2598c0e34,Toys & Hobbies,17.0,14.0,accept,,accept,,1
+2fb2450b6e46552fb2,10691052,standard,moonshotai/Kimi-K3.1-Pro,matched5,4b35ce208205103efffd7fbc,Sporting Goods,25.0,15.0,accept,,decline,,0
+2fb8db70aab01eada7,2097651,standard,moonshotai/Kimi-K3.1-Pro,matched5,6eaf172ffe906b1c8d40ce00,Collectibles,14.0,9.0,accept,,accept,,1
+2fbf3543c5360521e7,3577571,standard,moonshotai/Kimi-K3.1-Pro,matched5,6dcac094451925b6bfe11123,Entertainment Memorabilia,19.99,15.0,accept,,counter,18.5,0
+304b733a83722721e1,9421369,standard,moonshotai/Kimi-K3.1-Pro,matched5,d89918d5b4df1be0568043be,"Sports Memorabilia, Cards & Fan Shop",44.99,35.0,accept,,accept,,1
+307c6d50c286f10d1e,7097298,standard,moonshotai/Kimi-K3.1-Pro,matched5,4799bfec73b0caeb4c88c05d,Collectibles,34.99,30.0,accept,,accept,,1
+309c733428d637d2b9,10626011,standard,moonshotai/Kimi-K3.1-Pro,matched5,e31aef56e0dbd7535fa402a4,"Sports Memorabilia, Cards & Fan Shop",24.95,20.0,accept,,accept,,1
+30fa1df9f21ac7de11,6466959,standard,moonshotai/Kimi-K3.1-Pro,matched5,116c83ee17101e402e92f8e6,Antiques,295.0,250.0,accept,,accept,,1
+310efe15ea912e80de,8540501,standard,moonshotai/Kimi-K3.1-Pro,matched5,7ffc46beb94b533e65c558fd,Collectibles,12.0,5.0,accept,,decline,,0
+31422705e2100d1772,9464875,standard,moonshotai/Kimi-K3.1-Pro,matched5,32ac09a17ae5ec282dace320,"Sports Memorabilia, Cards & Fan Shop",29.99,10.0,decline,,decline,,1
+31488f2e0cfbb441a7,2644520,standard,moonshotai/Kimi-K3.1-Pro,matched5,f21da2b2a29e21f81619c719,Music,14.99,10.0,counter,12.0,accept,,0
+32a028b73ecdb78f92,7333426,standard,moonshotai/Kimi-K3.1-Pro,matched5,4754d964d8452c6db84a8d35,Antiques,190.0,93.0,accept,,accept,,1
+34e18faf7f61f46ebc,7333426,standard,moonshotai/Kimi-K3.1-Pro,matched5,642e8e9fd97a595fbfec54c1,Antiques,130.0,60.0,accept,,accept,,1
+353c85ad508c7307d4,5079293,standard,moonshotai/Kimi-K3.1-Pro,matched5,c48167e200a9bd29d2ee3d41,Toys & Hobbies,38.99,26.7,accept,,accept,,1
+35dcb9f13fb1c17138,3697287,standard,moonshotai/Kimi-K3.1-Pro,matched5,dc7df12dc5518b9a35b77f0c,"Clothing, Shoes & Accessories",24.99,15.05,counter,19.99,counter,20.0,1
+364bd6c26710d1717d,10584705,standard,moonshotai/Kimi-K3.1-Pro,matched5,e086250cd985d0c527e71bdb,"Sports Memorabilia, Cards & Fan Shop",75.0,38.0,counter,49.99,accept,,0
+367e4710483f243770,5932143,standard,moonshotai/Kimi-K3.1-Pro,matched5,3f2ea853f0af2e317f02f6a6,Collectibles,80.0,65.0,accept,,accept,,1
+37901b060fb2cefa81,5932143,standard,moonshotai/Kimi-K3.1-Pro,matched5,8a62efe8060866b59a96246a,Collectibles,45.0,30.0,accept,,accept,,1
+3976dec34a04697e63,9772566,standard,moonshotai/Kimi-K3.1-Pro,matched5,ef7e7142ec852a8a8b6295ef,"Sports Memorabilia, Cards & Fan Shop",25.0,17.01,accept,,counter,20.0,0
+39afcda7b79f325bb6,2644520,standard,moonshotai/Kimi-K3.1-Pro,matched5,63b6ffd41e3338e40921e49b,Music,11.99,9.0,accept,,accept,,1
+3a2f2acb6521ec2dd5,9469203,standard,moonshotai/Kimi-K3.1-Pro,matched5,c4eb317e20946154320faefb,Collectibles,160.0,65.0,accept,,counter,130.0,0
+3a3c51bb3186f2ab49,3150151,standard,moonshotai/Kimi-K3.1-Pro,matched5,2df37b8d97568f1419653530,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,accept,,1
+3a8ec290ca4e88565b,8994639,standard,moonshotai/Kimi-K3.1-Pro,matched5,25dfdd4cc0ff7a9820fa876e,"Sports Memorabilia, Cards & Fan Shop",184.99,101.0,counter,145.0,counter,140,1
+3b1f8b85cb8c37ba46,6733813,standard,moonshotai/Kimi-K3.1-Pro,matched5,252320ee383bf951c9349b53,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,accept,,1
+3b339cd3a2d2e09695,345674,standard,moonshotai/Kimi-K3.1-Pro,matched5,6f3bedf68774f62797c982b4,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,counter,42.05,counter,30.0,1
+3b67c46244bc93b8a3,7333426,standard,moonshotai/Kimi-K3.1-Pro,matched5,43a5f9fbc1ec8817e6fbdd4c,Antiques,70.0,30.0,accept,,accept,,1
+3bd080bebe8e64db0a,9756108,standard,moonshotai/Kimi-K3.1-Pro,matched5,72b5af89635dc2128a882d2e,Toys & Hobbies,24.99,19.0,accept,,accept,,1
+3c5248b7778122f0e8,7161443,standard,moonshotai/Kimi-K3.1-Pro,matched5,56cf8d5eaa88ea697935b91e,Collectibles,32.5,22.0,accept,,counter,27.0,0
+3d7244d32d13b3bb56,5630040,standard,moonshotai/Kimi-K3.1-Pro,matched5,24575b239d9bdf3a716cd571,Collectibles,28.0,15.0,accept,,accept,,1
+421a50dd1ea02a7257,5747181,standard,moonshotai/Kimi-K3.1-Pro,matched5,e7f1638a3275b322030e3307,Collectibles,95.0,55.0,accept,,counter,75.0,0
+4255b50a0141e340fb,3607897,standard,moonshotai/Kimi-K3.1-Pro,matched5,4d12c876f6172a3c466b5242,"Sports Memorabilia, Cards & Fan Shop",19.0,13.0,accept,,accept,,1
+429242323dc34536e0,4525246,standard,moonshotai/Kimi-K3.1-Pro,matched5,c12892264d0ab0e3eb767bb9,Toys & Hobbies,30.0,20.0,accept,,accept,,1
+42ce45ac0ea5d17e74,8032648,standard,moonshotai/Kimi-K3.1-Pro,matched5,1367a3b004ed58647294110a,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,accept,,1
+442d2235c2114ff76d,9445261,standard,moonshotai/Kimi-K3.1-Pro,matched5,1fb9ea56422c00b5f0e84238,"Sports Memorabilia, Cards & Fan Shop",39.0,25.0,accept,,accept,,1
+45376e3ffbb8bf350c,5403197,standard,moonshotai/Kimi-K3.1-Pro,matched5,ff17d3018ee5a4eec7cc22e2,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,decline,,counter,45.0,0
+45b0df44eb05c207d4,490106,standard,moonshotai/Kimi-K3.1-Pro,matched5,949b23315605953b59553141,Coins & Paper Money,90.0,83.0,accept,,counter,85,0
+46038c2180e7a3ef75,3125943,standard,moonshotai/Kimi-K3.1-Pro,matched5,20f4cde5c31b8089cf60d1d0,"Clothing, Shoes & Accessories",17.99,15.5,accept,,counter,17,0
+49e39f9712af9c6b8c,8037778,standard,moonshotai/Kimi-K3.1-Pro,matched5,4b1cee1c65f1e1ec7f4067a0,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,accept,,1
+4a03d7cb971fa3c08c,6905792,standard,moonshotai/Kimi-K3.1-Pro,matched5,7ab1aa4fa57f7280ef1a1d4b,Collectibles,165.0,125.0,accept,,accept,,1
+4a7ef5291c90faca13,6440333,standard,moonshotai/Kimi-K3.1-Pro,matched5,fbfd18bf0bc96a2ab4efbb48,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,counter,4.5,0
+4c14ed7061af811c75,724950,standard,moonshotai/Kimi-K3.1-Pro,matched5,9f623e541135fed37ecb69cb,Stamps,119.99,69.0,counter,85.0,accept,,0
+4c980425098797cdc8,4613815,standard,moonshotai/Kimi-K3.1-Pro,matched5,d0e5ceae893eaed1f910a4d1,Pottery & Glass,20.0,12.0,accept,,accept,,1
+4d9cca457b652f4cc3,7085583,standard,moonshotai/Kimi-K3.1-Pro,matched5,ed03b127197aba79ee79e7ae,Collectibles,99.99,40.0,accept,,counter,70.0,0
+4e20064cfdc6373943,4764681,standard,moonshotai/Kimi-K3.1-Pro,matched5,f0bb9f98887bc526829ed9ad,"Sports Memorabilia, Cards & Fan Shop",8.54,2.0,accept,,decline,,0
+4fb4505634697f38d7,3427185,standard,moonshotai/Kimi-K3.1-Pro,matched5,60c80e9c98b133aea145ffb2,"Sports Memorabilia, Cards & Fan Shop",40.0,25.0,counter,33.0,counter,29.0,1
+4fecbecbcadb194d44,9854100,standard,moonshotai/Kimi-K3.1-Pro,matched5,573cb9c0cdd93a5731680d82,Business & Industrial,29.99,20.0,accept,,accept,,1
+502d896cfb20b36d6a,8572801,standard,moonshotai/Kimi-K3.1-Pro,matched5,550db678ee0cfdeeb45c512d,Collectibles,595.0,300.0,accept,,accept,,1
+51dd9260fd35fcfdc1,79285,standard,moonshotai/Kimi-K3.1-Pro,matched5,1e6306ebe43ba76ce7808dbb,Toys & Hobbies,32.0,30.0,accept,,accept,,1
+51dec00a1524d034f3,3150151,standard,moonshotai/Kimi-K3.1-Pro,matched5,dcde8926098ace21d341763f,"Sports Memorabilia, Cards & Fan Shop",39.99,22.5,accept,,counter,25.0,0
+524d413eaf22b75cec,4662822,standard,moonshotai/Kimi-K3.1-Pro,matched5,43e23f4b07247a3ab95e31bf,"Sports Memorabilia, Cards & Fan Shop",7.0,5.0,counter,6.0,accept,,0
+52851400de525adcb6,5403197,standard,moonshotai/Kimi-K3.1-Pro,matched5,408cde06505f7718a3b22e6d,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,accept,,1
+5356dff65c7a0f8f4f,8951303,standard,moonshotai/Kimi-K3.1-Pro,matched5,4846fe8c385c15652dc13b4d,Collectibles,4.0,2.0,accept,,accept,,1
+53738951f4bc7bf748,4415792,standard,moonshotai/Kimi-K3.1-Pro,matched5,2319743457305ceb87d9804f,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,counter,25.0,0
+546557156db628562a,4415792,standard,moonshotai/Kimi-K3.1-Pro,matched5,5a0e27dcf033662fc48b2717,"Sports Memorabilia, Cards & Fan Shop",19.99,14.0,decline,,counter,15.99,0
+55df4d37e772ded072,9236351,standard,moonshotai/Kimi-K3.1-Pro,matched5,8a1fccf8859af7d874392c25,"Clothing, Shoes & Accessories",25.0,19.0,accept,,counter,23.0,0
+563a02b653b6f323d3,10408534,standard,moonshotai/Kimi-K3.1-Pro,matched5,101606ba654ac35835a5d2c3,Coins & Paper Money,59.0,52.0,accept,,counter,55.0,0
+56409ef8be64b0b487,3082610,standard,moonshotai/Kimi-K3.1-Pro,matched5,b4b7037c65a988c9e7ae04a8,Collectibles,10.52,5.0,counter,8.25,decline,,0
+56601a8a46e6dc8293,4859975,standard,moonshotai/Kimi-K3.1-Pro,matched5,9891f55e9b8a32b9051cec20,Collectibles,7.99,7.01,accept,,accept,,1
+57f806590f5ac53131,8572801,standard,moonshotai/Kimi-K3.1-Pro,matched5,bd72eb430352072d7ce21cd1,Collectibles,299.99,150.0,accept,,accept,,1
+58344d8ce398a57109,6730835,standard,moonshotai/Kimi-K3.1-Pro,matched5,51f426bd377c39c8974e8de5,"Sports Memorabilia, Cards & Fan Shop",29.99,9.0,accept,,counter,15,0
+58c3715a0658fecf71,9445261,standard,moonshotai/Kimi-K3.1-Pro,matched5,e13052f771b242e47904655f,"Sports Memorabilia, Cards & Fan Shop",60.0,30.0,accept,,counter,45,0
+59316c4f796ef3b182,9772566,standard,moonshotai/Kimi-K3.1-Pro,matched5,ef5a2033d1dba02f3aae4fff,"Sports Memorabilia, Cards & Fan Shop",33.0,17.0,counter,25.0,counter,23.0,1
+59cea8d087a2056de8,6730835,standard,moonshotai/Kimi-K3.1-Pro,matched5,d4f27b4edb25003420cdb9b5,"Sports Memorabilia, Cards & Fan Shop",49.99,17.0,decline,,counter,30.0,0
+5a7ea13e160a6abf12,3427185,standard,moonshotai/Kimi-K3.1-Pro,matched5,00bd7828a3dbdf6871c459d6,"Sports Memorabilia, Cards & Fan Shop",45.0,32.0,accept,,accept,,1
+5bdcc89643c8b88227,4525246,standard,moonshotai/Kimi-K3.1-Pro,matched5,1a145d406695033a6357e92c,Toys & Hobbies,24.0,15.0,counter,20.0,accept,,0
+5d535c725bf2abd399,3515660,standard,moonshotai/Kimi-K3.1-Pro,matched5,7050bf8add7c260df879a1c0,Collectibles,29.99,20.0,accept,,accept,,1
+5d635b26adc3750eda,3291358,standard,moonshotai/Kimi-K3.1-Pro,matched5,998f6fd154a8d46e352aac09,"Sports Memorabilia, Cards & Fan Shop",14.99,8.0,decline,,accept,,0
+5e058aef027f7d295f,9421369,standard,moonshotai/Kimi-K3.1-Pro,matched5,8ba8d7ec3308765b1a42dc8d,"Sports Memorabilia, Cards & Fan Shop",34.99,22.0,counter,31.99,decline,,0
+5e101a74945ccbbad7,9870727,standard,moonshotai/Kimi-K3.1-Pro,matched5,0ee3cef9c0ab7541b25dc537,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,accept,,1
+5e17c3b67570c124cb,7562875,standard,moonshotai/Kimi-K3.1-Pro,matched5,3ac82aa78518052f0bf54147,"Clothing, Shoes & Accessories",29.99,17.99,accept,,counter,24.99,0
+5e5639d6a96d8b4403,9236351,standard,moonshotai/Kimi-K3.1-Pro,matched5,ef9312ef2411dd2ed75ed91e,"Clothing, Shoes & Accessories",35.0,20.0,accept,,counter,29.95,0
+5f545bd13e3d06c9e3,6345019,standard,moonshotai/Kimi-K3.1-Pro,matched5,e28e8a94d083ed7b1fb61199,Books,14.95,5.55,accept,,counter,7.5,0
+5f5b38ef82364ba2a6,9756108,standard,moonshotai/Kimi-K3.1-Pro,matched5,3989db5b785ce397f89f8a34,Toys & Hobbies,39.99,35.0,accept,,accept,,1
+5fa39caea6c5ed6467,9464875,standard,moonshotai/Kimi-K3.1-Pro,matched5,fdb0955dab87ee5365da1908,"Sports Memorabilia, Cards & Fan Shop",34.99,12.88,decline,,decline,,1
+5faf0f2250d874341b,5919218,standard,moonshotai/Kimi-K3.1-Pro,matched5,45b9dd25150b0c6fef6e487f,Music,8.0,6.0,accept,,accept,,1
+607af9935cbb4876ee,6592830,standard,moonshotai/Kimi-K3.1-Pro,matched5,c716637a9671e5acedb99f2b,Coins & Paper Money,139.95,120.0,accept,,accept,,1
+619bf5db850d42e108,6738608,standard,moonshotai/Kimi-K3.1-Pro,matched5,cd37a89970853cff6d8330f0,Collectibles,41.99,22.0,accept,,accept,,1
+61a2609fe198b7838d,8928770,standard,moonshotai/Kimi-K3.1-Pro,matched5,2550590a8ddc000099132ef5,Collectibles,125.0,101.0,decline,,accept,,0
+61eb16118a3583899a,9854100,standard,moonshotai/Kimi-K3.1-Pro,matched5,ea39339f6a58a3d6c492c519,Business & Industrial,49.99,40.0,accept,,accept,,1
+61ec78220a9c1ebedd,10584705,standard,moonshotai/Kimi-K3.1-Pro,matched5,eef990294e55a1c865ac66d0,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,counter,35.0,counter,39.0,1
+62a65a69704795cf53,5183108,standard,moonshotai/Kimi-K3.1-Pro,matched5,cc4d8333b556930bc8e347a2,Collectibles,59.99,48.0,accept,,accept,,1
+63107bae785bf73c56,9420369,standard,moonshotai/Kimi-K3.1-Pro,matched5,4155d4d63267d8e1b51aafda,Collectibles,4.0,2.5,accept,,accept,,1
+63e14ff6af638cd1e5,9333278,standard,moonshotai/Kimi-K3.1-Pro,matched5,315474cdc24a144547dbe9ae,"Clothing, Shoes & Accessories",27.09,18.0,accept,,counter,22.95,0
+655c4abc6e047bb403,2670601,standard,moonshotai/Kimi-K3.1-Pro,matched5,f8b22ed086dea9b59ffb1720,"Sports Memorabilia, Cards & Fan Shop",50.0,19.99,decline,,accept,,0
+68515e83fccf55b63d,9445261,standard,moonshotai/Kimi-K3.1-Pro,matched5,cb363bba4343b6e76007497d,"Sports Memorabilia, Cards & Fan Shop",35.0,20.0,counter,25.0,accept,,0
+68901612da3c738f1a,1119047,standard,moonshotai/Kimi-K3.1-Pro,matched5,280be761a365b0c0f8b0cb02,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,accept,,1
+6b4be3dab40d86540c,8485172,standard,moonshotai/Kimi-K3.1-Pro,matched5,9aabad367e23d90c0c4c91f9,Toys & Hobbies,13.99,10.0,counter,12.0,accept,,0
+6bc44c503083c8977d,9421369,standard,moonshotai/Kimi-K3.1-Pro,matched5,177356fd23507a2f3148663d,"Sports Memorabilia, Cards & Fan Shop",34.99,25.0,counter,32.0,accept,,0
+6d0244da9a7bee178f,367121,standard,moonshotai/Kimi-K3.1-Pro,matched5,89d7842e61a12bef288f5566,Books,49.95,34.5,accept,,accept,,1
+6d4975d3bcc25553ec,6905792,standard,moonshotai/Kimi-K3.1-Pro,matched5,3aaa13089fe7245025b84e00,Collectibles,199.0,125.0,accept,,accept,,1
+6d78588f71368c96aa,5772251,standard,moonshotai/Kimi-K3.1-Pro,matched5,3ffcb7b1ed2242ccdf209a8f,Collectibles,145.0,120.0,accept,,accept,,1
+6ea64a4eb22ae1303f,7739899,standard,moonshotai/Kimi-K3.1-Pro,matched5,25aa5d8f7e9368606cbfa4b2,Collectibles,75.85,44.5,accept,,counter,68.5,0
+71221ad45c51e73ac7,2887883,standard,moonshotai/Kimi-K3.1-Pro,matched5,19ab31fc5191749a5d3b68c5,"Sports Memorabilia, Cards & Fan Shop",125.0,125.0,accept,,accept,,1
+716c2237b104e47232,10211804,standard,moonshotai/Kimi-K3.1-Pro,matched5,5730f2d7cfd29f2b21c87ea8,"Sports Memorabilia, Cards & Fan Shop",59.99,39.25,accept,,accept,,1
+71c0601a075726a5cf,8064754,standard,moonshotai/Kimi-K3.1-Pro,matched5,14887cbdeb9bc66dc1a57e6a,Entertainment Memorabilia,13.12,11.0,accept,,counter,12.5,0
+770745e220a93a523b,5772251,standard,moonshotai/Kimi-K3.1-Pro,matched5,dbb1b441f926cfbc0fecbc66,Collectibles,26.49,18.0,counter,22.0,counter,22.0,1
+7800c23e2c69936bdb,9870727,standard,moonshotai/Kimi-K3.1-Pro,matched5,06f439f31f276e66eb5d7ab5,"Sports Memorabilia, Cards & Fan Shop",74.99,20.0,decline,,counter,50,0
+781db9aab8a979a4a9,79285,standard,moonshotai/Kimi-K3.1-Pro,matched5,4537282471c9cedf33197a64,Toys & Hobbies,27.0,22.0,accept,,accept,,1
+7847a0ba92d1fb5d3f,688180,standard,moonshotai/Kimi-K3.1-Pro,matched5,65f8197851245e3e58793940,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,decline,,0
+78b069aca718f7a778,8064754,standard,moonshotai/Kimi-K3.1-Pro,matched5,708af4e5e5bac672395e9f15,Entertainment Memorabilia,13.81,12.99,accept,,accept,,1
+791945484c3321657a,8994639,standard,moonshotai/Kimi-K3.1-Pro,matched5,c75323a1a95c7e61d1fed1a4,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+798c1f1b5f91b83735,8994639,standard,moonshotai/Kimi-K3.1-Pro,matched5,e6dfc416ca244702eeb33b7a,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,accept,,counter,65,0
+7997f9e55c18587840,7739899,standard,moonshotai/Kimi-K3.1-Pro,matched5,180866110b3e38f2795daee9,Collectibles,27.45,15.0,accept,,accept,,1
+7a8f2d913edef72966,10070749,standard,moonshotai/Kimi-K3.1-Pro,matched5,5523cbf2d495916106e91862,"Sports Memorabilia, Cards & Fan Shop",20.0,12.0,accept,,decline,,0
+7b7bfabe363ca20eef,6575705,standard,moonshotai/Kimi-K3.1-Pro,matched5,d79ed3f86765ce6f06ed0696,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,accept,,1
+7b9a81e30ea8f17572,10546831,standard,moonshotai/Kimi-K3.1-Pro,matched5,3dc31b9abdb4014ac2675830,"Sports Memorabilia, Cards & Fan Shop",18.95,17.0,accept,,accept,,1
+7bbf1daa064e9b8eda,9854100,standard,moonshotai/Kimi-K3.1-Pro,matched5,1ea877678b6795e5eb685ebe,Business & Industrial,49.99,32.54,accept,,counter,40.0,0
+7c9c1a36ef641e1a60,10408534,standard,moonshotai/Kimi-K3.1-Pro,matched5,418e5b4ff9eef04ddbe179f4,Coins & Paper Money,299.0,279.0,accept,,accept,,1
+7cc9055a9ddc051f66,9420369,standard,moonshotai/Kimi-K3.1-Pro,matched5,92d17d16340908109d697adf,Collectibles,4.0,2.25,accept,,accept,,1
+7cfaafc4968b5b23ee,4205225,standard,moonshotai/Kimi-K3.1-Pro,matched5,c27f7335b688094a985fe10d,Pottery & Glass,295.0,200.0,counter,225.0,counter,250.0,1
+7daf8d1bc1653bc192,6733813,standard,moonshotai/Kimi-K3.1-Pro,matched5,f5f75bd7b2b4b8ac963849a9,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,accept,,1
+7f656a2d73b454971f,10408534,standard,moonshotai/Kimi-K3.1-Pro,matched5,746a2ad6db93c291e55f4267,Coins & Paper Money,65.0,55.0,accept,,accept,,1
+80734ba1fb41985df4,6078026,standard,moonshotai/Kimi-K3.1-Pro,matched5,f6a55d5fce1cd2c5e3414124,Collectibles,34.99,27.0,accept,,accept,,1
+811ce125552573ea30,10315603,standard,moonshotai/Kimi-K3.1-Pro,matched5,98c1f186fc225beaaf1cb833,"Clothing, Shoes & Accessories",14.99,9.99,accept,,counter,12.99,0
+819bd4015d278efbab,10626011,standard,moonshotai/Kimi-K3.1-Pro,matched5,25437d5e093eeafe432c5447,"Sports Memorabilia, Cards & Fan Shop",6.95,4.0,accept,,accept,,1
+81af1e7cbc515a3b04,5919218,standard,moonshotai/Kimi-K3.1-Pro,matched5,98bc26626b76bd2ad13bdb77,Music,10.0,6.0,counter,9.0,accept,,0
+824baa476ada99fd01,4482974,standard,moonshotai/Kimi-K3.1-Pro,matched5,b7fca5b56f1002bb38920831,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,moonshotai/Kimi-K3.1-Pro,matched5,657d5b61db69f75bbec87c26,Collectibles,76.0,65.0,accept,,accept,,1
+85484e9645bad8d036,3291358,standard,moonshotai/Kimi-K3.1-Pro,matched5,be33a4bef5192863515bfd14,"Sports Memorabilia, Cards & Fan Shop",9.99,3.99,counter,4.99,counter,6.99,1
+85eeffb05aee985c13,931986,standard,moonshotai/Kimi-K3.1-Pro,matched5,f81c457522f3818482e70daa,Stamps,3.25,2.5,accept,,accept,,1
+867e40a0a88437fa9a,8064754,standard,moonshotai/Kimi-K3.1-Pro,matched5,77b7548b3671f3e6a7e97f4b,Entertainment Memorabilia,17.28,11.0,accept,,counter,15.28,0
+86aad99a230deba3e5,9238018,standard,moonshotai/Kimi-K3.1-Pro,matched5,3a8f930303002ff12ec2b7a8,Collectibles,169.99,140.0,counter,145.0,accept,,0
+86f102718e1f2377e8,5280029,standard,moonshotai/Kimi-K3.1-Pro,matched5,b3b789003513880245e270cb,Books,16.95,11.0,accept,,accept,,1
+87ffe3f69de78d7292,2163837,standard,moonshotai/Kimi-K3.1-Pro,matched5,4323cbcfd818a9abaa75b348,Pottery & Glass,275.0,200.0,accept,,counter,250.0,0
+886e528489393ff0c7,9952932,standard,moonshotai/Kimi-K3.1-Pro,matched5,421be91f33fd39b8cc6a9d36,Antiques,285.0,200.0,accept,,accept,,1
+895f64d5314bd916e6,10211804,standard,moonshotai/Kimi-K3.1-Pro,matched5,1771203879a7f8862112c5ad,"Sports Memorabilia, Cards & Fan Shop",129.99,109.0,accept,,accept,,1
+898fd0fc84ddf84ffc,4662822,standard,moonshotai/Kimi-K3.1-Pro,matched5,14f460e46977c6ac87112675,"Sports Memorabilia, Cards & Fan Shop",6.0,4.0,counter,5.0,counter,4.8,1
+89920a60ddf046fcc0,9236351,standard,moonshotai/Kimi-K3.1-Pro,matched5,0769dfbac16cd33b06827167,"Clothing, Shoes & Accessories",20.0,15.0,accept,,counter,18.0,0
+8adca6d1bc749bb967,4859975,standard,moonshotai/Kimi-K3.1-Pro,matched5,5f4548c6af19c9a285f91009,Collectibles,15.99,14.0,accept,,accept,,1
+8ae98cc5650a9e36bb,6327358,standard,moonshotai/Kimi-K3.1-Pro,matched5,768fb383944b2c1a27208f09,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,decline,,0
+8b9d58d66b255f7ca7,5747181,standard,moonshotai/Kimi-K3.1-Pro,matched5,5848d26afe5e14c610560a18,Collectibles,65.0,35.0,accept,,counter,50.0,0
+8bfe0004ab9c5d9dee,8037778,standard,moonshotai/Kimi-K3.1-Pro,matched5,910e8248dade42763df30815,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,accept,,1
+8cca7906136f7ede3b,5011627,standard,moonshotai/Kimi-K3.1-Pro,matched5,2a291bf2467d042c280980cc,Collectibles,441.0,300.0,accept,,accept,,1
+8dc3f0cb5dc4095a62,490106,standard,moonshotai/Kimi-K3.1-Pro,matched5,274f355df4fb2d94950d7e8d,Coins & Paper Money,134.0,115.0,accept,,accept,,1
+8f5ed4d74f76ab89e4,4613815,standard,moonshotai/Kimi-K3.1-Pro,matched5,7cc7dbf39fad84b3794411b5,Pottery & Glass,50.0,35.0,accept,,accept,,1
+8f863e20cee6b204e8,5183108,standard,moonshotai/Kimi-K3.1-Pro,matched5,12397b87eceaa4ed5d144263,Collectibles,12.99,8.0,accept,,counter,10.5,0
+8f90b8b1da2b70847a,288708,standard,moonshotai/Kimi-K3.1-Pro,matched5,b61c8bd793b8ece1a124bc33,"Clothing, Shoes & Accessories",19.99,15.0,accept,,counter,18.0,0
+8fa8a1184a9969b85c,5280029,standard,moonshotai/Kimi-K3.1-Pro,matched5,4fed05c344747bfc7e681c13,Books,11.95,7.5,accept,,accept,,1
+908b39aa3bb27e2e2f,5183108,standard,moonshotai/Kimi-K3.1-Pro,matched5,c91595f2252d14df3d7922cc,Collectibles,11.99,8.5,accept,,accept,,1
+91c4eafa9563a39f42,10546831,standard,moonshotai/Kimi-K3.1-Pro,matched5,1b3e8d987378521ea25a32b9,"Sports Memorabilia, Cards & Fan Shop",7.95,6.5,accept,,accept,,1
+91c58d663de5405027,2670601,standard,moonshotai/Kimi-K3.1-Pro,matched5,60eb7c7e6dc6a68c0b45292b,"Sports Memorabilia, Cards & Fan Shop",55.0,37.0,counter,42.0,accept,,0
+92be831194538519dd,2205833,standard,moonshotai/Kimi-K3.1-Pro,matched5,d2da9860efa0a2622c844430,"Sports Memorabilia, Cards & Fan Shop",12.99,7.01,accept,,counter,9.99,0
+93eb8d769c4563e6a5,4205225,standard,moonshotai/Kimi-K3.1-Pro,matched5,29ab2f4884ee6106180198f3,Pottery & Glass,169.0,85.0,decline,,counter,145.0,0
+95520d965e781edf13,8037778,standard,moonshotai/Kimi-K3.1-Pro,matched5,dfeeb425e5fa6d87ac91a0e1,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+97cd242eea01f6d977,9238018,standard,moonshotai/Kimi-K3.1-Pro,matched5,9e337fde154907b1d696340e,Collectibles,29.99,18.02,accept,,accept,,1
+98e62f2dfad9eb1e4f,8540501,standard,moonshotai/Kimi-K3.1-Pro,matched5,d03e184c834dba8a2b376efa,Collectibles,24.0,12.0,accept,,counter,18.0,0
+99cb50abbd0be2df0a,10211804,standard,moonshotai/Kimi-K3.1-Pro,matched5,bcdbaad14eb51a160a9964fd,"Sports Memorabilia, Cards & Fan Shop",99.95,90.0,accept,,accept,,1
+9ece1097e7143497a4,9206074,standard,moonshotai/Kimi-K3.1-Pro,matched5,e376a030da696b89c63190d7,Collectibles,168.0,135.5,decline,,accept,,0
+9f36075dcc60e5c2d6,9952932,standard,moonshotai/Kimi-K3.1-Pro,matched5,fbf8e3aabe113bbcf1ea7554,Antiques,450.0,200.0,accept,,counter,325.0,0
+a0810065f887ab3806,10626011,standard,moonshotai/Kimi-K3.1-Pro,matched5,26e2dbf9fe19e381f13ab25c,"Sports Memorabilia, Cards & Fan Shop",14.95,10.23,accept,,accept,,1
+a0a350f742ec978c88,2165783,standard,moonshotai/Kimi-K3.1-Pro,matched5,bd0246541a044e2c67fa50f5,Antiques,325.0,285.0,accept,,accept,,1
+a0e6f7f9dd832b0047,2165783,standard,moonshotai/Kimi-K3.1-Pro,matched5,abd463eb3aba3ee85ede5647,Antiques,98.0,80.0,accept,,accept,,1
+a1072b717131ae855e,8032648,standard,moonshotai/Kimi-K3.1-Pro,matched5,4c77dc30cf40fac40bc5dc66,"Sports Memorabilia, Cards & Fan Shop",59.99,52.0,accept,,counter,55.0,0
+a1cdc29a5fcf17b8f0,8928770,standard,moonshotai/Kimi-K3.1-Pro,matched5,d2f486bfc242c8c512d6dcc6,Collectibles,245.0,150.0,accept,,counter,200.0,0
+a5654b985124ae2e84,5999711,standard,moonshotai/Kimi-K3.1-Pro,matched5,fbbdfe3055492e377acbcb5f,Antiques,55.0,35.0,counter,40.0,accept,,0
+a649213cf9778f5427,8951303,standard,moonshotai/Kimi-K3.1-Pro,matched5,f1cf19711a84e83d359a3693,Collectibles,5.0,3.0,accept,,accept,,1
+a6cfa7bdacf54c6545,7239290,standard,moonshotai/Kimi-K3.1-Pro,matched5,f30dc1e5910f136a4bf53be8,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,counter,2.75,0
+a76a4681785d035d61,7239290,standard,moonshotai/Kimi-K3.1-Pro,matched5,8f53ba1e691a86cc227bee7f,"Sports Memorabilia, Cards & Fan Shop",3.49,1.25,counter,3.0,accept,,0
+a84f05d9512f545981,254797,standard,moonshotai/Kimi-K3.1-Pro,matched5,5226a2da87f8687220c07c72,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,counter,12.99,0
+a87fbc95df0782ef12,7085583,standard,moonshotai/Kimi-K3.1-Pro,matched5,f2010d1e96623d8af1a919ab,Collectibles,74.99,35.0,accept,,decline,,0
+a93479a6ef75fa51dd,1756644,standard,moonshotai/Kimi-K3.1-Pro,matched5,1db780fcaee56fb6dfeb5e59,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+aaa586d6cb568bdca2,7164762,standard,moonshotai/Kimi-K3.1-Pro,matched5,67cd321e84660a15b43689b4,"Sports Memorabilia, Cards & Fan Shop",50.0,26.0,counter,35.0,counter,30.0,1
+ab02a8c4d805ec2d5a,688180,standard,moonshotai/Kimi-K3.1-Pro,matched5,6eb24157c98453e37b07c971,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,accept,,0
+ac5101cc0c6e28c98d,7039617,standard,moonshotai/Kimi-K3.1-Pro,matched5,2ee9663fa01970e635b5331a,Toys & Hobbies,17.0,14.0,accept,,accept,,1
+ac808b26492c9653ca,6905792,standard,moonshotai/Kimi-K3.1-Pro,matched5,daa1800ee09e13cac800a2fa,Collectibles,149.95,125.0,accept,,accept,,1
+ae272f1ed461838ad2,3577571,standard,moonshotai/Kimi-K3.1-Pro,matched5,03cf7950a0181352c24c88bb,Entertainment Memorabilia,39.99,20.0,counter,32.5,counter,35.99,1
+aee9662523ac00b2a2,2891352,standard,moonshotai/Kimi-K3.1-Pro,matched5,f9ebf8b1df387d06f8ed2205,Collectibles,12.99,9.5,accept,,accept,,1
+b0454fa79b52b0aee8,1447006,standard,moonshotai/Kimi-K3.1-Pro,matched5,5e9ed8327616c88c08c642ce,Collectibles,18.0,15.0,counter,16.0,accept,,0
+b0795e6acc920ad020,4613815,standard,moonshotai/Kimi-K3.1-Pro,matched5,5ac81b0708d986095df0dc72,Pottery & Glass,20.0,8.0,counter,12.0,counter,15.0,1
+b196137c2a4e8f5ee9,3515660,standard,moonshotai/Kimi-K3.1-Pro,matched5,b0671474a98dabf2ef92bd1a,Collectibles,59.99,45.0,accept,,accept,,1
+b1f57552ddd7a02761,2600176,standard,moonshotai/Kimi-K3.1-Pro,matched5,3efdc70a3ebcee78fbfb8d5a,Books,9.99,6.5,accept,,accept,,1
+b231c0e1d8129b355e,5280029,standard,moonshotai/Kimi-K3.1-Pro,matched5,4def2d1c30db62feec3128fb,Books,22.95,18.99,accept,,accept,,1
+b2beeadf34b5b976d7,2600176,standard,moonshotai/Kimi-K3.1-Pro,matched5,cf0a23958c22273fa5ab6665,Books,9.99,6.0,accept,,accept,,1
+b316f81423b4e6d032,8117517,standard,moonshotai/Kimi-K3.1-Pro,matched5,6101927811d057aceea15be0,Pottery & Glass,19.99,12.0,accept,,counter,16.99,0
+b3a1910ef8ac39e5e8,5403197,standard,moonshotai/Kimi-K3.1-Pro,matched5,312ec2b7dafc4882178dfb63,"Sports Memorabilia, Cards & Fan Shop",10.0,5.0,decline,,accept,,0
+b666a819d93c6e8584,8952298,standard,moonshotai/Kimi-K3.1-Pro,matched5,de36e8636217a38f05cfe513,"Clothing, Shoes & Accessories",19.99,16.5,decline,,accept,,0
+b6b76b5c5d0444f72c,6327358,standard,moonshotai/Kimi-K3.1-Pro,matched5,3d980cc2a754ab829305bfda,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,counter,14.0,0
+b6d9aa166c436fc558,6490051,standard,moonshotai/Kimi-K3.1-Pro,matched5,3c0160e65f602dadb962a6be,"Sports Memorabilia, Cards & Fan Shop",24.99,9.99,accept,,decline,,0
+b769302821064bf5b2,4981980,standard,moonshotai/Kimi-K3.1-Pro,matched5,f0907ec552645f5141f4a51b,Collectibles,34.75,15.0,counter,28.0,counter,20.0,1
+b7bcc6794b33af8e2e,10691052,standard,moonshotai/Kimi-K3.1-Pro,matched5,ddd232e46373ce6069078be0,Sporting Goods,40.0,34.0,accept,,counter,40.0,0
+b888a17e2107c87b84,288708,standard,moonshotai/Kimi-K3.1-Pro,matched5,5707eab4abd05dccd28513a4,"Clothing, Shoes & Accessories",29.99,24.25,accept,,accept,,1
+b89d0efcf02278888f,8117517,standard,moonshotai/Kimi-K3.1-Pro,matched5,447d88270be0bbc523e5ad9b,Pottery & Glass,19.99,14.75,accept,,counter,17.99,0
+ba6c14a57f3abb39df,923775,standard,moonshotai/Kimi-K3.1-Pro,matched5,98144f355ef76f9a9ea02ca6,Coins & Paper Money,125.0,90.0,accept,,accept,,1
+ba7adb8e6ddd17db20,2887883,standard,moonshotai/Kimi-K3.1-Pro,matched5,68a98403fe31d1d3b4b15ae6,"Sports Memorabilia, Cards & Fan Shop",425.0,385.0,accept,,accept,,1
+ba9dd2a54183395411,3515660,standard,moonshotai/Kimi-K3.1-Pro,matched5,a002c537e85d75492f8a6b16,Collectibles,18.0,14.0,accept,,accept,,1
+bab98103f37f1c9b06,254797,standard,moonshotai/Kimi-K3.1-Pro,matched5,3843ef037d69303d97c50574,"Sports Memorabilia, Cards & Fan Shop",14.5,12.0,accept,,accept,,1
+bad76924c6ba7cfd80,1756644,standard,moonshotai/Kimi-K3.1-Pro,matched5,94d41f25e82e81f14e8babc6,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,decline,,0
+bc0053d54b5fb540b7,8952298,standard,moonshotai/Kimi-K3.1-Pro,matched5,0593066e9df4c6cd22592852,"Clothing, Shoes & Accessories",29.99,15.0,decline,,counter,20.0,0
+bcf8d18fe763d393f2,4415792,standard,moonshotai/Kimi-K3.1-Pro,matched5,07148f8876920bf895b41671,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,counter,14.99,0
+be479dbfdbe2087ac9,6733813,standard,moonshotai/Kimi-K3.1-Pro,matched5,7b1d862e24e2b77a09ccdc7f,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,accept,,1
+bf7724f6b15f439b39,4205225,standard,moonshotai/Kimi-K3.1-Pro,matched5,bfaeef79b2b78e0cfb1d3eb8,Pottery & Glass,275.0,130.0,decline,,counter,225.0,0
+c007477858e6995e35,3082610,standard,moonshotai/Kimi-K3.1-Pro,matched5,e3b57a246d18f3da3eded569,Collectibles,14.57,9.25,counter,10.5,accept,,0
+c1522f2c9968f730b4,1461416,standard,moonshotai/Kimi-K3.1-Pro,matched5,fdec06c767fcfdd994974876,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,decline,,0
+c25b0c8fbd70f4b5dc,6345019,standard,moonshotai/Kimi-K3.1-Pro,matched5,4f52e953d722ac2680414d05,Books,14.95,10.0,accept,,counter,12.5,0
+c325bfdb952fc86738,2205833,standard,moonshotai/Kimi-K3.1-Pro,matched5,74277e6b4f0607f2db4ef59a,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+c4e48bd71d28f2b18a,2191022,standard,moonshotai/Kimi-K3.1-Pro,matched5,483d2f8d2ecc7aade5643e46,Jewelry & Watches,28.0,22.0,accept,,accept,,1
+c556f268bee3192655,5079293,standard,moonshotai/Kimi-K3.1-Pro,matched5,ddb96fae26e1219510b5bb15,Toys & Hobbies,44.99,37.0,accept,,accept,,1
+c5ef7ac6ec63e11c6e,5780906,standard,moonshotai/Kimi-K3.1-Pro,matched5,aa843ee5a914db676ded9d92,Books,9.99,7.0,accept,,accept,,1
+c9116fa017a4772822,5772251,standard,moonshotai/Kimi-K3.1-Pro,matched5,223edae309addc46ee991fdd,Collectibles,27.49,22.5,accept,,accept,,1
+ca11d4ca03d98b86f6,345674,standard,moonshotai/Kimi-K3.1-Pro,matched5,79385f520cf4269dbcc3febf,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,accept,,accept,,1
+cb3ef849f2dc00cc0c,9333278,standard,moonshotai/Kimi-K3.1-Pro,matched5,0315176eb33b37f3f09f15c9,"Clothing, Shoes & Accessories",27.89,22.0,accept,,accept,,1
+cb5628fbefbbce2bde,3125943,standard,moonshotai/Kimi-K3.1-Pro,matched5,a6cc2ced66fef71386df6022,"Clothing, Shoes & Accessories",21.99,12.5,counter,17.5,counter,19.99,1
+cbb2dda2268a2421d0,923775,standard,moonshotai/Kimi-K3.1-Pro,matched5,a2131fb3cce08bd1daf42247,Coins & Paper Money,325.0,295.0,accept,,accept,,1
+cbc848a68a1688c34f,7085583,standard,moonshotai/Kimi-K3.1-Pro,matched5,fa92773d13165894638e9d25,Collectibles,149.0,100.0,accept,,accept,,1
+cc32294775fadcd29a,3125943,standard,moonshotai/Kimi-K3.1-Pro,matched5,d41da96d493e95692f6d7fe4,"Clothing, Shoes & Accessories",16.99,12.5,accept,,counter,14.99,0
+cc3288ad5f28593d78,5999711,standard,moonshotai/Kimi-K3.1-Pro,matched5,4fa0d584838ce77af8006aae,Antiques,65.0,40.0,accept,,accept,,1
+cee852df1d7fc80760,5780906,standard,moonshotai/Kimi-K3.1-Pro,matched5,322ece33a6d325889ea17856,Books,9.99,7.0,accept,,accept,,1
+cf6567e27e447195f5,2891352,standard,moonshotai/Kimi-K3.1-Pro,matched5,98886e27229c52046535c2f4,Collectibles,12.99,11.75,accept,,accept,,1
+cfd59ea4576ff4d077,4764681,standard,moonshotai/Kimi-K3.1-Pro,matched5,ff65854bd5f0d1da95fde497,"Sports Memorabilia, Cards & Fan Shop",7.99,2.0,counter,4.0,decline,,0
+d0a0939db72a368d77,6730835,standard,moonshotai/Kimi-K3.1-Pro,matched5,d073c52e51cc814e6bb72743,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+d1089eb984c6e58bc9,6440333,standard,moonshotai/Kimi-K3.1-Pro,matched5,647c71dd1be0bfd89de69a93,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,accept,,1
+d1bbec8809a46ef6a2,6575705,standard,moonshotai/Kimi-K3.1-Pro,matched5,413566a95d00a78dff2355d9,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,accept,,1
+d205afd54ca0d715ec,9772566,standard,moonshotai/Kimi-K3.1-Pro,matched5,db36f34f801b7d8b6961daf0,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,counter,12.99,0
+d24c69195733b156d4,367121,standard,moonshotai/Kimi-K3.1-Pro,matched5,5c17f78614be8bfaa6ab9abf,Collectibles,29.95,20.0,accept,,counter,25.0,0
+d25c799968c2adce6c,6738608,standard,moonshotai/Kimi-K3.1-Pro,matched5,7b8db59d4f70d36cad846443,Collectibles,39.99,31.0,accept,,accept,,1
+d3fba804e1c5e55c68,8466350,standard,moonshotai/Kimi-K3.1-Pro,matched5,4ecdc8100010de133106ca31,Coins & Paper Money,264.99,245.0,accept,,accept,,1
+d5657956c15b064f4b,7739899,standard,moonshotai/Kimi-K3.1-Pro,matched5,e667d86820a1a0c6ec88ad48,Collectibles,36.25,25.0,accept,,accept,,1
+d5ea066813f42c7a85,9464875,standard,moonshotai/Kimi-K3.1-Pro,matched5,0f91421fd5f21c9b4daf0885,"Sports Memorabilia, Cards & Fan Shop",64.99,53.01,accept,,accept,,1
+d5ebce8d1f9889de87,7164762,standard,moonshotai/Kimi-K3.1-Pro,matched5,0c14192bce1ab26004120acb,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,accept,,0
+d6b0ed921f9086bf07,2644520,standard,moonshotai/Kimi-K3.1-Pro,matched5,290221159d1d1ea913b9d02c,Music,9.99,4.0,accept,,counter,8.0,0
+d788a900d203bc977f,5630040,standard,moonshotai/Kimi-K3.1-Pro,matched5,d18c1bc54816f1a4750a06f0,Collectibles,39.0,32.0,accept,,accept,,1
+d7b5097daafb5f14a8,10546831,standard,moonshotai/Kimi-K3.1-Pro,matched5,8025b6746f93575907f1e6ff,"Sports Memorabilia, Cards & Fan Shop",24.95,16.25,accept,,counter,20.0,0
+d8930aa7d4e3e5220c,5011627,standard,moonshotai/Kimi-K3.1-Pro,matched5,10a0c45c658a5b51bf6da712,Collectibles,341.0,240.0,accept,,accept,,1
+d8cf66429803e3e0d8,1461416,standard,moonshotai/Kimi-K3.1-Pro,matched5,a2036f82d6ebcd883fdf4999,"Sports Memorabilia, Cards & Fan Shop",74.99,35.0,counter,40.0,counter,65,1
+d91b5f09022b1c44b5,254797,standard,moonshotai/Kimi-K3.1-Pro,matched5,a638b7f0c60df16ed9b23087,"Sports Memorabilia, Cards & Fan Shop",58.99,50.0,accept,,accept,,1
+d98533ced8a5376fec,2191022,standard,moonshotai/Kimi-K3.1-Pro,matched5,c471598d1a909d0b51d19b18,Jewelry & Watches,28.0,19.99,accept,,accept,,1
+d9fe9788dba1289191,10094017,standard,moonshotai/Kimi-K3.1-Pro,matched5,b60c0b92e99c1cebecbee9c6,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,counter,2.75,1
+db683a88ef4203b446,5747181,standard,moonshotai/Kimi-K3.1-Pro,matched5,cb5fa0ba5635672e18dd9c69,Collectibles,115.0,50.0,accept,,counter,80.0,0
+db7374bcdb3058e837,4981980,standard,moonshotai/Kimi-K3.1-Pro,matched5,94fe7c63918cd228937f1ef6,Collectibles,24.98,19.98,accept,,accept,,1
+db8bdf1d5989fd345b,7161443,standard,moonshotai/Kimi-K3.1-Pro,matched5,188385eab0a0e34a7be243c4,Collectibles,17.5,10.0,accept,,counter,14.0,0
+dc0bb57d2f6652a620,8412608,standard,moonshotai/Kimi-K3.1-Pro,matched5,4d7877025031d9db188f8fe6,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+dc1643fe1554e506d9,2205833,standard,moonshotai/Kimi-K3.1-Pro,matched5,1fb022fa8aae57f79003055e,"Sports Memorabilia, Cards & Fan Shop",19.99,15.0,accept,,accept,,1
+dc761525197c7b60c8,10315603,standard,moonshotai/Kimi-K3.1-Pro,matched5,60bd6486370ff307c5b432fb,"Clothing, Shoes & Accessories",19.99,15.99,accept,,accept,,1
+dce12a6ab07ae79bb9,3697287,standard,moonshotai/Kimi-K3.1-Pro,matched5,9119e852e60caf02dc365b19,"Clothing, Shoes & Accessories",12.99,9.0,counter,11.0,counter,11.0,1
+dd4e1b1968c807097b,7164762,standard,moonshotai/Kimi-K3.1-Pro,matched5,e40f316c231bc94dac5aa392,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,accept,,0
+dd7b8ac5a56d1dc8d7,2891352,standard,moonshotai/Kimi-K3.1-Pro,matched5,3eb2dd172f520f7261f4ad59,Music,6.99,4.5,accept,,accept,,1
+df3663c058e2b08a61,5999711,standard,moonshotai/Kimi-K3.1-Pro,matched5,d05e49c1457f5191e44eb604,Antiques,145.0,113.63,accept,,accept,,1
+df53df2948143f9e24,6078026,standard,moonshotai/Kimi-K3.1-Pro,matched5,b6af9c1ddf1876a6aa8a8ee8,Collectibles,34.99,15.0,accept,,counter,25.0,0
+dfab3c057664e7e846,10094017,standard,moonshotai/Kimi-K3.1-Pro,matched5,37e62edccca821cfb4b6e346,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,counter,15.0,0
+e0bab35edcbcb3be84,9333278,standard,moonshotai/Kimi-K3.1-Pro,matched5,3bad630e0f3dace9766f234a,"Clothing, Shoes & Accessories",28.99,22.0,accept,,counter,25.0,0
+e1522ec1bf04a64347,4859975,standard,moonshotai/Kimi-K3.1-Pro,matched5,0f887b19c0a7ee65b31da8c8,Collectibles,9.99,8.0,accept,,accept,,1
+e1e19165925f42ab53,2097651,standard,moonshotai/Kimi-K3.1-Pro,matched5,1189ec00037f63bd334d73c9,Collectibles,22.0,19.5,accept,,accept,,1
+e2211056cca933e4b3,2191022,standard,moonshotai/Kimi-K3.1-Pro,matched5,ecc5cd11e2e51b45c0d8cd62,Jewelry & Watches,30.0,25.0,accept,,accept,,1
+e332b871b50cbbc1d6,2163837,standard,moonshotai/Kimi-K3.1-Pro,matched5,43aec5830bc05f69633efb77,Pottery & Glass,295.0,175.0,accept,,counter,250.0,0
+e3a7248be54fa96eb6,9469203,standard,moonshotai/Kimi-K3.1-Pro,matched5,b3910509deec2702762f0a58,Collectibles,55.99,30.0,accept,,counter,40.0,0
+e3cdf8cb37fe3ab998,5630040,standard,moonshotai/Kimi-K3.1-Pro,matched5,2c2462fb41f8de6e3bfac4f6,Collectibles,24.0,14.0,counter,20.0,counter,19,1
+e4ef4d275f367b2aa5,6327358,standard,moonshotai/Kimi-K3.1-Pro,matched5,22842a1df5bf916a57c908a2,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,counter,25.0,0
+e566ee94c1c9503af7,1355153,standard,moonshotai/Kimi-K3.1-Pro,matched5,4cdf6fef0e22e7d472f06a53,Collectibles,34.99,20.0,accept,,accept,,1
+e5ad61c57cff4f88b9,5780906,standard,moonshotai/Kimi-K3.1-Pro,matched5,e7ab313185b56f57405321ed,Music,9.99,5.78,accept,,counter,8.0,0
+e66a9dcfb77c53a464,5011627,standard,moonshotai/Kimi-K3.1-Pro,matched5,94ab6f605d612299d44a33bc,Collectibles,241.0,75.0,accept,,counter,85.0,0
+e6e5cb171cb7a9e30a,1802270,standard,moonshotai/Kimi-K3.1-Pro,matched5,956d78fc4d6d2f368493d1b3,Collectibles,14.95,10.0,counter,13.75,counter,13.0,1
+e710376a43be884390,3577571,standard,moonshotai/Kimi-K3.1-Pro,matched5,ff857fe1e25eeaf86973a586,Entertainment Memorabilia,29.99,22.5,accept,,counter,26.99,0
+e78d0297c99f84f72f,3427185,standard,moonshotai/Kimi-K3.1-Pro,matched5,60d67333842eeef7a57b40d9,"Sports Memorabilia, Cards & Fan Shop",45.0,20.0,counter,40.0,counter,29.0,1
+e7a4de855c5e98d7f4,1447006,standard,moonshotai/Kimi-K3.1-Pro,matched5,730d74aef5edcae07058e2e8,Collectibles,12.0,11.0,accept,,accept,,1
+e7a5c03bca428600d7,8952298,standard,moonshotai/Kimi-K3.1-Pro,matched5,2fb616a3681080c11cc14dbe,"Clothing, Shoes & Accessories",29.99,17.0,decline,,counter,22.0,0
+e844f6cc1443d47154,8485172,standard,moonshotai/Kimi-K3.1-Pro,matched5,220182b4d5ab7a49845c9b73,Toys & Hobbies,17.99,13.0,counter,15.5,accept,,0
+e9c9fee77dbb8e3c1c,1802270,standard,moonshotai/Kimi-K3.1-Pro,matched5,ae8d383dba05e498d091f835,Collectibles,19.95,15.0,counter,18.75,accept,,0
+eb2d21432b7728e00c,8928770,standard,moonshotai/Kimi-K3.1-Pro,matched5,0eb6b0b6d583bd0b3eedfe41,Collectibles,75.0,50.0,accept,,accept,,1
+eb8714b44b4afbc8b3,931986,standard,moonshotai/Kimi-K3.1-Pro,matched5,0017373d96f62e06868d0e07,Stamps,3.25,2.5,accept,,accept,,1
+ebe88c395ff2b272bb,3291358,standard,moonshotai/Kimi-K3.1-Pro,matched5,a3ff3cccac5de494916e5a8a,"Sports Memorabilia, Cards & Fan Shop",11.99,8.0,accept,,accept,,1
+ec8910eeaaf69a8ded,2165783,standard,moonshotai/Kimi-K3.1-Pro,matched5,89425e13397bb37ef279a4d5,Antiques,295.0,245.0,accept,,accept,,1
+ecc7a2b9f85afef8d7,5079293,standard,moonshotai/Kimi-K3.1-Pro,matched5,fbcc143e1bb1974ae3a14c9a,Toys & Hobbies,39.99,27.0,accept,,accept,,1
+ed0fe26c924b8ae398,10315603,standard,moonshotai/Kimi-K3.1-Pro,matched5,7298d7fd958c4b95d54a7413,"Clothing, Shoes & Accessories",29.99,24.0,accept,,accept,,1
+ed937242bbd7cf7531,931986,standard,moonshotai/Kimi-K3.1-Pro,matched5,5cc3b976897d7247f4120214,Stamps,3.59,3.0,accept,,accept,,1
+edc2e0cc49895256f2,1461416,standard,moonshotai/Kimi-K3.1-Pro,matched5,7e64f8907702c8710ebae59e,"Sports Memorabilia, Cards & Fan Shop",59.99,30.0,accept,,counter,45.0,0
+ef2e625cb5e5706123,2670601,standard,moonshotai/Kimi-K3.1-Pro,matched5,abad5b573ea33252a8ad4858,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,accept,,1
+efaebeb52001a7793e,9961243,standard,moonshotai/Kimi-K3.1-Pro,matched5,3eb7f7d8f53e245c1c75fa4a,"Sports Memorabilia, Cards & Fan Shop",45.0,35.0,accept,,counter,40,0
+efcc73d7c31c0ba264,6078026,standard,moonshotai/Kimi-K3.1-Pro,matched5,fe0066556d715de88218ef2f,Collectibles,34.99,15.0,accept,,counter,25.0,0
+efef721fd83aa75af5,6490051,standard,moonshotai/Kimi-K3.1-Pro,matched5,656133a3846d559ed4676513,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,accept,,counter,32.0,0
+f141bde343ebe93720,4482974,standard,moonshotai/Kimi-K3.1-Pro,matched5,bec1ccdd5a4bc203ff646338,Music,7.0,6.0,accept,,accept,,1
+f1750f769b9b056146,4876129,standard,moonshotai/Kimi-K3.1-Pro,matched5,6fae352ee1eb7f14ccadfe81,Collectibles,129.99,110.0,accept,,accept,,1
+f2f0fbfd6f8bb68c6a,6738608,standard,moonshotai/Kimi-K3.1-Pro,matched5,dd313705c1aff9d8eabd3a75,Collectibles,44.5,34.5,accept,,accept,,1
+f4bf40b7c21d14f145,8032648,standard,moonshotai/Kimi-K3.1-Pro,matched5,ab077da58a84ebd2786d041a,"Sports Memorabilia, Cards & Fan Shop",99.99,89.0,accept,,accept,,1
+f52475fa3a7ac7f876,9756108,standard,moonshotai/Kimi-K3.1-Pro,matched5,bb57a84d1b6a276f3030ff29,Toys & Hobbies,14.99,8.0,counter,13.0,accept,,0
+f78b77a4e6a4de9d61,9961243,standard,moonshotai/Kimi-K3.1-Pro,matched5,8a30a27a83537aa414a606e7,"Sports Memorabilia, Cards & Fan Shop",69.99,44.0,accept,,counter,55.0,0
+f7e881b4bd82ac9824,10094017,standard,moonshotai/Kimi-K3.1-Pro,matched5,198d2a044ec56271d18499d6,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,counter,8.99,1
+f7fbcfa48b59bef868,6575705,standard,moonshotai/Kimi-K3.1-Pro,matched5,df5442ad1f9abc3d96b04e88,"Sports Memorabilia, Cards & Fan Shop",9.99,6.0,accept,,accept,,1
+f8b1ae6c4443c9dd59,367121,standard,moonshotai/Kimi-K3.1-Pro,matched5,aa8104c9318b77479f61ad92,Collectibles,49.95,35.0,accept,,accept,,1
+f9325e56bf3614cc9f,4482974,standard,moonshotai/Kimi-K3.1-Pro,matched5,3fa90040c5698cfa56907686,Music,8.0,7.0,accept,,accept,,1
+f9b8d9cdb97cfb713c,8412608,standard,moonshotai/Kimi-K3.1-Pro,matched5,b8bf41f30c7672f97b5868ab,"Sports Memorabilia, Cards & Fan Shop",14.99,9.0,accept,,accept,,1
+f9e220a55c32e7f6b1,345674,standard,moonshotai/Kimi-K3.1-Pro,matched5,5eeebec6cd385e8bb44929f6,"Sports Memorabilia, Cards & Fan Shop",119.99,82.0,accept,,counter,100.0,0
+fa0f7a7aea9795cc34,1447006,standard,moonshotai/Kimi-K3.1-Pro,matched5,0e6f673bc7cb242edc064721,Collectibles,23.0,15.0,counter,20.0,accept,,0
+fa4ffb84389d670862,2163837,standard,moonshotai/Kimi-K3.1-Pro,matched5,d398a2c3e3114d4ef2508fee,Pottery & Glass,350.0,275.0,accept,,accept,,1
+fadff7dda042f36bb5,288708,standard,moonshotai/Kimi-K3.1-Pro,matched5,bdfa3bbb5350408c1f2eeaef,"Clothing, Shoes & Accessories",17.99,15.0,accept,,counter,17.0,0
+fdf75408d32bc6cc6d,8572801,standard,moonshotai/Kimi-K3.1-Pro,matched5,b19113d1198f73dc2171d9ec,Collectibles,149.99,135.0,accept,,accept,,1
+fdfdca1f669b12d07b,10070749,standard,moonshotai/Kimi-K3.1-Pro,matched5,5fb3c7d86e3c2608ab67e8f0,"Sports Memorabilia, Cards & Fan Shop",30.0,20.0,accept,,counter,25,0
+ff2f1a403a38ff9f3d,10691052,standard,moonshotai/Kimi-K3.1-Pro,matched5,6ad0290aeeb0a9d34230f717,Sporting Goods,35.0,25.0,accept,,counter,34.5,0
+01a9b6e92ae8e797dd,4525246,standard,moonshotai/Kimi-K3.1-Pro,own5,26a562d67098b45fa11337a0,Toys & Hobbies,30.0,15.0,decline,,counter,20,0
+023bb384c5be6bb474,9952932,standard,moonshotai/Kimi-K3.1-Pro,own5,f6d3a22b5fd81bd380c46c2f,Antiques,165.0,155.0,accept,,accept,,1
+02b452a9d728a6714e,1355153,standard,moonshotai/Kimi-K3.1-Pro,own5,10074d2847da049742c825fb,Books,34.99,22.0,accept,,counter,28.0,0
+034c34fe95807def32,6592830,standard,moonshotai/Kimi-K3.1-Pro,own5,ac84e1b81dc4c4106ca1db09,Coins & Paper Money,85.95,75.0,accept,,accept,,1
+04b0a3de7b6388a48c,1756644,standard,moonshotai/Kimi-K3.1-Pro,own5,f34be8b619766f6113bc7e3e,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+04d47eb79e73c56422,8412608,standard,moonshotai/Kimi-K3.1-Pro,own5,b911e606ec05889249a10775,"Sports Memorabilia, Cards & Fan Shop",19.99,10.0,accept,,accept,,1
+0528bcd9b046027c81,7562875,standard,moonshotai/Kimi-K3.1-Pro,own5,8747569f16b4e388445b1087,"Clothing, Shoes & Accessories",39.99,30.0,accept,,accept,,1
+05b539c89c7082c50f,9870727,standard,moonshotai/Kimi-K3.1-Pro,own5,dc5040b029e96207184ad1cd,"Sports Memorabilia, Cards & Fan Shop",59.99,40.0,accept,,accept,,1
+06f372991ffd248d74,3607897,standard,moonshotai/Kimi-K3.1-Pro,own5,09003a6a6aa1a279ad714b5b,"Sports Memorabilia, Cards & Fan Shop",44.0,10.0,decline,,decline,,1
+075d03bc0f8be946d2,2097651,standard,moonshotai/Kimi-K3.1-Pro,own5,bb2798420042cca0ac34b8e3,Collectibles,10.0,5.0,accept,,accept,,1
+07a0db16e05491d05c,7239290,standard,moonshotai/Kimi-K3.1-Pro,own5,53e43e891d35e39e17f5b0d0,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,accept,,1
+087e5e5bf7faebc46f,1355153,standard,moonshotai/Kimi-K3.1-Pro,own5,4dce399f7be012b0d1cbab8e,Books,34.99,22.0,accept,,accept,,1
+09ef929d4002a90d53,8117517,standard,moonshotai/Kimi-K3.1-Pro,own5,9a1f46e349343e8dffbbe562,Pottery & Glass,29.99,19.99,accept,,accept,,1
+0a8a94ac4a0412d946,3607897,standard,moonshotai/Kimi-K3.1-Pro,own5,1e425943ffeac033ca4d0145,"Sports Memorabilia, Cards & Fan Shop",12.0,9.0,accept,,counter,10.0,0
+0b0867e668dc95edf1,923775,standard,moonshotai/Kimi-K3.1-Pro,own5,21b3b28b7c57538b572a2797,Coins & Paper Money,125.0,75.0,accept,,counter,115.0,0
+0cf900cec139371ff6,6345019,standard,moonshotai/Kimi-K3.1-Pro,own5,28ff228616d0472da6028bba,Books,14.95,10.5,accept,,accept,,1
+0dd07e63fab5adb90d,3697287,standard,moonshotai/Kimi-K3.1-Pro,own5,883c5a4c587a54eb50d7ca09,"Clothing, Shoes & Accessories",19.99,15.0,counter,17.99,accept,,0
+0e94c294c7a060085d,10584705,standard,moonshotai/Kimi-K3.1-Pro,own5,5d6a8bf77f6dea1383197f0b,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,counter,39.99,counter,44.99,1
+1097b5f2c85ceee313,4981980,standard,moonshotai/Kimi-K3.1-Pro,own5,ac8fe2a82e71390718d69f6a,Collectibles,125.0,50.0,counter,87.5,decline,,0
+10b11cc606a941199d,7161443,standard,moonshotai/Kimi-K3.1-Pro,own5,a9dece927ef01f62cfc2680f,Collectibles,19.0,10.0,accept,,accept,,1
+1466e9cf3f44bf6d26,3082610,standard,moonshotai/Kimi-K3.1-Pro,own5,4b3007fb81f43e0f1f2af994,Collectibles,25.51,17.0,counter,21.0,counter,21.0,1
+1576dbfda7c0505cc9,5932143,standard,moonshotai/Kimi-K3.1-Pro,own5,dcce977adc821f1073779179,Collectibles,75.0,45.0,accept,,accept,,1
+1601e4754102fb741e,6466959,standard,moonshotai/Kimi-K3.1-Pro,own5,974b2cfec40ab58bc82665c8,Antiques,395.0,300.0,accept,,counter,325.0,0
+1642578c0080a9a365,8951303,standard,moonshotai/Kimi-K3.1-Pro,own5,8fd298ec00130aac683799d9,Collectibles,5.0,3.0,accept,,accept,,1
+1674be56d57ab560aa,7039617,standard,moonshotai/Kimi-K3.1-Pro,own5,85e12eda17fab4638ab005b0,Toys & Hobbies,20.0,15.0,accept,,accept,,1
+16a34cf48d26edc226,7562875,standard,moonshotai/Kimi-K3.1-Pro,own5,91feae2ecbd76462dba75f0e,"Clothing, Shoes & Accessories",29.99,15.0,accept,,counter,22.0,0
+1716671177d5110487,6440333,standard,moonshotai/Kimi-K3.1-Pro,own5,780ea6449998d20aef2cc184,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,accept,,1
+177bbff788001a144e,8540501,standard,moonshotai/Kimi-K3.1-Pro,own5,d26008c21a4721db747a9e5d,Collectibles,28.0,15.5,accept,,accept,,1
+178f42a4c28e80bd70,9206074,standard,moonshotai/Kimi-K3.1-Pro,own5,2c6ff962b405726054c699c0,Collectibles,148.0,25.0,decline,,decline,,1
+189b5d3c81c6370982,724950,standard,moonshotai/Kimi-K3.1-Pro,own5,08ab752e6148ff44595d81a2,Stamps,99.99,50.0,accept,,counter,79.99,0
+18f495c09b94c0668c,10070749,standard,moonshotai/Kimi-K3.1-Pro,own5,596159a0e2f0bd1b178a51c6,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,accept,,1
+192821fa8757c9c6b2,5919218,standard,moonshotai/Kimi-K3.1-Pro,own5,40595014c2f51e1b89fb2c8c,Music,15.0,10.0,counter,12.0,accept,,0
+19770237158769705e,2887883,standard,moonshotai/Kimi-K3.1-Pro,own5,195b05423b86c230cff3236a,"Sports Memorabilia, Cards & Fan Shop",150.0,125.0,counter,135.0,accept,,0
+1a4b2e4123e1c31682,7097298,standard,moonshotai/Kimi-K3.1-Pro,own5,67414068a9c2059cd0c3ba8d,Collectibles,34.99,28.0,accept,,accept,,1
+1a96a03ee89974b111,4764681,standard,moonshotai/Kimi-K3.1-Pro,own5,c190b19e1a729233629fb2a9,"Sports Memorabilia, Cards & Fan Shop",8.99,5.0,accept,,counter,7.5,0
+1b64e324e846963987,6592830,standard,moonshotai/Kimi-K3.1-Pro,own5,3147954ea7ac41c01300d8a5,Coins & Paper Money,99.95,80.0,counter,90.0,accept,,0
+1d4fa2bd12dc634d3a,7039617,standard,moonshotai/Kimi-K3.1-Pro,own5,e515e64ffe7f24bcd3daec64,Toys & Hobbies,33.0,25.0,accept,,accept,,1
+1dd49fbdcb720c31c5,4876129,standard,moonshotai/Kimi-K3.1-Pro,own5,82d742ed7da65aafccd093c1,Collectibles,29.99,20.0,counter,25.0,decline,,0
+1ead83cb58b355bc1a,8466350,standard,moonshotai/Kimi-K3.1-Pro,own5,0571f7a9936811dbd8324420,Coins & Paper Money,121.99,111.0,accept,,accept,,1
+1f31c0c2d5f68273c8,490106,standard,moonshotai/Kimi-K3.1-Pro,own5,eb899b8f3c80dab3a0652dda,Coins & Paper Money,65.0,40.0,counter,50.0,decline,,0
+1f35a31b1ce7e44261,1119047,standard,moonshotai/Kimi-K3.1-Pro,own5,0e105229f6e35ed5922ee491,"Sports Memorabilia, Cards & Fan Shop",85.0,70.0,accept,,accept,,1
+1f416da44a1e7faeb7,7097298,standard,moonshotai/Kimi-K3.1-Pro,own5,6fcde7388b2206f84ec6400b,Collectibles,49.95,40.0,accept,,accept,,1
+214454581477be2576,9238018,standard,moonshotai/Kimi-K3.1-Pro,own5,a22002d28dc5fbbff0f749c4,Collectibles,29.99,10.0,accept,,counter,18.0,0
+22a938285398453f08,4876129,standard,moonshotai/Kimi-K3.1-Pro,own5,50a8865caebfaf349237488d,Collectibles,29.99,20.0,counter,25.0,decline,,0
+257259f3a4fdd4a2cf,9420369,standard,moonshotai/Kimi-K3.1-Pro,own5,ccd06af2f68decd37ae05d74,Collectibles,4.0,3.0,decline,,accept,,0
+257ab7ff892d0f8aaf,4662822,standard,moonshotai/Kimi-K3.1-Pro,own5,13ff2359381a8b3fb30156b9,"Sports Memorabilia, Cards & Fan Shop",8.0,5.0,counter,7.0,counter,6.0,1
+25dd3820ba27830ffd,9961243,standard,moonshotai/Kimi-K3.1-Pro,own5,fd8a93694eecb158fceff4a9,"Sports Memorabilia, Cards & Fan Shop",149.99,75.0,accept,,counter,115.0,0
+26c635c053cbc5c2c5,8485172,standard,moonshotai/Kimi-K3.1-Pro,own5,089053ca1fa5554df8b8a8b9,Toys & Hobbies,15.99,13.0,accept,,counter,14.5,0
+26e543848bf67495ab,1802270,standard,moonshotai/Kimi-K3.1-Pro,own5,fc689c650abbf8869925153d,Collectibles,14.95,12.5,counter,13.75,counter,13.75,1
+27200b5d1e5ff49be4,6466959,standard,moonshotai/Kimi-K3.1-Pro,own5,59334a53dd2c4c2f44ead5c4,Antiques,595.0,550.0,accept,,accept,,1
+28d38efd85c7d93cf7,6490051,standard,moonshotai/Kimi-K3.1-Pro,own5,a0d8bf2317715c191584c851,"Sports Memorabilia, Cards & Fan Shop",59.99,42.0,accept,,accept,,1
+2aab4f1659b0711485,9469203,standard,moonshotai/Kimi-K3.1-Pro,own5,53ccc18293abd5cf3e6cdb12,Collectibles,119.0,70.0,accept,,counter,85.0,0
+2b6395abac9961e243,8466350,standard,moonshotai/Kimi-K3.1-Pro,own5,8f2a37f32eef2a50b5db1345,Coins & Paper Money,128.99,100.0,accept,,accept,,1
+2bf12ee15bd4e7640b,1119047,standard,moonshotai/Kimi-K3.1-Pro,own5,9052d72c11d1ef8dfd8796ac,Entertainment Memorabilia,25.0,15.0,accept,,accept,,1
+2db5e6fa561ac65883,2600176,standard,moonshotai/Kimi-K3.1-Pro,own5,722d2ff73f928787b95a6322,Books,9.99,6.75,accept,,accept,,1
+2e0ef73096ef69271b,688180,standard,moonshotai/Kimi-K3.1-Pro,own5,73ac0a80a07507d00c57c5d8,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,counter,150.0,0
+2f28ff0ffc65eaea6e,3150151,standard,moonshotai/Kimi-K3.1-Pro,own5,24e60563713059a2a1c9f2b5,"Sports Memorabilia, Cards & Fan Shop",19.99,17.05,accept,,accept,,1
+2f5b066242a2c27d37,724950,standard,moonshotai/Kimi-K3.1-Pro,own5,6229b942b4ad2f2a861e00d2,Stamps,99.99,83.0,accept,,accept,,1
+2f6e7e0e8078668498,79285,standard,moonshotai/Kimi-K3.1-Pro,own5,1aacf187ad7631da698bb298,Toys & Hobbies,17.0,14.0,accept,,accept,,1
+2fb2450b6e46552fb2,10691052,standard,moonshotai/Kimi-K3.1-Pro,own5,4a77c9959f37ec46dc9691f7,Sporting Goods,25.0,15.0,accept,,accept,,1
+2fb8db70aab01eada7,2097651,standard,moonshotai/Kimi-K3.1-Pro,own5,842496709d992650c361b07c,Collectibles,14.0,9.0,accept,,counter,12.0,0
+2fbf3543c5360521e7,3577571,standard,moonshotai/Kimi-K3.1-Pro,own5,9a4a9b47231b4625c91adea4,Entertainment Memorabilia,19.99,15.0,accept,,accept,,1
+304b733a83722721e1,9421369,standard,moonshotai/Kimi-K3.1-Pro,own5,319fdba59578c6623ab60a27,"Sports Memorabilia, Cards & Fan Shop",44.99,35.0,accept,,accept,,1
+307c6d50c286f10d1e,7097298,standard,moonshotai/Kimi-K3.1-Pro,own5,c3cf4b785b196432008a4667,Collectibles,34.99,30.0,accept,,accept,,1
+309c733428d637d2b9,10626011,standard,moonshotai/Kimi-K3.1-Pro,own5,e1abf25d131bd49c4e68dcf0,"Sports Memorabilia, Cards & Fan Shop",24.95,20.0,accept,,accept,,1
+30fa1df9f21ac7de11,6466959,standard,moonshotai/Kimi-K3.1-Pro,own5,2819f894cc8a7fd3a288fb19,Antiques,295.0,250.0,accept,,accept,,1
+310efe15ea912e80de,8540501,standard,moonshotai/Kimi-K3.1-Pro,own5,319034f875d9086d0f323216,Collectibles,12.0,5.0,accept,,accept,,1
+31422705e2100d1772,9464875,standard,moonshotai/Kimi-K3.1-Pro,own5,16bdd2757892945f402fa1a5,"Sports Memorabilia, Cards & Fan Shop",29.99,10.0,decline,,counter,18.5,0
+31488f2e0cfbb441a7,2644520,standard,moonshotai/Kimi-K3.1-Pro,own5,ad95a5917a8c2690860ba30e,Music,14.99,10.0,counter,12.0,accept,,0
+32a028b73ecdb78f92,7333426,standard,moonshotai/Kimi-K3.1-Pro,own5,b936c380418398dc512e3c74,Antiques,190.0,93.0,accept,,accept,,1
+34e18faf7f61f46ebc,7333426,standard,moonshotai/Kimi-K3.1-Pro,own5,68d7366b4ffa59fc66bd6e87,Antiques,130.0,60.0,accept,,counter,95.0,0
+353c85ad508c7307d4,5079293,standard,moonshotai/Kimi-K3.1-Pro,own5,5488261e9bf6d64b89c0440f,Toys & Hobbies,38.99,26.7,accept,,counter,32.0,0
+35dcb9f13fb1c17138,3697287,standard,moonshotai/Kimi-K3.1-Pro,own5,ff4082d2a771c20ba74c3250,"Clothing, Shoes & Accessories",24.99,15.05,counter,19.99,counter,19.99,1
+364bd6c26710d1717d,10584705,standard,moonshotai/Kimi-K3.1-Pro,own5,f292f34fe3fe1304180961c3,"Sports Memorabilia, Cards & Fan Shop",75.0,38.0,counter,49.99,counter,49.99,1
+367e4710483f243770,5932143,standard,moonshotai/Kimi-K3.1-Pro,own5,08489890dc4f23768698766a,Collectibles,80.0,65.0,accept,,accept,,1
+37901b060fb2cefa81,5932143,standard,moonshotai/Kimi-K3.1-Pro,own5,3af6ca8c9f48f601434279ec,Collectibles,45.0,30.0,accept,,accept,,1
+3976dec34a04697e63,9772566,standard,moonshotai/Kimi-K3.1-Pro,own5,03a718c5f0ce16fcc8d9b9ae,"Sports Memorabilia, Cards & Fan Shop",25.0,17.01,accept,,counter,19.0,0
+39afcda7b79f325bb6,2644520,standard,moonshotai/Kimi-K3.1-Pro,own5,ba5dfa96a6b8901033675c67,Music,11.99,9.0,accept,,accept,,1
+3a2f2acb6521ec2dd5,9469203,standard,moonshotai/Kimi-K3.1-Pro,own5,33909a1d9b36f4a4cd9a12f2,Collectibles,160.0,65.0,accept,,accept,,1
+3a3c51bb3186f2ab49,3150151,standard,moonshotai/Kimi-K3.1-Pro,own5,6e9b61b438c01f74828dcbcb,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,accept,,1
+3a8ec290ca4e88565b,8994639,standard,moonshotai/Kimi-K3.1-Pro,own5,bd946f05c85e527baf30ed6e,"Sports Memorabilia, Cards & Fan Shop",184.99,101.0,counter,145.0,counter,140.0,1
+3b1f8b85cb8c37ba46,6733813,standard,moonshotai/Kimi-K3.1-Pro,own5,1ee3574954d1d80331605719,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,accept,,1
+3b339cd3a2d2e09695,345674,standard,moonshotai/Kimi-K3.1-Pro,own5,fb73667236a45eba7088f8c4,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,counter,42.05,counter,35.0,1
+3b67c46244bc93b8a3,7333426,standard,moonshotai/Kimi-K3.1-Pro,own5,e2aa7eced8e9270347eba3cf,Antiques,70.0,30.0,accept,,accept,,1
+3bd080bebe8e64db0a,9756108,standard,moonshotai/Kimi-K3.1-Pro,own5,25cbe988bd48066317adf7b7,Toys & Hobbies,24.99,19.0,accept,,counter,20.0,0
+3c5248b7778122f0e8,7161443,standard,moonshotai/Kimi-K3.1-Pro,own5,633d5eca93f040ed4c8f175d,Collectibles,32.5,22.0,accept,,accept,,1
+3d7244d32d13b3bb56,5630040,standard,moonshotai/Kimi-K3.1-Pro,own5,5bdff5b2572ac2ff2cdcfc7b,Collectibles,28.0,15.0,accept,,counter,20.0,0
+421a50dd1ea02a7257,5747181,standard,moonshotai/Kimi-K3.1-Pro,own5,d683d4e7e95f4cee6219863c,Collectibles,95.0,55.0,accept,,accept,,1
+4255b50a0141e340fb,3607897,standard,moonshotai/Kimi-K3.1-Pro,own5,7b00371d56c1db5a78dd1c2d,"Sports Memorabilia, Cards & Fan Shop",19.0,13.0,accept,,counter,16.0,0
+429242323dc34536e0,4525246,standard,moonshotai/Kimi-K3.1-Pro,own5,52dfaedae41bd3d34d375121,Toys & Hobbies,30.0,20.0,accept,,accept,,1
+42ce45ac0ea5d17e74,8032648,standard,moonshotai/Kimi-K3.1-Pro,own5,42f73773ad1add07c562f123,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,accept,,1
+442d2235c2114ff76d,9445261,standard,moonshotai/Kimi-K3.1-Pro,own5,2ca68bf2b1b3080493cc2232,"Sports Memorabilia, Cards & Fan Shop",39.0,25.0,accept,,accept,,1
+45376e3ffbb8bf350c,5403197,standard,moonshotai/Kimi-K3.1-Pro,own5,c656490068163b4c4a8b075b,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,decline,,decline,,1
+45b0df44eb05c207d4,490106,standard,moonshotai/Kimi-K3.1-Pro,own5,e7bc9f4bcbec5dd0aa58ff1b,Coins & Paper Money,90.0,83.0,accept,,accept,,1
+46038c2180e7a3ef75,3125943,standard,moonshotai/Kimi-K3.1-Pro,own5,0d479614b8255f998c1276ed,"Clothing, Shoes & Accessories",17.99,15.5,accept,,accept,,1
+49e39f9712af9c6b8c,8037778,standard,moonshotai/Kimi-K3.1-Pro,own5,93e29f373921f59785957209,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,accept,,1
+4a03d7cb971fa3c08c,6905792,standard,moonshotai/Kimi-K3.1-Pro,own5,02304eeb580e2e6770fc7504,Collectibles,165.0,125.0,accept,,accept,,1
+4a7ef5291c90faca13,6440333,standard,moonshotai/Kimi-K3.1-Pro,own5,8a8738ffa0055703161ad9df,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,accept,,1
+4c14ed7061af811c75,724950,standard,moonshotai/Kimi-K3.1-Pro,own5,6183bb0fb8bc76823aa8d3c8,Stamps,119.99,69.0,counter,85.0,counter,99.99,1
+4c980425098797cdc8,4613815,standard,moonshotai/Kimi-K3.1-Pro,own5,076bb347d1e35728debe8b4e,Pottery & Glass,20.0,12.0,accept,,accept,,1
+4d9cca457b652f4cc3,7085583,standard,moonshotai/Kimi-K3.1-Pro,own5,7434613b66bce4ecbd99921b,Collectibles,99.99,40.0,accept,,accept,,1
+4e20064cfdc6373943,4764681,standard,moonshotai/Kimi-K3.1-Pro,own5,9df1880d32c53985a3c525cd,"Sports Memorabilia, Cards & Fan Shop",8.54,2.0,accept,,counter,7.0,0
+4fb4505634697f38d7,3427185,standard,moonshotai/Kimi-K3.1-Pro,own5,e3192621db25807d551216ec,"Sports Memorabilia, Cards & Fan Shop",40.0,25.0,counter,33.0,counter,30,1
+4fecbecbcadb194d44,9854100,standard,moonshotai/Kimi-K3.1-Pro,own5,e46e8a93307ac69cac91a314,Business & Industrial,29.99,20.0,accept,,accept,,1
+502d896cfb20b36d6a,8572801,standard,moonshotai/Kimi-K3.1-Pro,own5,5ecff47f0cc3212d67409fec,Collectibles,595.0,300.0,accept,,accept,,1
+51dd9260fd35fcfdc1,79285,standard,moonshotai/Kimi-K3.1-Pro,own5,136a5b46e663477ca874a86d,Toys & Hobbies,32.0,30.0,accept,,accept,,1
+51dec00a1524d034f3,3150151,standard,moonshotai/Kimi-K3.1-Pro,own5,41c76a53e9de7d3b871328ad,"Sports Memorabilia, Cards & Fan Shop",39.99,22.5,accept,,accept,,1
+524d413eaf22b75cec,4662822,standard,moonshotai/Kimi-K3.1-Pro,own5,92cbca9cee46e03bac7ab2d7,"Sports Memorabilia, Cards & Fan Shop",7.0,5.0,counter,6.0,counter,6.0,1
+52851400de525adcb6,5403197,standard,moonshotai/Kimi-K3.1-Pro,own5,6ceb5ecbb6c9227029e4f526,"Sports Memorabilia, Cards & Fan Shop",20.0,15.0,accept,,accept,,1
+5356dff65c7a0f8f4f,8951303,standard,moonshotai/Kimi-K3.1-Pro,own5,1b1f4c5de46a28658c6a1185,Collectibles,4.0,2.0,accept,,accept,,1
+53738951f4bc7bf748,4415792,standard,moonshotai/Kimi-K3.1-Pro,own5,649a212f9d176fe325df8b09,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,counter,25.0,0
+546557156db628562a,4415792,standard,moonshotai/Kimi-K3.1-Pro,own5,c0cfd9444388d8af5fcc780e,"Sports Memorabilia, Cards & Fan Shop",19.99,14.0,decline,,counter,15.0,0
+55df4d37e772ded072,9236351,standard,moonshotai/Kimi-K3.1-Pro,own5,edebeefd930571a729f0c110,"Clothing, Shoes & Accessories",25.0,19.0,accept,,accept,,1
+563a02b653b6f323d3,10408534,standard,moonshotai/Kimi-K3.1-Pro,own5,22bccd0351dc641ebb16d8ba,Coins & Paper Money,59.0,52.0,accept,,accept,,1
+56409ef8be64b0b487,3082610,standard,moonshotai/Kimi-K3.1-Pro,own5,3b52ca8793e0b64181d2e1ae,Collectibles,10.52,5.0,counter,8.25,counter,8.0,1
+56601a8a46e6dc8293,4859975,standard,moonshotai/Kimi-K3.1-Pro,own5,48f0b863582bdf401624bcb2,Collectibles,7.99,7.01,accept,,accept,,1
+57f806590f5ac53131,8572801,standard,moonshotai/Kimi-K3.1-Pro,own5,0ff43249a2e943cd4fd1ffff,Collectibles,299.99,150.0,accept,,accept,,1
+58344d8ce398a57109,6730835,standard,moonshotai/Kimi-K3.1-Pro,own5,b9555fc0671243fa811dc638,"Sports Memorabilia, Cards & Fan Shop",29.99,9.0,accept,,counter,21.0,0
+58c3715a0658fecf71,9445261,standard,moonshotai/Kimi-K3.1-Pro,own5,4a513516fd43ea4ee9e024a0,"Sports Memorabilia, Cards & Fan Shop",60.0,30.0,accept,,counter,45.0,0
+59316c4f796ef3b182,9772566,standard,moonshotai/Kimi-K3.1-Pro,own5,4babe7c020b57c1971b27d1a,"Sports Memorabilia, Cards & Fan Shop",33.0,17.0,counter,25.0,counter,24.0,1
+59cea8d087a2056de8,6730835,standard,moonshotai/Kimi-K3.1-Pro,own5,d8ecb088bb02f6c7086be0b7,"Sports Memorabilia, Cards & Fan Shop",49.99,17.0,decline,,accept,,0
+5a7ea13e160a6abf12,3427185,standard,moonshotai/Kimi-K3.1-Pro,own5,e0335eac6a891c1d2228a8db,"Sports Memorabilia, Cards & Fan Shop",45.0,32.0,accept,,counter,40.0,0
+5bdcc89643c8b88227,4525246,standard,moonshotai/Kimi-K3.1-Pro,own5,bc820ece20e4efe461bbeed8,Toys & Hobbies,24.0,15.0,counter,20.0,counter,20.0,1
+5d535c725bf2abd399,3515660,standard,moonshotai/Kimi-K3.1-Pro,own5,c1b0301d6da1c30b17aa2529,Collectibles,29.99,20.0,accept,,accept,,1
+5d635b26adc3750eda,3291358,standard,moonshotai/Kimi-K3.1-Pro,own5,1b7179e0aeeec9624f54cf00,"Sports Memorabilia, Cards & Fan Shop",14.99,8.0,decline,,accept,,0
+5e058aef027f7d295f,9421369,standard,moonshotai/Kimi-K3.1-Pro,own5,d43bf3e41fd49706a95685c5,"Sports Memorabilia, Cards & Fan Shop",34.99,22.0,counter,31.99,counter,29.99,1
+5e101a74945ccbbad7,9870727,standard,moonshotai/Kimi-K3.1-Pro,own5,cfa2fd46a41581e388d6252a,"Sports Memorabilia, Cards & Fan Shop",79.99,70.0,accept,,accept,,1
+5e17c3b67570c124cb,7562875,standard,moonshotai/Kimi-K3.1-Pro,own5,b1decb76225dc1dc6eccb974,"Clothing, Shoes & Accessories",29.99,17.99,accept,,counter,22.0,0
+5e5639d6a96d8b4403,9236351,standard,moonshotai/Kimi-K3.1-Pro,own5,a89555668d5edba2047c3013,"Clothing, Shoes & Accessories",35.0,20.0,accept,,accept,,1
+5f545bd13e3d06c9e3,6345019,standard,moonshotai/Kimi-K3.1-Pro,own5,5cbcfd297336108b0cbafd2b,Books,14.95,5.55,accept,,counter,10.0,0
+5f5b38ef82364ba2a6,9756108,standard,moonshotai/Kimi-K3.1-Pro,own5,13d26209d337769f9656cdaa,Toys & Hobbies,39.99,35.0,accept,,accept,,1
+5fa39caea6c5ed6467,9464875,standard,moonshotai/Kimi-K3.1-Pro,own5,3da907aa26efe9c1d73c5c4f,"Sports Memorabilia, Cards & Fan Shop",34.99,12.88,decline,,counter,24.95,0
+5faf0f2250d874341b,5919218,standard,moonshotai/Kimi-K3.1-Pro,own5,c59d9cd46ffd92cc51c4a4a6,Music,8.0,6.0,accept,,accept,,1
+607af9935cbb4876ee,6592830,standard,moonshotai/Kimi-K3.1-Pro,own5,05d3a20dcb7aaa06ae75a65d,Coins & Paper Money,139.95,120.0,accept,,accept,,1
+619bf5db850d42e108,6738608,standard,moonshotai/Kimi-K3.1-Pro,own5,1d5f359705ff072f58a5e9ee,Collectibles,41.99,22.0,accept,,counter,27.5,0
+61a2609fe198b7838d,8928770,standard,moonshotai/Kimi-K3.1-Pro,own5,b76bade181916b0780bfbc38,Collectibles,125.0,101.0,decline,,accept,,0
+61eb16118a3583899a,9854100,standard,moonshotai/Kimi-K3.1-Pro,own5,9f862aa8597d08ce8eba4192,Business & Industrial,49.99,40.0,accept,,accept,,1
+61ec78220a9c1ebedd,10584705,standard,moonshotai/Kimi-K3.1-Pro,own5,47db44aac6074b0d75c3b874,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,counter,35.0,counter,34.99,1
+62a65a69704795cf53,5183108,standard,moonshotai/Kimi-K3.1-Pro,own5,304df0ac653046fc68ea7223,Collectibles,59.99,48.0,accept,,accept,,1
+63107bae785bf73c56,9420369,standard,moonshotai/Kimi-K3.1-Pro,own5,d595cad7ed5236b98752bb81,Collectibles,4.0,2.5,accept,,decline,,0
+63e14ff6af638cd1e5,9333278,standard,moonshotai/Kimi-K3.1-Pro,own5,f66e0bc4f6bd5be4700e8779,"Clothing, Shoes & Accessories",27.09,18.0,accept,,accept,,1
+655c4abc6e047bb403,2670601,standard,moonshotai/Kimi-K3.1-Pro,own5,0c347d022262fd6294b126e7,"Sports Memorabilia, Cards & Fan Shop",50.0,19.99,decline,,decline,,1
+68515e83fccf55b63d,9445261,standard,moonshotai/Kimi-K3.1-Pro,own5,318f7c65d3c1ece075570fc7,"Sports Memorabilia, Cards & Fan Shop",35.0,20.0,counter,25.0,accept,,0
+68901612da3c738f1a,1119047,standard,moonshotai/Kimi-K3.1-Pro,own5,6d4cce58d66f054a12b0de53,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,accept,,1
+6b4be3dab40d86540c,8485172,standard,moonshotai/Kimi-K3.1-Pro,own5,8c7919afd2f5559b697cbf38,Toys & Hobbies,13.99,10.0,counter,12.0,counter,12.0,1
+6bc44c503083c8977d,9421369,standard,moonshotai/Kimi-K3.1-Pro,own5,e0c06fb2980d6bf35340ab18,"Sports Memorabilia, Cards & Fan Shop",34.99,25.0,counter,32.0,accept,,0
+6d0244da9a7bee178f,367121,standard,moonshotai/Kimi-K3.1-Pro,own5,41b3ae728cad30a35c0e365b,Books,49.95,34.5,accept,,accept,,1
+6d4975d3bcc25553ec,6905792,standard,moonshotai/Kimi-K3.1-Pro,own5,4aca89efeab56efc33bc2e8e,Collectibles,199.0,125.0,accept,,accept,,1
+6d78588f71368c96aa,5772251,standard,moonshotai/Kimi-K3.1-Pro,own5,525dca7648e2df2865f6b8f8,Collectibles,145.0,120.0,accept,,accept,,1
+6ea64a4eb22ae1303f,7739899,standard,moonshotai/Kimi-K3.1-Pro,own5,6cb153f38498d15aade33018,Collectibles,75.85,44.5,accept,,counter,60.0,0
+71221ad45c51e73ac7,2887883,standard,moonshotai/Kimi-K3.1-Pro,own5,3912d88d2b2d764aac6ecbaa,"Sports Memorabilia, Cards & Fan Shop",125.0,125.0,accept,,accept,,1
+716c2237b104e47232,10211804,standard,moonshotai/Kimi-K3.1-Pro,own5,613d54a8af7b9e03f99e5068,"Sports Memorabilia, Cards & Fan Shop",59.99,39.25,accept,,counter,49.99,0
+71c0601a075726a5cf,8064754,standard,moonshotai/Kimi-K3.1-Pro,own5,2467d90605a16f24b5e1e2a7,Entertainment Memorabilia,13.12,11.0,accept,,accept,,1
+770745e220a93a523b,5772251,standard,moonshotai/Kimi-K3.1-Pro,own5,e576dfcf9a1ead9f005d9c84,Collectibles,26.49,18.0,counter,22.0,counter,22.99,1
+7800c23e2c69936bdb,9870727,standard,moonshotai/Kimi-K3.1-Pro,own5,39e5bf03cd23ce0d4b7bc1b0,"Sports Memorabilia, Cards & Fan Shop",74.99,20.0,decline,,counter,25.0,0
+781db9aab8a979a4a9,79285,standard,moonshotai/Kimi-K3.1-Pro,own5,84fee5ef82d4c326c3c73ee0,Toys & Hobbies,27.0,22.0,accept,,accept,,1
+7847a0ba92d1fb5d3f,688180,standard,moonshotai/Kimi-K3.1-Pro,own5,e032435156b7e47c518010cd,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,decline,,0
+78b069aca718f7a778,8064754,standard,moonshotai/Kimi-K3.1-Pro,own5,0be1065c53dba8247891b97d,Entertainment Memorabilia,13.81,12.99,accept,,accept,,1
+791945484c3321657a,8994639,standard,moonshotai/Kimi-K3.1-Pro,own5,550aa4a71f662f602842282b,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+798c1f1b5f91b83735,8994639,standard,moonshotai/Kimi-K3.1-Pro,own5,322e6d970fe40915b25679be,"Sports Memorabilia, Cards & Fan Shop",80.0,30.0,accept,,counter,44.0,0
+7997f9e55c18587840,7739899,standard,moonshotai/Kimi-K3.1-Pro,own5,16a87674daad428e428c6f5f,Collectibles,27.45,15.0,accept,,counter,20.0,0
+7a8f2d913edef72966,10070749,standard,moonshotai/Kimi-K3.1-Pro,own5,2ba553c9f980d84a6db4e8e7,"Sports Memorabilia, Cards & Fan Shop",20.0,12.0,accept,,accept,,1
+7b7bfabe363ca20eef,6575705,standard,moonshotai/Kimi-K3.1-Pro,own5,67c02d919fcf9cab8a534f38,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,accept,,1
+7b9a81e30ea8f17572,10546831,standard,moonshotai/Kimi-K3.1-Pro,own5,05acca920a6e640c04507ed2,"Sports Memorabilia, Cards & Fan Shop",18.95,17.0,accept,,accept,,1
+7bbf1daa064e9b8eda,9854100,standard,moonshotai/Kimi-K3.1-Pro,own5,59e74d5f8c70e1ecd398ed3b,Business & Industrial,49.99,32.54,accept,,accept,,1
+7c9c1a36ef641e1a60,10408534,standard,moonshotai/Kimi-K3.1-Pro,own5,36f8bfa5b688fb4aebfc4c3a,Coins & Paper Money,299.0,279.0,accept,,accept,,1
+7cc9055a9ddc051f66,9420369,standard,moonshotai/Kimi-K3.1-Pro,own5,f6a4b33f42c59a06537c3b07,Collectibles,4.0,2.25,accept,,decline,,0
+7cfaafc4968b5b23ee,4205225,standard,moonshotai/Kimi-K3.1-Pro,own5,273fe304ceb9831376fa8062,Pottery & Glass,295.0,200.0,counter,225.0,accept,,0
+7daf8d1bc1653bc192,6733813,standard,moonshotai/Kimi-K3.1-Pro,own5,468ca84a175b13f7136070cf,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,accept,,1
+7f656a2d73b454971f,10408534,standard,moonshotai/Kimi-K3.1-Pro,own5,dd191543fca74c8ce12759cc,Coins & Paper Money,65.0,55.0,accept,,accept,,1
+80734ba1fb41985df4,6078026,standard,moonshotai/Kimi-K3.1-Pro,own5,6750a794d71b5552174e539c,Collectibles,34.99,27.0,accept,,accept,,1
+811ce125552573ea30,10315603,standard,moonshotai/Kimi-K3.1-Pro,own5,7b0d65cfc41e573b2633c253,"Clothing, Shoes & Accessories",14.99,9.99,accept,,accept,,1
+819bd4015d278efbab,10626011,standard,moonshotai/Kimi-K3.1-Pro,own5,087bda638d4c733f40b5b3ff,"Sports Memorabilia, Cards & Fan Shop",6.95,4.0,accept,,accept,,1
+81af1e7cbc515a3b04,5919218,standard,moonshotai/Kimi-K3.1-Pro,own5,2517b4703548b32d2cee90af,Music,10.0,6.0,counter,9.0,counter,8.0,1
+824baa476ada99fd01,4482974,standard,moonshotai/Kimi-K3.1-Pro,own5,182ba5f34a82c3a58d38e254,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,moonshotai/Kimi-K3.1-Pro,own5,71099576f6e1dda30bf28ded,Collectibles,76.0,65.0,accept,,accept,,1
+85484e9645bad8d036,3291358,standard,moonshotai/Kimi-K3.1-Pro,own5,d46bb228ede46a04c460c15c,"Sports Memorabilia, Cards & Fan Shop",9.99,3.99,counter,4.99,accept,,0
+85eeffb05aee985c13,931986,standard,moonshotai/Kimi-K3.1-Pro,own5,2ac0348cf4043ae42a35130e,Stamps,3.25,2.5,accept,,accept,,1
+867e40a0a88437fa9a,8064754,standard,moonshotai/Kimi-K3.1-Pro,own5,bf06cc8019485e530fe7761a,Entertainment Memorabilia,17.28,11.0,accept,,accept,,1
+86aad99a230deba3e5,9238018,standard,moonshotai/Kimi-K3.1-Pro,own5,237d85c287775e62de4adb20,Collectibles,169.99,140.0,counter,145.0,accept,,0
+86f102718e1f2377e8,5280029,standard,moonshotai/Kimi-K3.1-Pro,own5,ed3fd6149d1e1fdb6f422761,Books,16.95,11.0,accept,,counter,14.0,0
+87ffe3f69de78d7292,2163837,standard,moonshotai/Kimi-K3.1-Pro,own5,68d07ef904b703a394c2f3a8,Pottery & Glass,275.0,200.0,accept,,accept,,1
+886e528489393ff0c7,9952932,standard,moonshotai/Kimi-K3.1-Pro,own5,ddd62128de8ebe42748d8a90,Antiques,285.0,200.0,accept,,accept,,1
+895f64d5314bd916e6,10211804,standard,moonshotai/Kimi-K3.1-Pro,own5,be352d84d7947f6fe6e12b51,"Sports Memorabilia, Cards & Fan Shop",129.99,109.0,accept,,accept,,1
+898fd0fc84ddf84ffc,4662822,standard,moonshotai/Kimi-K3.1-Pro,own5,d2375cb8c3d8761a7ca81988,"Sports Memorabilia, Cards & Fan Shop",6.0,4.0,counter,5.0,counter,5.0,1
+89920a60ddf046fcc0,9236351,standard,moonshotai/Kimi-K3.1-Pro,own5,3308378b1ecacc8756610f36,"Clothing, Shoes & Accessories",20.0,15.0,accept,,accept,,1
+8adca6d1bc749bb967,4859975,standard,moonshotai/Kimi-K3.1-Pro,own5,f8084d886ac0229c3c910ff3,Collectibles,15.99,14.0,accept,,accept,,1
+8ae98cc5650a9e36bb,6327358,standard,moonshotai/Kimi-K3.1-Pro,own5,93bf95b076b317d2790f2e36,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,decline,,0
+8b9d58d66b255f7ca7,5747181,standard,moonshotai/Kimi-K3.1-Pro,own5,38780d6fae05feb03c337327,Collectibles,65.0,35.0,accept,,accept,,1
+8bfe0004ab9c5d9dee,8037778,standard,moonshotai/Kimi-K3.1-Pro,own5,d0ba632c708033a85616e2e1,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,accept,,1
+8cca7906136f7ede3b,5011627,standard,moonshotai/Kimi-K3.1-Pro,own5,7d046f84cdb37873ed97ec60,Collectibles,441.0,300.0,accept,,accept,,1
+8dc3f0cb5dc4095a62,490106,standard,moonshotai/Kimi-K3.1-Pro,own5,82e33dde4b3265c13542dfe2,Coins & Paper Money,134.0,115.0,accept,,accept,,1
+8f5ed4d74f76ab89e4,4613815,standard,moonshotai/Kimi-K3.1-Pro,own5,c95f1ee67c31662f11085d26,Pottery & Glass,50.0,35.0,accept,,accept,,1
+8f863e20cee6b204e8,5183108,standard,moonshotai/Kimi-K3.1-Pro,own5,5b71965434723c891081809e,Collectibles,12.99,8.0,accept,,counter,10.99,0
+8f90b8b1da2b70847a,288708,standard,moonshotai/Kimi-K3.1-Pro,own5,e4610abf64e9c9689bb6df55,"Clothing, Shoes & Accessories",19.99,15.0,accept,,accept,,1
+8fa8a1184a9969b85c,5280029,standard,moonshotai/Kimi-K3.1-Pro,own5,c4d10fcf1f2670b2bf5120ff,Books,11.95,7.5,accept,,counter,9.5,0
+908b39aa3bb27e2e2f,5183108,standard,moonshotai/Kimi-K3.1-Pro,own5,5b2e26012d022230c4fb942b,Collectibles,11.99,8.5,accept,,accept,,1
+91c4eafa9563a39f42,10546831,standard,moonshotai/Kimi-K3.1-Pro,own5,bc40384300fc7dda10ac2f0d,"Sports Memorabilia, Cards & Fan Shop",7.95,6.5,accept,,accept,,1
+91c58d663de5405027,2670601,standard,moonshotai/Kimi-K3.1-Pro,own5,9b0fa495889ce40814bf7075,"Sports Memorabilia, Cards & Fan Shop",55.0,37.0,counter,42.0,counter,46.0,1
+92be831194538519dd,2205833,standard,moonshotai/Kimi-K3.1-Pro,own5,c8ccf5a77d3b69ce7d727b7b,"Sports Memorabilia, Cards & Fan Shop",12.99,7.01,accept,,counter,10.0,0
+93eb8d769c4563e6a5,4205225,standard,moonshotai/Kimi-K3.1-Pro,own5,a2020e7556885251232ea097,Pottery & Glass,169.0,85.0,decline,,counter,115.0,0
+95520d965e781edf13,8037778,standard,moonshotai/Kimi-K3.1-Pro,own5,8d80f42a734e41e7dae12598,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+97cd242eea01f6d977,9238018,standard,moonshotai/Kimi-K3.1-Pro,own5,76c4fc64c3fc2abc0f722663,Collectibles,29.99,18.02,accept,,accept,,1
+98e62f2dfad9eb1e4f,8540501,standard,moonshotai/Kimi-K3.1-Pro,own5,ae9de050612cfff7c47d6347,Collectibles,24.0,12.0,accept,,accept,,1
+99cb50abbd0be2df0a,10211804,standard,moonshotai/Kimi-K3.1-Pro,own5,deb5024f947b9837599aadbb,"Sports Memorabilia, Cards & Fan Shop",99.95,90.0,accept,,accept,,1
+9ece1097e7143497a4,9206074,standard,moonshotai/Kimi-K3.1-Pro,own5,f3fd41fc12dc4d90cac511c1,Collectibles,168.0,135.5,decline,,accept,,0
+9f36075dcc60e5c2d6,9952932,standard,moonshotai/Kimi-K3.1-Pro,own5,95d5b8a12f8f6d95f2b81e2e,Antiques,450.0,200.0,accept,,accept,,1
+a0810065f887ab3806,10626011,standard,moonshotai/Kimi-K3.1-Pro,own5,82462031d486d4e1154fc96b,"Sports Memorabilia, Cards & Fan Shop",14.95,10.23,accept,,accept,,1
+a0a350f742ec978c88,2165783,standard,moonshotai/Kimi-K3.1-Pro,own5,4ee2353d0c71d7196d995a41,Antiques,325.0,285.0,accept,,accept,,1
+a0e6f7f9dd832b0047,2165783,standard,moonshotai/Kimi-K3.1-Pro,own5,dba84ad0cd38c7a0e8c26338,Antiques,98.0,80.0,accept,,accept,,1
+a1072b717131ae855e,8032648,standard,moonshotai/Kimi-K3.1-Pro,own5,1153dc02854c32c2d3161d99,"Sports Memorabilia, Cards & Fan Shop",59.99,52.0,accept,,accept,,1
+a1cdc29a5fcf17b8f0,8928770,standard,moonshotai/Kimi-K3.1-Pro,own5,c95aa42403f7c5740bfcb11e,Collectibles,245.0,150.0,accept,,counter,195.0,0
+a5654b985124ae2e84,5999711,standard,moonshotai/Kimi-K3.1-Pro,own5,cfce19a1ea8fc1dd60c22a8d,Antiques,55.0,35.0,counter,40.0,accept,,0
+a649213cf9778f5427,8951303,standard,moonshotai/Kimi-K3.1-Pro,own5,7e006ecf871a0732e857be68,Collectibles,5.0,3.0,accept,,accept,,1
+a6cfa7bdacf54c6545,7239290,standard,moonshotai/Kimi-K3.1-Pro,own5,ad45357402b760d71d43163f,"Sports Memorabilia, Cards & Fan Shop",3.99,2.5,accept,,accept,,1
+a76a4681785d035d61,7239290,standard,moonshotai/Kimi-K3.1-Pro,own5,4466811b518193e0a55b0d5f,"Sports Memorabilia, Cards & Fan Shop",3.49,1.25,counter,3.0,counter,2.5,1
+a84f05d9512f545981,254797,standard,moonshotai/Kimi-K3.1-Pro,own5,41123d2e6f17ecb9a2544d2f,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,accept,,1
+a87fbc95df0782ef12,7085583,standard,moonshotai/Kimi-K3.1-Pro,own5,63f86e313846218fb3628fa3,Collectibles,74.99,35.0,accept,,accept,,1
+a93479a6ef75fa51dd,1756644,standard,moonshotai/Kimi-K3.1-Pro,own5,4e053bb1b306c2b02961e484,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+aaa586d6cb568bdca2,7164762,standard,moonshotai/Kimi-K3.1-Pro,own5,d16c5546b8bc8e3e5463fd6b,"Sports Memorabilia, Cards & Fan Shop",50.0,26.0,counter,35.0,accept,,0
+ab02a8c4d805ec2d5a,688180,standard,moonshotai/Kimi-K3.1-Pro,own5,d70b9dc33bc8e6d0e139d3b3,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,counter,75.0,1
+ac5101cc0c6e28c98d,7039617,standard,moonshotai/Kimi-K3.1-Pro,own5,c3f3272e8e020db1bd6f1eaf,Toys & Hobbies,17.0,14.0,accept,,accept,,1
+ac808b26492c9653ca,6905792,standard,moonshotai/Kimi-K3.1-Pro,own5,81e93cc228e4adb1b76c5514,Collectibles,149.95,125.0,accept,,accept,,1
+ae272f1ed461838ad2,3577571,standard,moonshotai/Kimi-K3.1-Pro,own5,24987367a8298483257001dd,Entertainment Memorabilia,39.99,20.0,counter,32.5,counter,30.0,1
+aee9662523ac00b2a2,2891352,standard,moonshotai/Kimi-K3.1-Pro,own5,452f9d848fe767615c4cd19a,Collectibles,12.99,9.5,accept,,accept,,1
+b0454fa79b52b0aee8,1447006,standard,moonshotai/Kimi-K3.1-Pro,own5,163b6adae80c90e72cee7f08,Collectibles,18.0,15.0,counter,16.0,accept,,0
+b0795e6acc920ad020,4613815,standard,moonshotai/Kimi-K3.1-Pro,own5,46956484a05bd030678779aa,Pottery & Glass,20.0,8.0,counter,12.0,decline,,0
+b196137c2a4e8f5ee9,3515660,standard,moonshotai/Kimi-K3.1-Pro,own5,8e2beb366f0f19c95b41bc9a,Collectibles,59.99,45.0,accept,,accept,,1
+b1f57552ddd7a02761,2600176,standard,moonshotai/Kimi-K3.1-Pro,own5,e5efdebf7eaef69a8f687130,Books,9.99,6.5,accept,,accept,,1
+b231c0e1d8129b355e,5280029,standard,moonshotai/Kimi-K3.1-Pro,own5,cbca977e623cdaf5fc5a3b8a,Books,22.95,18.99,accept,,accept,,1
+b2beeadf34b5b976d7,2600176,standard,moonshotai/Kimi-K3.1-Pro,own5,79836949eac88d873679d12c,Books,9.99,6.0,accept,,accept,,1
+b316f81423b4e6d032,8117517,standard,moonshotai/Kimi-K3.1-Pro,own5,a2b2ebc15f60ece73cd1c2f5,Pottery & Glass,19.99,12.0,accept,,accept,,1
+b3a1910ef8ac39e5e8,5403197,standard,moonshotai/Kimi-K3.1-Pro,own5,19147c9e4700519d65778df7,"Sports Memorabilia, Cards & Fan Shop",10.0,5.0,decline,,counter,7.5,0
+b666a819d93c6e8584,8952298,standard,moonshotai/Kimi-K3.1-Pro,own5,8e840d88d6ea25ccbafdd9ca,"Clothing, Shoes & Accessories",19.99,16.5,decline,,accept,,0
+b6b76b5c5d0444f72c,6327358,standard,moonshotai/Kimi-K3.1-Pro,own5,87682049b24cff24a92365e4,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,accept,,1
+b6d9aa166c436fc558,6490051,standard,moonshotai/Kimi-K3.1-Pro,own5,5cf86ac33f64789463418d53,"Sports Memorabilia, Cards & Fan Shop",24.99,9.99,accept,,decline,,0
+b769302821064bf5b2,4981980,standard,moonshotai/Kimi-K3.1-Pro,own5,eba281a1f116c96b74f1e443,Collectibles,34.75,15.0,counter,28.0,counter,25.0,1
+b7bcc6794b33af8e2e,10691052,standard,moonshotai/Kimi-K3.1-Pro,own5,90efba86c3b1df9aefea7ce1,Sporting Goods,40.0,34.0,accept,,accept,,1
+b888a17e2107c87b84,288708,standard,moonshotai/Kimi-K3.1-Pro,own5,042baf12f2dd30b3715ed97d,"Clothing, Shoes & Accessories",29.99,24.25,accept,,accept,,1
+b89d0efcf02278888f,8117517,standard,moonshotai/Kimi-K3.1-Pro,own5,99e0e919ee47e82295e3e6f2,Pottery & Glass,19.99,14.75,accept,,accept,,1
+ba6c14a57f3abb39df,923775,standard,moonshotai/Kimi-K3.1-Pro,own5,78fefd5165e67edf2869faaf,Coins & Paper Money,125.0,90.0,accept,,decline,,0
+ba7adb8e6ddd17db20,2887883,standard,moonshotai/Kimi-K3.1-Pro,own5,a28c90680f3e3cf8a4635914,"Sports Memorabilia, Cards & Fan Shop",425.0,385.0,accept,,accept,,1
+ba9dd2a54183395411,3515660,standard,moonshotai/Kimi-K3.1-Pro,own5,9614d7cf664d814253ee1785,Collectibles,18.0,14.0,accept,,accept,,1
+bab98103f37f1c9b06,254797,standard,moonshotai/Kimi-K3.1-Pro,own5,f2021a693d486c9a90e13fad,"Sports Memorabilia, Cards & Fan Shop",14.5,12.0,accept,,accept,,1
+bad76924c6ba7cfd80,1756644,standard,moonshotai/Kimi-K3.1-Pro,own5,8aa707bece1086a10322757c,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,counter,3.5,1
+bc0053d54b5fb540b7,8952298,standard,moonshotai/Kimi-K3.1-Pro,own5,7cf137e8f663bdcbc9e77c9a,"Clothing, Shoes & Accessories",29.99,15.0,decline,,counter,20.0,0
+bcf8d18fe763d393f2,4415792,standard,moonshotai/Kimi-K3.1-Pro,own5,2e0be36909c7f1d12cb44c5e,"Sports Memorabilia, Cards & Fan Shop",19.99,11.0,accept,,counter,15.0,0
+be479dbfdbe2087ac9,6733813,standard,moonshotai/Kimi-K3.1-Pro,own5,62e78ce2c52c4da9d3eafd4b,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,accept,,1
+bf7724f6b15f439b39,4205225,standard,moonshotai/Kimi-K3.1-Pro,own5,f139f492e6b56b9d7b98a01b,Pottery & Glass,275.0,130.0,decline,,counter,175.0,0
+c007477858e6995e35,3082610,standard,moonshotai/Kimi-K3.1-Pro,own5,777a7a3136f372c339957484,Collectibles,14.57,9.25,counter,10.5,counter,11.9,1
+c1522f2c9968f730b4,1461416,standard,moonshotai/Kimi-K3.1-Pro,own5,9373aa798cad0c572bab2127,"Sports Memorabilia, Cards & Fan Shop",29.99,20.0,accept,,accept,,1
+c25b0c8fbd70f4b5dc,6345019,standard,moonshotai/Kimi-K3.1-Pro,own5,33f7ae2f921c588fd9505de2,Books,14.95,10.0,accept,,accept,,1
+c325bfdb952fc86738,2205833,standard,moonshotai/Kimi-K3.1-Pro,own5,ff2ad3a8a878535956b45cea,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+c4e48bd71d28f2b18a,2191022,standard,moonshotai/Kimi-K3.1-Pro,own5,e2cb0f75bd39bfcad1399c2c,Jewelry & Watches,28.0,22.0,accept,,accept,,1
+c556f268bee3192655,5079293,standard,moonshotai/Kimi-K3.1-Pro,own5,334c0fa82b615135276e280b,Toys & Hobbies,44.99,37.0,accept,,accept,,1
+c5ef7ac6ec63e11c6e,5780906,standard,moonshotai/Kimi-K3.1-Pro,own5,7c39cc0345449630cde0284f,Books,9.99,7.0,accept,,accept,,1
+c9116fa017a4772822,5772251,standard,moonshotai/Kimi-K3.1-Pro,own5,54b19750e0426a1d04de54f4,Collectibles,27.49,22.5,accept,,accept,,1
+ca11d4ca03d98b86f6,345674,standard,moonshotai/Kimi-K3.1-Pro,own5,7effbff418773674a0cbd566,"Sports Memorabilia, Cards & Fan Shop",49.99,30.0,accept,,accept,,1
+cb3ef849f2dc00cc0c,9333278,standard,moonshotai/Kimi-K3.1-Pro,own5,84822bc52730516364e88013,"Clothing, Shoes & Accessories",27.89,22.0,accept,,accept,,1
+cb5628fbefbbce2bde,3125943,standard,moonshotai/Kimi-K3.1-Pro,own5,36ded756c6b6ed9337bc6d08,"Clothing, Shoes & Accessories",21.99,12.5,counter,17.5,counter,15.5,1
+cbb2dda2268a2421d0,923775,standard,moonshotai/Kimi-K3.1-Pro,own5,eaf7541a0f7a9b951090c09e,Coins & Paper Money,325.0,295.0,accept,,accept,,1
+cbc848a68a1688c34f,7085583,standard,moonshotai/Kimi-K3.1-Pro,own5,85cd3b1b2f79a7f623b5f2be,Collectibles,149.0,100.0,accept,,accept,,1
+cc32294775fadcd29a,3125943,standard,moonshotai/Kimi-K3.1-Pro,own5,0bfd3828061208e6516353a4,"Clothing, Shoes & Accessories",16.99,12.5,accept,,accept,,1
+cc3288ad5f28593d78,5999711,standard,moonshotai/Kimi-K3.1-Pro,own5,d45fd34fbbc44b627dda34b6,Antiques,65.0,40.0,accept,,accept,,1
+cee852df1d7fc80760,5780906,standard,moonshotai/Kimi-K3.1-Pro,own5,158c98aba24ff8ae5ed064ba,Books,9.99,7.0,accept,,accept,,1
+cf6567e27e447195f5,2891352,standard,moonshotai/Kimi-K3.1-Pro,own5,a30c6d08ba43eeecf844e683,Collectibles,12.99,11.75,accept,,accept,,1
+cfd59ea4576ff4d077,4764681,standard,moonshotai/Kimi-K3.1-Pro,own5,c766170e2923d76bb235b35d,"Sports Memorabilia, Cards & Fan Shop",7.99,2.0,counter,4.0,counter,6.0,1
+d0a0939db72a368d77,6730835,standard,moonshotai/Kimi-K3.1-Pro,own5,b38172dcf571d8eb6ec04cbb,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+d1089eb984c6e58bc9,6440333,standard,moonshotai/Kimi-K3.1-Pro,own5,74aaa04d447194debc6eedd1,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,accept,,1
+d1bbec8809a46ef6a2,6575705,standard,moonshotai/Kimi-K3.1-Pro,own5,b58de52423aa6b6f64c3259e,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,accept,,1
+d205afd54ca0d715ec,9772566,standard,moonshotai/Kimi-K3.1-Pro,own5,69477f79a7680c921c457ca2,"Sports Memorabilia, Cards & Fan Shop",14.99,11.0,accept,,accept,,1
+d24c69195733b156d4,367121,standard,moonshotai/Kimi-K3.1-Pro,own5,19cd950bc2599d00ca23fd1b,Collectibles,29.95,20.0,accept,,accept,,1
+d25c799968c2adce6c,6738608,standard,moonshotai/Kimi-K3.1-Pro,own5,e3d0eaec8b0b16d820d0c36f,Collectibles,39.99,31.0,accept,,accept,,1
+d3fba804e1c5e55c68,8466350,standard,moonshotai/Kimi-K3.1-Pro,own5,e643caaa3e72b10f6478f619,Coins & Paper Money,264.99,245.0,accept,,accept,,1
+d5657956c15b064f4b,7739899,standard,moonshotai/Kimi-K3.1-Pro,own5,e55f51576b7a712aa58eec7b,Collectibles,36.25,25.0,accept,,accept,,1
+d5ea066813f42c7a85,9464875,standard,moonshotai/Kimi-K3.1-Pro,own5,de804a9c0f256c810c531e6c,"Sports Memorabilia, Cards & Fan Shop",64.99,53.01,accept,,accept,,1
+d5ebce8d1f9889de87,7164762,standard,moonshotai/Kimi-K3.1-Pro,own5,f2ae57196e345c21f5ebbe21,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,accept,,0
+d6b0ed921f9086bf07,2644520,standard,moonshotai/Kimi-K3.1-Pro,own5,09862498be44be816b3be0fa,Music,9.99,4.0,accept,,counter,7.99,0
+d788a900d203bc977f,5630040,standard,moonshotai/Kimi-K3.1-Pro,own5,838894877b619906db6037e6,Collectibles,39.0,32.0,accept,,accept,,1
+d7b5097daafb5f14a8,10546831,standard,moonshotai/Kimi-K3.1-Pro,own5,b7dcc6eeac4151b9eb1da990,"Sports Memorabilia, Cards & Fan Shop",24.95,16.25,accept,,counter,21.05,0
+d8930aa7d4e3e5220c,5011627,standard,moonshotai/Kimi-K3.1-Pro,own5,d346fe32d6fba0315d54df17,Collectibles,341.0,240.0,accept,,accept,,1
+d8cf66429803e3e0d8,1461416,standard,moonshotai/Kimi-K3.1-Pro,own5,fd3e536c5e95b7a1e0b8d5d7,"Sports Memorabilia, Cards & Fan Shop",74.99,35.0,counter,40.0,counter,50.0,1
+d91b5f09022b1c44b5,254797,standard,moonshotai/Kimi-K3.1-Pro,own5,8f280e557e30d34d6c648f36,"Sports Memorabilia, Cards & Fan Shop",58.99,50.0,accept,,accept,,1
+d98533ced8a5376fec,2191022,standard,moonshotai/Kimi-K3.1-Pro,own5,7183b8efc8ffc5580f7de11f,Jewelry & Watches,28.0,19.99,accept,,accept,,1
+d9fe9788dba1289191,10094017,standard,moonshotai/Kimi-K3.1-Pro,own5,d6ff546c00f9c78e3fa37a83,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,accept,,0
+db683a88ef4203b446,5747181,standard,moonshotai/Kimi-K3.1-Pro,own5,c2476479a1a3768f46deacc7,Collectibles,115.0,50.0,accept,,accept,,1
+db7374bcdb3058e837,4981980,standard,moonshotai/Kimi-K3.1-Pro,own5,5a1213fe0d4ff55b8967e560,Collectibles,24.98,19.98,accept,,accept,,1
+db8bdf1d5989fd345b,7161443,standard,moonshotai/Kimi-K3.1-Pro,own5,63a608bf5c7839feea503a30,Collectibles,17.5,10.0,accept,,accept,,1
+dc0bb57d2f6652a620,8412608,standard,moonshotai/Kimi-K3.1-Pro,own5,0768d966c10c47d71ee654e2,"Sports Memorabilia, Cards & Fan Shop",24.99,20.0,accept,,accept,,1
+dc1643fe1554e506d9,2205833,standard,moonshotai/Kimi-K3.1-Pro,own5,6ad3082afd7dff54b8041329,"Sports Memorabilia, Cards & Fan Shop",19.99,15.0,accept,,accept,,1
+dc761525197c7b60c8,10315603,standard,moonshotai/Kimi-K3.1-Pro,own5,f707762c262977a744521a5b,"Clothing, Shoes & Accessories",19.99,15.99,accept,,accept,,1
+dce12a6ab07ae79bb9,3697287,standard,moonshotai/Kimi-K3.1-Pro,own5,8b70098e50b7b2b5adbd835f,"Clothing, Shoes & Accessories",12.99,9.0,counter,11.0,accept,,0
+dd4e1b1968c807097b,7164762,standard,moonshotai/Kimi-K3.1-Pro,own5,ff8a3dc0a1ee9b302d561885,"Sports Memorabilia, Cards & Fan Shop",75.0,55.0,counter,65.0,accept,,0
+dd7b8ac5a56d1dc8d7,2891352,standard,moonshotai/Kimi-K3.1-Pro,own5,8180f23a406d2913ef1a544d,Music,6.99,4.5,accept,,accept,,1
+df3663c058e2b08a61,5999711,standard,moonshotai/Kimi-K3.1-Pro,own5,e84b37c5592c2604183ee3ee,Antiques,145.0,113.63,accept,,accept,,1
+df53df2948143f9e24,6078026,standard,moonshotai/Kimi-K3.1-Pro,own5,cce8520df8700f4587f3559a,Collectibles,34.99,15.0,accept,,counter,24.99,0
+dfab3c057664e7e846,10094017,standard,moonshotai/Kimi-K3.1-Pro,own5,102d4c9dabd2bf5f3f3e73d0,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,counter,14.0,0
+e0bab35edcbcb3be84,9333278,standard,moonshotai/Kimi-K3.1-Pro,own5,5030252a15b8ff2f79ba49c9,"Clothing, Shoes & Accessories",28.99,22.0,accept,,accept,,1
+e1522ec1bf04a64347,4859975,standard,moonshotai/Kimi-K3.1-Pro,own5,5cd876c0ae6bd363a061e013,Collectibles,9.99,8.0,accept,,accept,,1
+e1e19165925f42ab53,2097651,standard,moonshotai/Kimi-K3.1-Pro,own5,ae1d4687588d6bb55b15de6d,Collectibles,22.0,19.5,accept,,accept,,1
+e2211056cca933e4b3,2191022,standard,moonshotai/Kimi-K3.1-Pro,own5,6f57b914c0bcce12f4fb4a49,Jewelry & Watches,30.0,25.0,accept,,accept,,1
+e332b871b50cbbc1d6,2163837,standard,moonshotai/Kimi-K3.1-Pro,own5,6ab4d3b56dcd6fcf1ea12e1c,Pottery & Glass,295.0,175.0,accept,,accept,,1
+e3a7248be54fa96eb6,9469203,standard,moonshotai/Kimi-K3.1-Pro,own5,5f523bc3115aeae9db7764d4,Collectibles,55.99,30.0,accept,,counter,45.0,0
+e3cdf8cb37fe3ab998,5630040,standard,moonshotai/Kimi-K3.1-Pro,own5,01c802ee32a40d040ba65bb3,Collectibles,24.0,14.0,counter,20.0,counter,20,1
+e4ef4d275f367b2aa5,6327358,standard,moonshotai/Kimi-K3.1-Pro,own5,c0e196226b9d884961283766,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,accept,,1
+e566ee94c1c9503af7,1355153,standard,moonshotai/Kimi-K3.1-Pro,own5,8f131be2b05a3219b11f9d24,Collectibles,34.99,20.0,accept,,decline,,0
+e5ad61c57cff4f88b9,5780906,standard,moonshotai/Kimi-K3.1-Pro,own5,fa0b93549bc84facc0c2f001,Music,9.99,5.78,accept,,accept,,1
+e66a9dcfb77c53a464,5011627,standard,moonshotai/Kimi-K3.1-Pro,own5,75d1cf6250e0c46e10e9ee8a,Collectibles,241.0,75.0,accept,,decline,,0
+e6e5cb171cb7a9e30a,1802270,standard,moonshotai/Kimi-K3.1-Pro,own5,c5e8d21ab79b72e837f574f9,Collectibles,14.95,10.0,counter,13.75,counter,13.75,1
+e710376a43be884390,3577571,standard,moonshotai/Kimi-K3.1-Pro,own5,baea313182a5d33866b4b27e,Entertainment Memorabilia,29.99,22.5,accept,,accept,,1
+e78d0297c99f84f72f,3427185,standard,moonshotai/Kimi-K3.1-Pro,own5,e78c7d6765b343374f10b1d8,"Sports Memorabilia, Cards & Fan Shop",45.0,20.0,counter,40.0,counter,40.0,1
+e7a4de855c5e98d7f4,1447006,standard,moonshotai/Kimi-K3.1-Pro,own5,b6a754a1feca420846b44525,Collectibles,12.0,11.0,accept,,accept,,1
+e7a5c03bca428600d7,8952298,standard,moonshotai/Kimi-K3.1-Pro,own5,238d1f0668415303c2a24e11,"Clothing, Shoes & Accessories",29.99,17.0,decline,,counter,20.0,0
+e844f6cc1443d47154,8485172,standard,moonshotai/Kimi-K3.1-Pro,own5,d6660cd63a15d081bd94cefe,Toys & Hobbies,17.99,13.0,counter,15.5,counter,15.5,1
+e9c9fee77dbb8e3c1c,1802270,standard,moonshotai/Kimi-K3.1-Pro,own5,6e210bd9878b26845ce774a4,Collectibles,19.95,15.0,counter,18.75,counter,18.75,1
+eb2d21432b7728e00c,8928770,standard,moonshotai/Kimi-K3.1-Pro,own5,66b4165d97aaacb555a7fe64,Collectibles,75.0,50.0,accept,,accept,,1
+eb8714b44b4afbc8b3,931986,standard,moonshotai/Kimi-K3.1-Pro,own5,cf0dcda00d549219332a7c13,Stamps,3.25,2.5,accept,,accept,,1
+ebe88c395ff2b272bb,3291358,standard,moonshotai/Kimi-K3.1-Pro,own5,c8c9702f22bb802f3a6b8601,"Sports Memorabilia, Cards & Fan Shop",11.99,8.0,accept,,accept,,1
+ec8910eeaaf69a8ded,2165783,standard,moonshotai/Kimi-K3.1-Pro,own5,7046dac725028c95c1af48e3,Antiques,295.0,245.0,accept,,accept,,1
+ecc7a2b9f85afef8d7,5079293,standard,moonshotai/Kimi-K3.1-Pro,own5,16c765d42734d1a1c6a6263b,Toys & Hobbies,39.99,27.0,accept,,counter,32.0,0
+ed0fe26c924b8ae398,10315603,standard,moonshotai/Kimi-K3.1-Pro,own5,c2388f1bb74375557f3ef01a,"Clothing, Shoes & Accessories",29.99,24.0,accept,,accept,,1
+ed937242bbd7cf7531,931986,standard,moonshotai/Kimi-K3.1-Pro,own5,475b294c99c0ff752c403370,Stamps,3.59,3.0,accept,,accept,,1
+edc2e0cc49895256f2,1461416,standard,moonshotai/Kimi-K3.1-Pro,own5,7c7dca4c9c5bb79fb4f54b92,"Sports Memorabilia, Cards & Fan Shop",59.99,30.0,accept,,counter,50,0
+ef2e625cb5e5706123,2670601,standard,moonshotai/Kimi-K3.1-Pro,own5,97bad88f10af9e0182a8b1ec,"Sports Memorabilia, Cards & Fan Shop",15.0,10.0,accept,,accept,,1
+efaebeb52001a7793e,9961243,standard,moonshotai/Kimi-K3.1-Pro,own5,efd700c3dfc790a32d1d3150,"Sports Memorabilia, Cards & Fan Shop",45.0,35.0,accept,,accept,,1
+efcc73d7c31c0ba264,6078026,standard,moonshotai/Kimi-K3.1-Pro,own5,44485982e3f4842210316cf7,Collectibles,34.99,15.0,accept,,counter,25.0,0
+efef721fd83aa75af5,6490051,standard,moonshotai/Kimi-K3.1-Pro,own5,0b1ab859e961b1b3254fe550,"Sports Memorabilia, Cards & Fan Shop",49.99,25.0,accept,,counter,27.5,0
+f141bde343ebe93720,4482974,standard,moonshotai/Kimi-K3.1-Pro,own5,0499b3044f321c900f146fc8,Music,7.0,6.0,accept,,accept,,1
+f1750f769b9b056146,4876129,standard,moonshotai/Kimi-K3.1-Pro,own5,fd78e8b4e3fc70c6c7022ba5,Collectibles,129.99,110.0,accept,,accept,,1
+f2f0fbfd6f8bb68c6a,6738608,standard,moonshotai/Kimi-K3.1-Pro,own5,3b01117f0e85242550e9a368,Collectibles,44.5,34.5,accept,,accept,,1
+f4bf40b7c21d14f145,8032648,standard,moonshotai/Kimi-K3.1-Pro,own5,fc61473e04ba39a5c9027d2d,"Sports Memorabilia, Cards & Fan Shop",99.99,89.0,accept,,accept,,1
+f52475fa3a7ac7f876,9756108,standard,moonshotai/Kimi-K3.1-Pro,own5,d32d14e635f90d027df7eeec,Toys & Hobbies,14.99,8.0,counter,13.0,counter,12,1
+f78b77a4e6a4de9d61,9961243,standard,moonshotai/Kimi-K3.1-Pro,own5,77c05190ac5bff1389b8e5b6,"Sports Memorabilia, Cards & Fan Shop",69.99,44.0,accept,,counter,62.0,0
+f7e881b4bd82ac9824,10094017,standard,moonshotai/Kimi-K3.1-Pro,own5,fc09845034fee42809180ed9,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,counter,8.0,1
+f7fbcfa48b59bef868,6575705,standard,moonshotai/Kimi-K3.1-Pro,own5,becf87fa5c997e7e16b76464,"Sports Memorabilia, Cards & Fan Shop",9.99,6.0,accept,,accept,,1
+f8b1ae6c4443c9dd59,367121,standard,moonshotai/Kimi-K3.1-Pro,own5,dd69351e0cc51ddd9581b3d9,Collectibles,49.95,35.0,accept,,accept,,1
+f9325e56bf3614cc9f,4482974,standard,moonshotai/Kimi-K3.1-Pro,own5,6c223f3363a554b75e40df1f,Music,8.0,7.0,accept,,accept,,1
+f9b8d9cdb97cfb713c,8412608,standard,moonshotai/Kimi-K3.1-Pro,own5,a867016d8753d450d098b0ba,"Sports Memorabilia, Cards & Fan Shop",14.99,9.0,accept,,accept,,1
+f9e220a55c32e7f6b1,345674,standard,moonshotai/Kimi-K3.1-Pro,own5,052321fd3cf523a392733629,"Sports Memorabilia, Cards & Fan Shop",119.99,82.0,accept,,accept,,1
+fa0f7a7aea9795cc34,1447006,standard,moonshotai/Kimi-K3.1-Pro,own5,ac4e2d0682df81849c7e51ec,Collectibles,23.0,15.0,counter,20.0,counter,19.0,1
+fa4ffb84389d670862,2163837,standard,moonshotai/Kimi-K3.1-Pro,own5,964170fa69bf59d69795d50b,Pottery & Glass,350.0,275.0,accept,,accept,,1
+fadff7dda042f36bb5,288708,standard,moonshotai/Kimi-K3.1-Pro,own5,8c90e6374ad1c9c7fad491aa,"Clothing, Shoes & Accessories",17.99,15.0,accept,,accept,,1
+fdf75408d32bc6cc6d,8572801,standard,moonshotai/Kimi-K3.1-Pro,own5,e8f1d23aa823bb0704e67a79,Collectibles,149.99,135.0,accept,,accept,,1
+fdfdca1f669b12d07b,10070749,standard,moonshotai/Kimi-K3.1-Pro,own5,48a0a4a9fe55a87fbb671bc5,"Sports Memorabilia, Cards & Fan Shop",30.0,20.0,accept,,accept,,1
+ff2f1a403a38ff9f3d,10691052,standard,moonshotai/Kimi-K3.1-Pro,own5,ba09d948b10ddbdbb9892337,Sporting Goods,35.0,25.0,accept,,accept,,1
