@@ -1,0 +1,47 @@
+name: Compare 5, 10, 15 and 20 prior decisions on Modal
+on:
+  push:
+    paths: [".github/workflows/modal-history-length.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    concurrency:
+      group: ebaybench-length-v1-${{ matrix.provider }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [deepseek, qwen, kimi]
+    env:
+      QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+      QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Run registered length comparison in fresh isolated contexts
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.provider }}
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/length"
+          py="$RUNNER_TEMP/length/bin/python"
+          "$py" -m pip install --disable-pip-version-check numpy==2.3.5
+          for i in {0..13}; do
+            for try in 1 2 3 4; do
+              rc=0
+              "$py" -u benchmark/history_curve.py run --provider "$MODEL" --jobs 3 --start "$i" --stop "$((i+1))" || rc=$?
+              bash benchmark/publish_format.sh "history-length/predictions/direct/$MODEL"
+              if test "$rc" = 0; then break; fi
+              if test "$try" = 4; then exit 1; fi
+              sleep 20
+            done
+            if test "$i" = 1 || test "$i" = 13; then
+              "$py" benchmark/history_curve.py score --provider "$MODEL"
+              bash benchmark/publish_format.sh "history-length/results/direct/$MODEL"
+            fi
+          done
