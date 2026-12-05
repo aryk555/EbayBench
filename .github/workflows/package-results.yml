@@ -25,6 +25,9 @@ jobs:
           set -euo pipefail
           if ! test -f benchmark/release_zip.py; then exit 0; fi
           items=("stage60-v1:runs/deadline/stage20_four_models_results:4" "six-model-60-v1:runs/deadline/six_stage20_results:6" "six-model-345-v1:runs/deadline/six_deadline_results:6" "four-model-2934-v1:runs/expanded/four_open_expanded_results:4")
+          items+=("direct-answers-60-v1:runs/format-repair/results/direct/five_direct_stage20_results:5")
+          items+=("direct-answers-345-v1:runs/format-repair/results/direct/five_direct_deadline_results:5")
+          items+=("direct-answers-2934-v1:runs/format-repair/results/direct/three_direct_expanded_results:3")
           for cfg in direct reasoning; do
             items+=("corrected-$cfg-60-v1:runs/format-repair/results/$cfg/six_stage20_results:6")
             items+=("corrected-$cfg-345-v1:runs/format-repair/results/$cfg/six_deadline_results:6")
@@ -41,7 +44,7 @@ jobs:
             archive="$RUNNER_TEMP/EbayBench-$tag.zip"
             "$RUNNER_TEMP/ebay-zip/bin/python" benchmark/release_zip.py --output "$archive" --verify
             assets=("$archive" "$cohort/report.pdf" "$cohort/accuracy.png")
-            if [[ "$tag" == corrected-* ]] && test -f runs/format-repair/final/report.pdf; then
+            if [[ "$tag" == direct-answers-* ]] && test -f runs/format-repair/final/report.pdf; then
               cp runs/format-repair/final/report.pdf "$RUNNER_TEMP/EbayBench-combined-report.pdf"
               assets+=("$RUNNER_TEMP/EbayBench-combined-report.pdf" runs/format-repair/final/seller-history-gain.png)
             fi
