@@ -1439,6 +1439,16 @@
       "reserve_micro_usd": 627072,
       "returned": 10,
       "shard": "test/paired-13/part-1"
+    },
+    {
+      "request_ids": [
+        "62bbdedcd8dd938e24465ea9",
+        "63182b01c49dcbcc63ed9879",
+        "d2cef33e0abee788b2ff3f55",
+        "115a071e517470b4155c6133"
+      ],
+      "reserve_micro_usd": 249012,
+      "shard": "test/paired-13/part-2"
     }
   ],
   "development_micro_usd": 3128504
