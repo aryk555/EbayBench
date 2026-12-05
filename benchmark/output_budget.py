@@ -14,9 +14,9 @@ PLAN = {
     "protocol": "output-budget-sensitivity/v1",
     "scope": "Post-hoc sensitivity to the 1024-token output limit in the original deployment.",
     "frozen_targets": "runs/deadline/stage20_requests.txt",
-    "cap_candidates": [4096, 8192],
+    "common_cap": 4096,
     "development": "Three lowest SHA256('ebay-cap-dev/' + request) per condition in the disjoint development frame.",
-    "selection": "First candidate returning valid JSON for at least eight of nine offers, with at least two in each condition. No test answers used to select.",
+    "selection": "One fixed 4096-token limit for both API models. Development format counts are descriptive and cannot change the limit or which test offers are retained.",
     "primary_metric": "All 180 terminal predictions for that model; invalid outputs count as wrong.",
     "generation": "One fresh user message, same model, task prompt and temperature zero. Only generation cap changes.",
 }
@@ -58,15 +58,14 @@ def main():
     config = dict(**PLAN, model=name, endpoint=endpoint, development_requests=dev_ids,
                   request_set_sha256=sha256(("\n".join(ids) + "\n").encode()).hexdigest())
     save(base / "plan.json", config)
-    for cap in PLAN["cap_candidates"]:
-        received = evaluate("dev-" + str(cap), cap, [public[i] for i in dev_ids])
-        good = Counter(arm[r["request"]] for r in received if r["kind"] == "valid")
-        if sum(good.values()) >= 8 and all(good[c] >= 2 for c in ("own5","none","matched5")):
-            save(base / "selection.json", stamp(dict(generation_cap=cap, valid_dev_by_condition=good)))
-            for start in range(0, len(ids), 60):
-                evaluate("test-" + str(start // 60), cap, [targets[i] for i in ids[start:start+60]])
-            save(base / "status.json", stamp(dict(phase="complete", test_offers=60, test_predictions=len(ids))))
-            return
-    save(base / "status.json", stamp(dict(phase="development criterion unmet", test_predictions=0)))
+    cap = PLAN["common_cap"]
+    received = evaluate("dev-" + str(cap), cap, [public[i] for i in dev_ids])
+    good = Counter(arm[r["request"]] for r in received if r["kind"] == "valid")
+    save(base / "selection.json", stamp(dict(generation_cap=cap, valid_dev_by_condition=good)))
+    for start in range(0, len(ids), 60):
+        evaluate("test-" + str(start // 60), cap, [targets[i] for i in ids[start:start+60]])
+    save(base / "status.json", stamp(dict(phase="complete", test_offers=60, test_predictions=len(ids))))
+
+
 if __name__ == "__main__":
     main()
