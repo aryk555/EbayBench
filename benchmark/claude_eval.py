@@ -94,20 +94,22 @@ def publish(path):
     raise RuntimeError("Unable to publish the ledger before the next paid call.")
 
 
-def run(stage, max_dollars):
+def run(stage, max_dollars, *, groups=None, output_base=BASE, previous_cost=None):
     qualify()
     cap = int(Decimal(str(max_dollars))*1_000_000)
-    ledger_file = BASE/"usage.json"
+    ledger_file = output_base/"usage.json"
     dev_cost = sum(cost(row) for row in hosted.rows(BASE/"dev/predictions.jsonl"))
+    if previous_cost is not None:
+        dev_cost = previous_cost
     ledger = load(ledger_file) if ledger_file.exists() else {"development_micro_usd":dev_cost,"attempts":[]}
     if ledger["development_micro_usd"] != dev_cost:
         raise ValueError("Development cost changed.")
-    for name, group in stages():
-        if (stage == "stage20") != name.startswith("stage20-"):
+    for name, group in (stages() if groups is None else groups):
+        if groups is None and (stage == "stage20") != name.startswith("stage20-"):
             continue
         for k in range(0,len(group),10):
             cards = group[k:k+10]
-            folder = BASE/"test"/name/f"part-{k//10}"
+            folder = output_base/"test"/name/f"part-{k//10}"
             folder.mkdir(parents=True,exist_ok=True)
             path = folder/"requests.jsonl"
             data = "".join(packed(c)+"\n" for c in cards)
@@ -121,7 +123,7 @@ def run(stage, max_dollars):
             if held + ceiling > cap:
                 print(f"Spend ceiling reached before another paid shard. Conservatively accounted USD {held/1e6:.3f}.")
                 return False
-            event = {"shard":str(folder.relative_to(BASE)),"request_ids":[c["request"] for c in missing],
+            event = {"shard":str(folder.relative_to(output_base)),"request_ids":[c["request"] for c in missing],
                      "reserve_micro_usd":ceiling}
             ledger["attempts"].append(event)
             hosted.save(ledger_file,ledger)
@@ -135,7 +137,7 @@ def run(stage, max_dollars):
             event["charge_micro_usd"] = sum(cost(completed[c["request"]]) if c["request"] in completed else reserve([c])
                                            for c in missing)
             hosted.save(ledger_file,ledger)
-            publish(BASE)
+            publish(output_base)
             if result or len(completed)!=len(cards):
                 raise RuntimeError("Incomplete Claude shard; every returned answer is preserved.")
     return True
