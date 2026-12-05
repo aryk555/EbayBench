@@ -45,12 +45,21 @@ def read(folder, claude=False):
 def take(stage):
     repaired=hosted.RUNS/"format-repair"
     standalone=repaired/"standalone-glm"
-    if not (standalone/"qualification.json").is_file(): return
-    glm_profile=load(standalone/"qualification.json")["profile"]
-    paths=[(repaired/"results/direct"/f"five_direct_{stage}_results",False),
-           (standalone/"results"/glm_profile/f"glm_{stage}_results",False),
-           (hosted.RUNS/"claude/results"/stage,True)]
-    if any(not (p/("audit.json" if cl else "source_proof.json")).is_file() for p,cl in paths): return
+    available = repaired/"results/direct"
+    panel = available/f"five_direct_{stage}_results"
+    if not (panel/"source_proof.json").is_file():
+        panel = available/f"modal_only_{stage}_results"
+    if not (panel/"source_proof.json").is_file():
+        return
+    paths=[(panel,False)]
+    if (standalone/"qualification.json").is_file():
+        glm_profile=load(standalone/"qualification.json")["profile"]
+        glm=standalone/"results"/glm_profile/f"glm_{stage}_results"
+        if (glm/"source_proof.json").is_file():
+            paths.append((glm,False))
+    claude=hosted.RUNS/"claude/results"/stage
+    if (claude/"audit.json").is_file():
+        paths.append((claude,True))
     groups=[read(p,cl) for p,cl in paths]
     summary,diag,scores={}, {}, {}
     for result,valid,rows,_ in groups:
@@ -58,8 +67,8 @@ def take(stage):
             raise ValueError("Source cohort changed.")
         if set(summary)&set(result["models"]): raise ValueError("A model appears twice in the seven-model panel.")
         summary.update(result["models"]);diag.update(valid["models"]);scores.update(rows)
-    if len(summary)!=7 or GLM not in summary or CLAUDE not in summary: raise ValueError("Missing model.")
-    reference=scores[ASTRA]
+    anchor=ASTRA if ASTRA in scores else next(iter(summary))
+    reference=scores[anchor]
     for model,items in scores.items():
         if items.keys()!=reference.keys(): raise ValueError("Different cases or conditions: " + model)
         if any(items[k][f]!=reference[k][f] for k in reference for f in ("request","seller","actual","actual_counter","ask","offer")):
@@ -68,17 +77,17 @@ def take(stage):
     keys=[reference[c,"own5"] for c in cases];n=len(keys)
     sampler=SellerBootstrap(keys,np.ones(n),20000,24306); include=np.ones(n,dtype=bool)
     def hit(model,arm): return np.array([int(scores[model][c,arm]["correct"]) for c in cases])
-    ref=hit(ASTRA,"own5");refgain=ref-hit(ASTRA,"matched5")
+    ref=hit(anchor,"own5");refgain=ref-hit(anchor,"matched5")
     between={}
     for model in summary:
-        if model==ASTRA: continue
+        if model==anchor: continue
         own=hit(model,"own5")
-        between[model]={"own_accuracy_minus_astra":sampler.estimate(own-ref,include,6),
-                        "seller_gain_minus_astra":sampler.estimate(own-hit(model,"matched5")-refgain,include,6)}
+        between[model]={"own_accuracy_minus_reference":sampler.estimate(own-ref,include,6),
+                        "seller_gain_minus_reference":sampler.estimate(own-hit(model,"matched5")-refgain,include,6)}
     sources={str(p.relative_to(hosted.ROOT)):g[3] for (p,_),g in zip(paths,groups)}
     return dict(models=summary,valid=diag,offers=n,sellers=len({k['seller'] for k in keys}),
                 actual_counts=groups[0][0]["actual_counts"],examples=groups[0][0]["illustrations_selected_after_scoring"][:2],
-                paired_model_comparisons=between, sources=sources)
+                reference_model=anchor, paired_model_comparisons=between, sources=sources)
 
 
 def render(folder, d):
@@ -86,10 +95,10 @@ def render(folder, d):
     c=Canvas(str(folder/"report.pdf"),pagesize=letter,invariant=True,pageCompression=1)
     c.setTitle("EbayBench | The original five-example comparison")
     header(c,1,sellers,n);label(c,X,703,"Can AI predict this particular seller?",24,"Times-Bold")
-    astra=d["models"][ASTRA];a=astra["arms"]["own5"];dg=astra["paired"]["own5_minus_matched5"]
-    y=para(c,680,f"With five earlier decisions from the actual seller, Astra correctly predicted <b>{a['correct']}/{n} "
+    ref=d["reference_model"]; main=d["models"][ref];a=main["arms"]["own5"];dg=main["paired"]["own5_minus_matched5"]
+    y=para(c,680,f"With five earlier decisions from the actual seller, {NAMES[ref]} correctly predicted <b>{a['correct']}/{n} "
            f"({a['accuracy_pct']:.1f}%)</b>. It gained <b>{dg['difference_pp']:+.1f} percentage points</b> against an "
-           f"equally long history from a similar seller. All seven models saw the same held-out offers from {sellers} real sellers.",11.1,15)
+           f"equally long history from a similar seller. All {len(d['models'])} models saw the same held-out offers from {sellers} real sellers.",11.1,15)
     y=h2(c,y-8,"Correct actions out of "+str(n))
     tbl=[]
     for name,m in d["models"].items():
@@ -104,7 +113,7 @@ def render(folder, d):
     valid=sum(m["arms"][arm]["valid"] for m in d["valid"].values() for arm in ARMS)
     mix=d['actual_counts']
     y=para(c,y-8,f"The sellers accepted {mix.get('accept',0)}, declined {mix.get('decline',0)} and countered "
-           f"{mix.get('counter',0)} times. The models returned {valid:,} valid decisions out of {n*21:,}. Invalid responses "
+           f"{mix.get('counter',0)} times. The models returned {valid:,} valid decisions out of {n*3*len(d['models']):,}. Invalid responses "
            "count as wrong. Vendor interfaces and reasoning settings differ, which limits any ranking of general intelligence.",9.5,12.5)
     if y<48: raise ValueError("Page one overflow.")
     c.showPage();header(c,2,sellers,n)
@@ -140,13 +149,18 @@ def main():
     for stage in ("stage20","deadline"):
         data=take(stage)
         if data is None: continue
-        dest=hosted.RUNS/"original-five"/stage;dest.mkdir(parents=True,exist_ok=True)
+        count=len(data["models"])
+        folder=hosted.RUNS/"original-five"
+        dest=folder/stage if count==7 else folder/"checkpoints"/f"{stage}-{count}-models"
+        dest.mkdir(parents=True,exist_ok=True)
         render(dest,data);write_json(dest/"results.json",data)
-        sources="\n".join(f"- [{p}](../../../{p})" for p in data["sources"])
-        (dest/"README.md").write_text(f"# Seven models on the original five-example trial\n\n"
-            f"{data['offers']} real offers from {data['sellers']} sellers. The seven-model comparison was assembled "
-            "after additional models were requested on the frozen roster.\n\n[Two-page report](report.pdf) · "
-            "[Accuracy graph](accuracy.png) · [Full numerics and pairwise comparisons](results.json)\n\n"
+        import os
+        sources="\n".join(f"- [{p}]({os.path.relpath(hosted.ROOT/p,dest)})" for p in data["sources"])
+        (dest/"README.md").write_text(f"# {count} models on the original five-example trial\n\n"
+            f"{data['offers']} identical real offers from {data['sellers']} sellers. "
+            "Only models with completed, independently replayed cohorts enter this report.\n\n"
+            "[Two-page report](report.pdf) · [Accuracy graph](accuracy.png) · "
+            "[Full numerics and pairwise comparisons](results.json)\n\n"
             "## Verifiable sources\n\n"+sources+"\n")
 
 
