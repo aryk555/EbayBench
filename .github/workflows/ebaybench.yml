@@ -1,0 +1,83 @@
+name: EbayBench
+on:
+  push:
+    paths:
+      - 'EbayBench.bundle'
+      - '.github/workflows/ebaybench.yml'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Operation
+        required: true
+        default: sync
+        type: choice
+        options: [sync, build-frame, deepseek, qwen]
+      cohort:
+        description: Frozen sample for inference
+        required: true
+        default: stage20
+        type: choice
+        options: [stage20, deadline, expanded, full]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    concurrency:
+      group: ebaybench-${{ inputs.task || 'sync' }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Set project commit identity
+        run: |
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+      - name: Import the signed-in owner's local Git checkpoint
+        if: inputs.task == 'sync' || github.event_name == 'push'
+        run: |
+          if test -f EbayBench.bundle; then
+            git bundle verify EbayBench.bundle
+            git fetch ./EbayBench.bundle refs/heads/main:refs/remotes/local-bench/main
+            git merge --allow-unrelated-histories --no-ff -m "Sync recorded benchmark work" refs/remotes/local-bench/main
+            git rm EbayBench.bundle
+            git commit -m "Archive synchronized source snapshot in Git history"
+            git fetch origin main
+            git rebase --rebase-merges origin/main
+            git push origin HEAD:main
+          fi
+      - name: Build the source frame or run inference
+        if: github.event_name == 'workflow_dispatch' && inputs.task != 'sync'
+        env:
+          TASK: ${{ inputs.task }}
+          COHORT: ${{ inputs.cohort }}
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          QWEN_MODEL_URL: ${{ vars.QWEN_MODEL_URL }}
+          QWEN_MODEL_ID: ${{ vars.QWEN_MODEL_ID }}
+        run: python3 -u benchmark/hosted.py "$TASK" "$COHORT"
+      - name: Preserve completed responses and provenance
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.task != 'sync'
+        run: |
+          git add runs
+          if ! git diff --cached --quiet; then
+            git commit -m "Record benchmark run ${GITHUB_RUN_ID}"
+            for n in 1 2 3; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && exit 0
+              sleep 2
+            done
+            exit 1
+          fi
+      - name: Retain job outputs for recovery
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.task != 'sync'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ebaybench-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            runs/hosted
+            runs/full/frame
+            runs/full/development
+            runs/full/frame_audit.json
+          if-no-files-found: ignore
+          retention-days: 14
