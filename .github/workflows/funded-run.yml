@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        task: [deepseek, qwen, build-frame]
+        task: [deepseek, qwen]
     concurrency:
       group: funded-ebaybench-${{ matrix.task }}
       cancel-in-progress: false
@@ -49,6 +49,7 @@ jobs:
             exit "$result"
           fi
           for cohort in stage20 deadline expanded; do
+            if test "$cohort" = expanded && test -f runs/full/frame_audit.json; then continue; fi
             result=0
             python3 -u benchmark/hosted.py "$TASK" "$cohort" || result=$?
             save_progress "$cohort"
