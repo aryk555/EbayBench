@@ -123,7 +123,7 @@ def model_info(task):
     return model, endpoint
 
 
-def recorded(folder, batch, model, endpoint):
+def recorded(folder, batch, model, endpoint, output_cap=1024):
     file = folder / "predictions.jsonl"
     if not file.exists():
         return 0
@@ -133,7 +133,7 @@ def recorded(folder, batch, model, endpoint):
         endpoint=endpoint,
         provider="modal",
         temperature=0.0,
-        max_output_tokens=1024,
+        max_output_tokens=output_cap,
         effort=None,
         json_object=False,
     )

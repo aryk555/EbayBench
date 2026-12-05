@@ -1,0 +1,36 @@
+"""One offline CI pass over independently ready seller cohorts and model output budgets."""
+import argparse
+import sys
+
+import grade_budget
+import grade_hosted
+
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--check',action='store_true',help='Only count required receipts. No answer keys or reports are opened.')
+    cli.add_argument('--require-complete',action='store_true',help='Exit 3 when any listed readout is incomplete.')
+    args=cli.parse_args()
+    jobs=[]
+    for frame in ('deadline','expanded'):
+        for provider in ('deepseek','qwen'):
+            jobs.append((f'{frame}/{provider}',grade_hosted.grade,(frame,),{'provider':provider}))
+    for frame in grade_hosted.STAGES:
+        jobs.append((frame,grade_hosted.grade,(frame,),{}))
+    for provider in ('deepseek','qwen'):
+        jobs.append((f'budget/{provider}',grade_budget.grade,(provider,),{}))
+    pending=failed=False
+    for name,fn,pos,kw in jobs:
+        try:
+            pending|=not fn(*pos,check=args.check,**kw)
+        except Exception as e:
+            print(f'Readout {name} failed: {type(e).__name__}: {e}',file=sys.stderr,flush=True)
+            failed=True
+    if failed:
+        raise SystemExit(1)
+    if pending and args.require_complete:
+        raise SystemExit(3)
+
+
+if __name__=='__main__':
+    main()
