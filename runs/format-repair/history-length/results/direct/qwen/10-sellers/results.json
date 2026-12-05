@@ -1,0 +1,205 @@
+{
+  "actual": {
+    "accept": 22,
+    "counter": 8
+  },
+  "lengths": {
+    "5": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 19,
+        "valid": 30
+      },
+      "own": {
+        "correct": 22,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          -16.666666666666668,
+          36.666666666666664
+        ],
+        "difference_pp": 10.0,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "10": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -10.0,
+          40.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 13.333333333333334,
+        "familywise_95_bonferroni_pp": [
+          -13.333333333333334,
+          46.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 21,
+        "valid": 30
+      },
+      "own": {
+        "correct": 28,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          6.666666666666667,
+          33.333333333333336
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 20.0,
+        "familywise_95_bonferroni_pp": [
+          3.3333333333333335,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          6.666666666666667,
+          40.0
+        ],
+        "difference_pp": 23.333333333333332,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "15": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -30.0,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": -3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -33.333333333333336,
+          33.333333333333336
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 22,
+        "valid": 30
+      },
+      "own": {
+        "correct": 24,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -13.333333333333334,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 6.666666666666667,
+        "familywise_95_bonferroni_pp": [
+          -16.666666666666668,
+          30.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          -13.333333333333334,
+          23.333333333333332
+        ],
+        "difference_pp": 6.666666666666667,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "20": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -26.666666666666668,
+          30.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          -30.0,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 22,
+        "valid": 30
+      },
+      "own": {
+        "correct": 25,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 10.0,
+        "familywise_95_bonferroni_pp": [
+          -6.666666666666667,
+          30.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          23.333333333333332
+        ],
+        "difference_pp": 10.0,
+        "offers": 30,
+        "sellers": 10
+      }
+    }
+  },
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "offers": 30,
+  "predictions": 240,
+  "profile": "direct",
+  "raw_receipts_sha256": [
+    "2d9f89ed05f433bc500436778c2c5b4ca40c4131487b2c253ca3d4ddc61778a1",
+    "dec29d1fba24e9170cc7e7818ff71af6a6ceda4c1b800fd26fd064914c22caa2"
+  ],
+  "sellers": 10
+}
