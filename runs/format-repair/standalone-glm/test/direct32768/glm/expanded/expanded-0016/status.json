@@ -2,12 +2,12 @@
   "phase": "stopped",
   "model": "zai-org/GLM-5.3-Flash",
   "provider": "modal",
-  "utc": "2026-12-05T21:12:07.852136+00:00",
+  "utc": "2026-12-05T21:13:20.886140+00:00",
   "planned": 60,
-  "terminal": 21,
-  "valid": 21,
+  "terminal": 42,
+  "valid": 42,
   "invalid": 0,
-  "pending": 39,
-  "session_terminal_per_minute": 29.99,
-  "remaining_minutes_at_session_rate": 1.3
+  "pending": 18,
+  "session_terminal_per_minute": 30.88,
+  "remaining_minutes_at_session_rate": 0.6
 }
