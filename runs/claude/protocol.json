@@ -1,0 +1,25 @@
+{
+  "api_version": "2023-06-01",
+  "condition_counts": {
+    "matched5": 345,
+    "none": 345,
+    "own5": 345
+  },
+  "dev": 90,
+  "dev_pass": "89/90 valid, at least 29/30 in each arm",
+  "dev_roster": "4983334371e6f2ce45de2eef1a83d813f1bd11addc09b2d7a136177e70147d0b",
+  "effort": "low",
+  "endpoint": "https://api.anthropic.com/v1/messages",
+  "inputs": "Original frozen deadline frame and same byte-identical prompts. Native Anthropic structured outputs, low adaptive reasoning at all stages. First response counts. No tools.",
+  "max_output_tokens": 2048,
+  "model": "claude-opus-5-5",
+  "offers": 345,
+  "output_mode": "anthropic-schema",
+  "pricing_source": "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
+  "pricing_usd_per_million": {
+    "input": 4,
+    "output": 20
+  },
+  "sellers": 115,
+  "temperature": null
+}
