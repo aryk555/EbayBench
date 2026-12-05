@@ -26,12 +26,7 @@ jobs:
           QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
           BENCH_MODEL: ${{ matrix.model }}
         run: |
-          for n in $(seq 1 50); do
-            if grep -q 'def budget_plan' benchmark/output_budget.py; then break; fi
-            git pull --ff-only origin main
-            sleep 8
-          done
-          grep -q 'def budget_plan' benchmark/output_budget.py
+          python3 benchmark/output_budget.py "$BENCH_MODEL" --check
           for n in 1 2 3 4 5 6; do
             if python3 -u benchmark/output_budget.py "$BENCH_MODEL"; then exit 0; fi
             sleep 25
@@ -44,6 +39,7 @@ jobs:
         run: |
           git config user.name EbayBench
           git config user.email ebaybench@users.noreply.github.com
+          if ! test -d "runs/sensitivity/$BENCH_MODEL"; then exit 0; fi
           git add "runs/sensitivity/$BENCH_MODEL"
           git diff --cached --quiet && exit 0
           git commit -m "Record $BENCH_MODEL output allowance sensitivity"
