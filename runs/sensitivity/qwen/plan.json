@@ -1,0 +1,24 @@
+{
+  "common_cap": 4096,
+  "development": "Three lowest SHA256('ebay-cap-dev/' + request) per condition in the disjoint development frame.",
+  "development_requests": [
+    "cf4c4baaeccd337f4a4f342d",
+    "62cc4442544e1ca6c8f9b7ae",
+    "68d01f7a2fd3bd90547d016a",
+    "35b83fb9c6811b091f313c37",
+    "d0cd7fa29ad86363ff2b67c1",
+    "a973862e84e69e61202d4778",
+    "ce92bfcc0cb42a23e905c8a8",
+    "236978632a3f336f5b4f09f4",
+    "a8bccad64e87238699ca2ba9"
+  ],
+  "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+  "frozen_targets": "runs/deadline/stage20_requests.txt",
+  "generation": "One fresh user message, same model, task prompt and temperature zero. Only generation cap changes.",
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "primary_metric": "All 180 terminal predictions for that model; invalid outputs count as wrong.",
+  "protocol": "output-budget-sensitivity/v1",
+  "request_set_sha256": "590776b5af9b8a802b8ebcd0ce1fe9ab0cf09f620da9d372fea5781e42b17c15",
+  "scope": "Post-hoc sensitivity to the 1024-token output limit in the original deployment.",
+  "selection": "One fixed 4096-token limit for both API models. Development format counts are descriptive and cannot change the limit or which test offers are retained."
+}
