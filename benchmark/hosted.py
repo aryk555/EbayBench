@@ -131,7 +131,7 @@ def model_info(task):
     return model, endpoint
 
 
-def recorded(folder, batch, model, endpoint, output_cap=1024):
+def recorded(folder, batch, model, endpoint, output_cap=1024, output_mode=None):
     file = folder / "predictions.jsonl"
     if not file.exists():
         return 0
@@ -144,6 +144,7 @@ def recorded(folder, batch, model, endpoint, output_cap=1024):
         max_output_tokens=output_cap,
         effort=None,
         json_object=False,
+        output_mode=output_mode,
     )
     if any(settings.get(k) != v for k, v in required.items()):
         raise ValueError(f"Frozen provider settings differ in {folder}")
