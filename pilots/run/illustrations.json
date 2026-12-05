@@ -1,0 +1,348 @@
+{
+  "helped": {
+    "case": "E061",
+    "target": {
+      "ask": 60.0,
+      "category": "Sports Memorabilia, Cards & Fan Shop",
+      "offer": 45.0
+    },
+    "actual": {
+      "action": "accept",
+      "counter_price": null
+    },
+    "conditions": {
+      "own": {
+        "action": "accept",
+        "counter_price": null
+      },
+      "matched": {
+        "action": "counter",
+        "counter_price": 50
+      },
+      "none": {
+        "action": "counter",
+        "counter_price": 50
+      }
+    },
+    "history": {
+      "own": [
+        {
+          "action": "accept",
+          "ask": 120.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 105.0
+        },
+        {
+          "action": "counter",
+          "ask": 85.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 69.0,
+          "offer": 45.0
+        },
+        {
+          "action": "counter",
+          "ask": 75.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 55.0,
+          "offer": 40.0
+        },
+        {
+          "action": "accept",
+          "ask": 100.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 75.0
+        },
+        {
+          "action": "accept",
+          "ask": 95.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 65.0
+        },
+        {
+          "action": "accept",
+          "ask": 75.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 40.0
+        },
+        {
+          "action": "counter",
+          "ask": 75.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 55.0,
+          "offer": 40.0
+        },
+        {
+          "action": "accept",
+          "ask": 65.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 50.0
+        },
+        {
+          "action": "accept",
+          "ask": 75.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 50.0
+        },
+        {
+          "action": "accept",
+          "ask": 95.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 60.0
+        }
+      ],
+      "matched": [
+        {
+          "action": "counter",
+          "ask": 49.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 40.0,
+          "offer": 37.0
+        },
+        {
+          "action": "counter",
+          "ask": 49.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 43.0,
+          "offer": 38.0
+        },
+        {
+          "action": "counter",
+          "ask": 34.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 25.0,
+          "offer": 23.0
+        },
+        {
+          "action": "accept",
+          "ask": 90.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 80.0
+        },
+        {
+          "action": "counter",
+          "ask": 79.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 72.0,
+          "offer": 65.0
+        },
+        {
+          "action": "counter",
+          "ask": 65.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 60.0,
+          "offer": 55.0
+        },
+        {
+          "action": "accept",
+          "ask": 42.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 35.0
+        },
+        {
+          "action": "counter",
+          "ask": 70.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 60.0,
+          "offer": 55.0
+        },
+        {
+          "action": "counter",
+          "ask": 49.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": 44.0,
+          "offer": 40.0
+        },
+        {
+          "action": "accept",
+          "ask": 47.0,
+          "category": "Sports Memorabilia, Cards & Fan Shop",
+          "counter": null,
+          "offer": 42.0
+        }
+      ],
+      "none": []
+    }
+  },
+  "misled": {
+    "case": "E019",
+    "target": {
+      "ask": 14.95,
+      "category": "Collectibles",
+      "offer": 7.5
+    },
+    "actual": {
+      "action": "counter",
+      "counter_price": 10.0
+    },
+    "conditions": {
+      "own": {
+        "action": "accept",
+        "counter_price": null
+      },
+      "matched": {
+        "action": "counter",
+        "counter_price": 12.95
+      },
+      "none": {
+        "action": "counter",
+        "counter_price": 12.95
+      }
+    },
+    "history": {
+      "own": [
+        {
+          "action": "accept",
+          "ask": 15.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 8.25
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 15.0
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 11.0
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 11.0
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 11.0
+        },
+        {
+          "action": "accept",
+          "ask": 15.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 10.5
+        },
+        {
+          "action": "accept",
+          "ask": 15.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 10.25
+        },
+        {
+          "action": "accept",
+          "ask": 15.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 10.25
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 12.0
+        },
+        {
+          "action": "accept",
+          "ask": 20.95,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 15.0
+        }
+      ],
+      "matched": [
+        {
+          "action": "accept",
+          "ask": 22.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 18.5
+        },
+        {
+          "action": "counter",
+          "ask": 18.5,
+          "category": "Collectibles",
+          "counter": 16.5,
+          "offer": 12.0
+        },
+        {
+          "action": "accept",
+          "ask": 26.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 23.0
+        },
+        {
+          "action": "counter",
+          "ask": 21.5,
+          "category": "Collectibles",
+          "counter": 19.5,
+          "offer": 15.5
+        },
+        {
+          "action": "accept",
+          "ask": 12.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 9.5
+        },
+        {
+          "action": "accept",
+          "ask": 24.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 20.0
+        },
+        {
+          "action": "accept",
+          "ask": 28.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 21.0
+        },
+        {
+          "action": "accept",
+          "ask": 16.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 14.0
+        },
+        {
+          "action": "accept",
+          "ask": 16.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 14.0
+        },
+        {
+          "action": "accept",
+          "ask": 21.5,
+          "category": "Collectibles",
+          "counter": null,
+          "offer": 18.99
+        }
+      ],
+      "none": []
+    }
+  }
+}

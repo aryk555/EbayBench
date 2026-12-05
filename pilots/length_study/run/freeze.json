@@ -1,0 +1,14 @@
+{
+  "frozen_data_sha256": {
+    "answer_key.jsonl": "0b95fb9da2f919b58b7c529f1f4d7434ce3b05900e24856d6abfcb8f794a2999",
+    "assignments.jsonl": "445ede9a7f490515fb9daf58edd9475b3ab5603142032b2c2d7a271bb5e74e7d",
+    "history_links.jsonl": "917a0a779d8f0ee52f9a26198caa3d5aa112f0152e8f88498566f8810272fb89",
+    "history_records.jsonl": "7c2d0221ed5e702338206fe846d7520e62205de46e4f3157b88f99401bc708f1",
+    "requests.jsonl": "6ac987be401728815c1cf82b01f6867ac94ff555c481ae87b275c080d63a426b",
+    "sample_flow.json": "2434016a53ef8c450189213e0bbd0b8e2cc73af6b8f450bf6df3df34625a814d"
+  },
+  "uncompressed_prefix_sha256": {
+    "length_lists_including_header_and_thread_lookahead": "d373489440c7ec15c317238db0ff9919de4c4424f2d5d2d087d665e226af9fc3",
+    "length_threads_including_header_and_thread_lookahead": "f070dbf537e757196095c9f86ea828bd66fe15797af80dc459c7b3f08ed808ac"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "candidate_search": {
+    "tested_candidate_insufficient_own_history": 17380,
+    "tested_candidate_no_donor": 68
+  },
+  "cutoff": "2013-01-01",
+  "duplicate_listing_ids": 0,
+  "eligible_negotiations": 70208,
+  "exact_original_targets_reused": 22,
+  "history_size_distribution": {
+    "20": 80
+  },
+  "joined_negotiations": 120685,
+  "listing_rows": 800000,
+  "negotiation_exclusions": {
+    "automatic_accept": 5223,
+    "automatic_decline": 4598,
+    "counter_outside_offer_ask": 115,
+    "expired": 2942,
+    "missing_or_duplicate_opening": 15405,
+    "non_us_seller": 1425,
+    "offer_above_ask": 133,
+    "other_offer_accepted": 1281,
+    "response_outside_48h": 4,
+    "revised_or_unknown_asking_price": 19351
+  },
+  "nonopening_rows_in_eligible_negotiations": 26628,
+  "offer_row_flow": {
+    "incomplete_last_seller_block": 10,
+    "no_listing_in_prefix": 4617744,
+    "rows_in_joined_complete_seller_blocks": 182246
+  },
+  "offer_rows": 4800000,
+  "partition": {
+    "cross_cutoff_listing_or_response": 6187,
+    "development_pre_cutoff": 5712,
+    "extra_negotiations_same_listing": 8457,
+    "possible_history": 23590,
+    "possible_target": 21010,
+    "unused_development_post_cutoff": 5252
+  },
+  "raw_rows_in_excluded_negotiations": {
+    "automatic_accept": 5223,
+    "automatic_decline": 4598,
+    "counter_outside_offer_ask": 245,
+    "expired": 2970,
+    "missing_or_duplicate_opening": 41429,
+    "non_us_seller": 1953,
+    "offer_above_ask": 150,
+    "other_offer_accepted": 1281,
+    "response_outside_48h": 4,
+    "revised_or_unknown_asking_price": 27557
+  },
+  "seed": 24306,
+  "selected": 80,
+  "target_sellers_available": 5398
+}

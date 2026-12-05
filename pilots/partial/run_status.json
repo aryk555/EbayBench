@@ -1,0 +1,19 @@
+{
+  "astra_additional_logged": 236,
+  "astra_additional_planned": 378,
+  "astra_no_history_reusable": 22,
+  "gpt55_attempts": 2,
+  "gpt55_predictions": 0,
+  "gpt55_failure": "Model unsupported by this ChatGPT account in Codex.",
+  "sol_successful_unscored": 5,
+  "sol_model": "gpt-6-sol",
+  "sol_note": "Paused when the user prioritized Luna.",
+  "luna_model": "gpt-5.6-luna",
+  "luna_completed": 100,
+  "model_interface": "fresh hosted Codex subagent",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "temperature": "platform default, not exposed",
+  "immutable_snapshot": "not exposed",
+  "luna_wrapper": "You are an isolated benchmark respondent. Read exactly work/compare/inputs/mNNN.txt using cat. Follow that prompt using only its contents. Record the exact JSON you select in work/compare/luna/mNNN.json and return that JSON. Use tools only to read the specified prompt and write that response. Do not inspect any other data."
+}
