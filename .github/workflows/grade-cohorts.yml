@@ -34,6 +34,7 @@ jobs:
           "$py" benchmark/readouts.py
           if test -f benchmark/format_comparison.py; then "$py" benchmark/format_comparison.py; fi
           if test -f benchmark/final_report.py; then "$py" benchmark/final_report.py; fi
+          if test -f benchmark/history_curve_report.py; then "$py" benchmark/history_curve_report.py; fi
           "$py" benchmark/status_page.py
           git add runs RESULTS.md
           if git diff --cached --quiet; then exit 0; fi
