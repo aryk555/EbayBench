@@ -30,7 +30,7 @@ def sample_dev():
     return [cards[rid] for rid in ids], assignment
 
 
-def evaluate(provider, profile, requests, output, jobs=1, limit=None):
+def evaluate(provider, profile, requests, output, jobs=1, limit=None, config=None, timeout=240):
     output.mkdir(parents=True, exist_ok=True)
     path = output / "blind_requests.jsonl"
     data = "".join(packed(r) + "\n" for r in requests)
@@ -38,11 +38,11 @@ def evaluate(provider, profile, requests, output, jobs=1, limit=None):
         raise ValueError("Blinded offer list changed.")
     path.write_text(data)
     name, endpoint = hosted.model_info(provider)
-    mode, cap = OPTIONS[profile]
+    mode, cap = config or OPTIONS[profile]
     command = [sys.executable, "-u", str(hosted.ROOT / "benchmark/infer.py"),
                "--provider", "modal", "--model", name, "--endpoint", endpoint, "--requests", str(path),
                "--out", str(output), "--temperature", "0", "--max-output-tokens", str(cap),
-               "--output-mode", mode, "--jobs", str(jobs), "--rpm", str(60*jobs), "--timeout", "240"]
+               "--output-mode", mode, "--jobs", str(jobs), "--rpm", str(60*jobs), "--timeout", str(timeout)]
     if limit is not None:
         command += ["--limit", str(limit)]
     return subprocess.run(command).returncode
