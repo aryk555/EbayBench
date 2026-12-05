@@ -1,0 +1,38 @@
+name: Package verified EbayBench results
+on:
+  workflow_run:
+    workflows: ["Score completed benchmark cohorts"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-verified-releases
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 1}
+      - name: Create an immutable release for each finished comparison
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! test -f benchmark/release_zip.py; then exit 0; fi
+          for item in "stage60-v1:runs/deadline/stage20_four_models_results:4" "six-model-60-v1:runs/deadline/six_stage20_results:6" "six-model-345-v1:runs/deadline/six_deadline_results:6" "four-model-2934-v1:runs/expanded/four_open_expanded_results:4"; do
+            IFS=: read -r tag cohort count <<< "$item"
+            if ! test -f "$cohort/source_proof.json"; then continue; fi
+            if gh release view "$tag" >/dev/null 2>&1; then continue; fi
+            if ! test -x "$RUNNER_TEMP/ebay-zip/bin/python"; then
+              python3 -m venv "$RUNNER_TEMP/ebay-zip"
+              "$RUNNER_TEMP/ebay-zip/bin/python" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+            fi
+            archive="$RUNNER_TEMP/EbayBench-$tag.zip"
+            "$RUNNER_TEMP/ebay-zip/bin/python" benchmark/release_zip.py --output "$archive" --verify
+            gh release create "$tag" --target "$(git rev-parse HEAD)" --title "EbayBench $tag" --notes-file "$cohort/README.md" "$archive" "$cohort/report.pdf" "$cohort/accuracy.png"
+          done
