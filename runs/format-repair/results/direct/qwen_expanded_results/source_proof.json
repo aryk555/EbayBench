@@ -1,0 +1,1258 @@
+{
+  "scoring_plan_sha256": "79c9c82480192703d7bcde53db3203938946e05e7b695dbd50e040d4c5f27e62",
+  "cohort": "expanded",
+  "models": {
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "sources": [
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7eb57b09b244cff98a895ff76499d2425deb7e211e4b6253601be9f38d723095",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c3b886626368307bf9b0c4c9ebda53a15da9ca63fe8c7133d0d9b62440458cad"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "012d31f7f36c666e0a1e8249e76e8592d85e25f121ee648bea0dc27196e1e576",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "46cd4bc4ba15d2ccebe420af83dd9080e3e95e55d83ede91b1499bbe4760272d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5dda855fd6610294b27cbba071d44259376271c1d8565f7214062e6410f55952",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "698cb176de5d59e5739e9e859b7a12778fa86eef3e6d6815acaa84869cbfe939"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0003/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2544bc74e7810496bbe53bdfe2b37da6fdb94a34d6e9c6a490360ef786cb7142",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7548b076c17585784ba7f79290643302928636af44715c4a55e52f2a744447f2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0004/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4901ef87249dc6be9f78b970cc4730f73e8b7321ceab5dfed18f6885cb561f1d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6a9de695862301927c562e6edf56f5f9093caedd87a8a65c5742afcb397984f0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0005/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1a94b4c54d35aaf6c51b2e2469cb06ed2826dfa6f66d18f434b64735c36a5dfb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "694a42974e31818e1c61b1c16dbacc0e03296259521c1f42a4200f931d6caaaa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0006/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "cf2a11e37a22c05999d247f84376ab756a15a1cc0eceff893e289431b536b1f4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "913d542477f4bbd8e87da8fa13791b161768370cc28479fa839cee2d35a0ec4f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0007/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e4ba8d47477a120fb18a8f397edd43183e62653bf906cadf6322d3a8dbfa810e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "82efca934b5ef53bf669037ddafa25c94b08baf9ebe4f212b4bbb9c6c4459348"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0008/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ff8215d08fad6644741e6d445f058be2137402da9bc79f9c22a3111ad9d49465",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "36d0e64ec5a345d21be112afe558bd9c88fe7ab540c6aa220e6c57c9cf65df45"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0009/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4e95d3195f02b12f5b9ed163456c02d8a1a91f2a364623aa3953b5783458404d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ec338a6b74d356e7544a4effbc836afb559be9ef0c223fd7b9e12eda376d38c0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0010/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f28e2fb96f2551bdd3c6fc7448002f2a7c59d3864f7fba8ae92b0a7ad1dc48b2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a9fcee73e80cec44dcfc216dae87b7035238835549b0f7e6039db3b14e7e6ed3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0011/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "abcc700f849ee5b2be450e8353c058e4f2d88d36225139dec1d734d5e96b6db5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "558971bf8df1bed19208d36cba867740a1c4182ac54bc021447d4fa4e611d04b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0012/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dc3b1bd29dba18cdbd214a84b45130faea0caa3a9f1ce11f82f2df6c857024ba",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c6fa4bd7f88f27f9c82ca0f2f0ac98f35a7ecffe3e576d20b41ed4e242e6bf91"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0013/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "74faba1b4a7646e54028c9c7ebc9b3342b77eb21a7b4b353c08ede4cf9e0e89a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6a5be07c9fae585fdfbfc0cb9193ae0ba23fb6e4601d9241bbe4645b32c3afe4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0014/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "940557d082d976d90020c8584458fa8260de576b231bd904e93e1a4cd8d65523",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "5566bd435f3659c6d566953f17995c89f59b3f284f5be58f85365ba72dcac851"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0015/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2cba8689ab82ea618edf644762df990a94d75db86f6688faea26f496ef8fa434",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "99e2694c4ae03e2d975e24ec7af530a6c302492616c9614172bf9febdbabd550"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0016/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f543f9b055bdb694013cf96c2003757e05fd44ab232d8d9ede8aa17be5614051",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ed16825a58d8f19c4fbfdf2aecb2461cac6bf331560e95017b1e6e14f0875dd7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0017/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "80ffb98b9b82932506a4d3c1f8c587250056143da3e880c18e39586c178747a5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1698a880eca7a0288d0e3a855163cf4bdf2e0648950075284ab382cb17c91bbc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0018/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "52d728e4ed568976702d2cd9ca91f2c0b5c134a2d4e9f57acdd6b801c991282f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8e9bb560fc228bca2fd661a04a22ce2047006ab71f9546f8c3914b84c9f7118e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0019/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1f59874592bfc8edc0184763fdc3e567a38b5838ca905932064b0e0adf4a58f3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "59d11ad98322e22d792867d44f5f04f224ddf66dd57654736cc136ca012267b2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0020/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e358342109f23fc4786edeb033a061d5cd1d81e1611074247cdb1d8b5ef5e3f9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ff822245144dda1e376a03815ab4aae92c4aef753a6d3e193c3b25868756936d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0021/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4307ff8355e53b4b015abc2c00337b6f69653abe483ef83666581ad12ef2f782",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2b903a1902bf362729152356a2970107a2f87f21df8757c45242bcfc5ca4abde"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0022/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4582f8003e77669e6f1cbba53c77915b97819bec491aaf49bed8ffcb2dae67ac",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "62e9ca87a9d632351b7cad22257fce3797dbb5c1d3cfc48b27cf45fd885020e7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0023/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "23395dff7376f7e163a985b318fac7c03c46a2d11e022aaa0c198179b6a21ed4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8caf424d47f571ec66d94e85149195766e6ec967fd98c56d8e6c8949393f43be"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0024/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "15da82f5556b6097d7e2551a305b8a9aee7891a7947b9bcaf19b5d06b45a7e54",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f44121b03271361e97e306319fd29c6e55240f93bb7dbd3eec4e3d4fbf226198"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0025/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f25885b8f6b0c0871291666c9292653c0f5750b0c57135a8834b74bc7024e727",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c3e496c0210f84ef096df1f6e3d1f0cf0f10b3eca7cebe377479e2a16c0f762d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0026/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1a066475a3868912102d6a3a9351b019f8c3e5c879d2233f7cbe1455408c0fff",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "80c94f9e2945971dbed3330d6d990db53b32ca6763bf7e3a4d74444cf874048d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0027/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c70b115a14375bf61fd3dc7fbb9b879ca4015c96a3c206823dee9940dc9df1b8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "979a42f6e69d9b9cb968c19f0b58cdb017858eb22cb92284ab38acad77297420"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0028/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "57ffae5bb1bf95d5924f0063749175015a43cf1b49faa4482d25adb439555119",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "540c7e95023d27d4d4cf459d507c6eef8cf0b18be8f0544d59c0baaeb523c0f4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0029/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9ea6463df74d21c1e305cc79f213107826271c9f9bb7d7964c2aad827e742381",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "de0b9cf15f0b50cc5be9d26127cbe7ab14b5d9b03500c61cd7feca3d1eb6d447"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0030/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "906b47bffe7993a56a58ec7d85b3a6b716cfad904ba97bc959b08eb87aa5537f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4abb4f1522dbc6bc3d3bd1f00d6df9dda65b77ac404610f67ea459cdc7291ba4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0031/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a71434bd24809d4a646107be3da5c425c953202adcbb5c78efefb476671b819b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "801ed9adfa08fbc33639f312767f478cf518e9aa3489cb7eda57cb04b8bfd049"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0032/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "afe4d693d278c691e2f471d47ad94f7f2408fd490a31d6af5af8ef1a5f39563b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f7045d52cd4307f24eaef816e5af6abead93643f31247cf0fc7363ef3c55dbc2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0033/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2ab1e415e526c7182dce2c258f82533b034b0dfb118a604b7291c0a3e9fc2b11",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c98477533fd36050c8493953081550f5c0124c02a0c172b079721b76c74fb152"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0034/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bdb92d2bed30cea5135154a746bec2e5dea72e359fb8f63c4eedd83c202836d2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bb1b63d812338a931c926b62633ce63d6ae016a873f78f1d4b404f07032d0a05"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0035/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "26f38e7396b162f535f9237f2ca031057a12843b0be2cc817c424e7dd9abff27",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "458f5ac8f78ca79b04e2eb362ca4563a20fdde429984fbfaedd90a0b9a75287b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0036/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c912e8f525f1dc19304fc15f3d817cd9e546bc6dfb63a836ccc2572240481178",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7d11d8577e1a92186883769c0dcd8e3eb5cc8b83a70f68f219fae8d7161f4413"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0037/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "709761f9cd7cb1f21c5c5f2b187c58357c305d963319120ba74c3f2af931250b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "aaa8733f70bd7ff3485d80a4aaa847a185637dfab14ad8c069b34f967af6801f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0038/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1a68ed791e782d51c8264c5aa733abe8a7d108329704d52ef37602362fce163c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3bbc3b04a388f89df641bea49d40d4eee1475e0706a9197d0e7a55b6a86003b2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0039/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a4b04d2131098c2db6312746f9df789a92cb9ccce615fc1ee12775c50579c2b2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b7329cb867459e1305431e2749f31a13e310c6feb3cb2f4c7976f55e3bb26bca"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0040/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7d60e2e23b4d86f872c47a84a97ae4f3053b72a9cc9ac70363bbd480168b914a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7ec0a617ebeb950c0fbbfb298e47c5b4ebce8ec917b4dd1aad4598a1507edbc5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0041/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a8f0c605f88c772d4490342cce31cd9bea6878088d8feef8fed431dcba1ad4eb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8ff66c0041891d1e0da1c939c8f704df33fc5721cda3b84a5d87e5fdb72f44e6"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0042/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d235ccc4a5c72ee7f3b4beeee27d1acf5e244441adf9346b420310e335d0d05a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e9d29443eb2a9592e90022acdf07877062c185363beb6ea8b2864037c9dd671c"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0043/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1a7a04180f774e712334d56a489e2e8c9af192379ff0bdba4d675128146c1dcf",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ddafbab2aca3275dec9df791c070865be4a7665ce65baafa71f2cde00918427c"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0044/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "edbf258c33034ffce4811809a62579f2b2885ae8e297712b3bb664c31a903546",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7ae9b33c887e3e657d5ed44d064b4cfe564ec51b971e6d967c9db2616a1f38e7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0045/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2a6d4479fdecdff264b611b3016d8d695acacb70d4db4252172d0c0775c6a103",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "be17c2baf23196b1e6414d9f7163c091ad07f4c756b706697ff39b6e7307de29"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0046/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0d7adfe4fdea04d9c048f17fb809ff10db063a626ad17e19c1cf80aad0e0d53b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8f4904acb06e9d67032199490ecf4e7bccc9e485842437b84d1f5191aa367709"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0047/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a9d076093adb11c784e3bfae291c40ea283a508ae314feea5fedfa97bf26aa90",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2841d55f27d89465a59b289549dc9abec21c00abf884a48d1ef33a726d643868"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0048/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c358e9ae13f24d08ba2a79b33728908b518ffce2ffaafcc6049ec4e4df10c37a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "adad28af3a4c4e1274f97752a68f32e51925dcb5c0a6ac52aef3a0a8e807bb6b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0049/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "68c7ba7d4ba0af52ccc240ca8f42ee5fed9d278e7af46fbf5b32f7ee687d1be3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "48d4ac76ac7a91c04929ef2f927b8f497c72d91cb3c0da361206c6771f7e1462"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0050/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7fa7fee52b849904526e688fac429203293db1b11c79c88c8b71842ae0c278d5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e436b2665fc778831915d32c5ad2e0fa48d6edc01b9c8038ad30b3258a597b29"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0051/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d0cc7585ad5c17315436de61b2e80cc79843c2a9bba9572d18a7f0bb8a2a5f8d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3fed37059a8af51866d12d55fa8d700325858f9cd4962cf1067cec52aed51012"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0052/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bddb2c458d986f71ee5d30e72b4a8e68c6e531db487c421b4e1447efe2bdf35f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "fdd86c9d813e9244be552d5465909c559394327676bbd3565e4115b2f45c53ef"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0053/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9ac34c07b6d05ce7b300c4b05ca008889384a002d8f5eccc40c76a5881d3ba86",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "5dcdddba25e47108770021a5292c7e953e646938e0848d48d1c9c09c1a5a5d9a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0054/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3fc74aaa1fd07b5babc04e951485c90c17dcaabff926e0ccd5185645164c9a5d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "06e7b81cab594f847c778f62c97c7f8a82a9fb0445a46cd6d99fe5c6f2d75d38"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0055/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2a72e460066c5b4d65639d5f4cf30f8fa884cb8dd2e9f5a7db062883eae83582",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ff32449d478d039440f24ead7ca1159e1cedbff537fd52f1259480faebb0ec47"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0056/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fbac1ef40f7f849aea0de3d3809b79d8fd375000d7956a549869a7023cd96e59",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bb76d8300e9f8dd1e1c5e3fe176c68517e28687ee1d57b6100f3a226f5229708"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0057/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9383ba33ca66926dde7c38d6b4a00683e246c16325af1abb515e7a4336788f13",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a087d7713d4ab8e1be6ab775d2db89275822bd9736a079960dc0cc4ebb76724f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0058/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5c284bb101786aedb2f3c07eefea1ec680749669c7c1d31ac7108cfcaa60db09",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "501502e004cadc7684b4c6aa684aae2969e66d4bfba94d59cd2c7890b6394714"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0059/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "40bef1ba3ecc6b5d4b4e73a69b75dfadeebd5f2146944d7e13ef550355ef65c1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "db907ae67869a68e77bad9322c5e05a51c85566d42efd2379bf3441146b6af04"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0060/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "295cd56f975f1f2cec5bbf16e5c90952c58f7823da5b6bf03455a6b89ac9f57a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "91176770aecdf3bb5e033d23bb314021b2f65268565d104a8c3c1302c28488b8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0061/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9124a6217ecbed9c7fb24aae1634d196b2ebb55988c2fd479b8f7743833d296a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "72eec40f82a82da6812b6e38f20632a7965fa7bb214174ec8f09b4c4e7a4f6b2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0062/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7a717942ae1f93b13867fea73cf81b276417af95502cbd6507d06d56299d3e17",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f232d53937df9ee5b8781ad6f590a2a08a4be059d5fbfb7710eb52682eac586e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0063/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f44692a6508a463b2758b0f9887f225b60afd08d734d27e60d03ea17c4279754",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1e5e836a80ac525f4b39a3f245fe153e26c583ff8924ee551c80fd9b47120426"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0064/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4e66d7659f7031827883d813ec4f62ad7f386d6fe9c27889e0c9d6c41137a63c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1f0646caaf60132980bfc844e5766ff80c79cdd3cec0a4956f3206944ea5fb97"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0065/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2b7b19736bb4c41782c383e358e3521f85022e62ea85a27e27afee0640df6440",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d63a6c68f41a504de1f0028f08388af308509a3b5f09f84fa87baa5d826161e0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0066/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4fd66fcf475ba65f0dd937fc7417d548102bcb4ef000c212a1503633a565eba0",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "35f8b480fa8075ad314129340bb1adeea8a27a1a282f675a4dc23352a654a2f2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0067/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "32d39691cf68fb84a55feac967149fa34b72ed9621cc95a8f43a972f3f9e28cf",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4745be7b8ed4a4cb020e7e8e1a732ab200d0d470c6a340b98ad75bb3ff16facd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0068/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "caa55f29d2d661c065ed08ca167110fe404026dcad4e3f4f12e05f75ebc61614",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e1e85e17667b3f0ca1a72d3804cbf61cf1122e00d9a925a7f9c348dedd9b5217"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0069/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "26d22bfe22c2ab891433785eebb56675d24898217f42fe835625cfb880ac41fd",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "70cae3b9a4c7ffc14872e355d2e6b25043ae6ae14518d5524494bbdca4f5a81f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0070/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "71e5764f76500a05c9195dae570d07f669d76847730d51e34079a6d817f5fe9e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "809a2c0829bc80647e67b4b60e53a1adb248bfa83d03aa648eff1dc105315193"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0071/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ecbf1baa310123be80ef8a44f73ac89189b2e5a077cf3b4d6b5e77a9394f614c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "239b6bb1386c99beb55734ede5eb81873d09953417128860128c329c53ae9b19"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0072/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "118c67ae1b7eb30d426f839197b4fb621abd17d3e17743ee961b328f07bf96ff",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0e3fa8e3055d10377cb359b195a56798585e13591fe612d75b4abff048e14fcf"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0073/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5003035a87173cc376dae6bdbd675c39287d3752b605f9a01e53149e76d1ed97",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b9582c1feaadc0ff67f0b89a35da17a1d4ccc08292523e92d255c3f6a964968f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0074/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e52e6affa513edb96a179ff03d504c4193adeaeb709e06bbde46babdee2d8d50",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8646d268a89cfa1c26f4a27c8519733a3c1992be1ff83fbba5bf8d864416d42d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0075/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fb9c15e91afcd7607374ee9336389d7cf74ee1a94c6775b4a5f775cca7a3b487",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "5c20a7f0171d37ef4db5394e419669d86296b254f04014e80bc1bb31bbab4640"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0076/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5cab009731512a1936f4959a138586168e82e0f43bf52bcec123b602a154f634",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "330ecb76fe30e65d368471809246af3c706e3a80fd8f1720674e84f500a0f2a6"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0077/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c41269487e8030d73a3d4a9e0a6d263c25474d462ebb9618f85d80c19167fbf2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c1f311815d042b32f45bf2dff741ec8d2384ca0a319b697d3a5171c9ec47b4d9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0078/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b079f9de729170e35121ff190321a6a75dec6f5849471b2fc3f9ca8d7a0cb9f1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a8c401765c74f206e1f6116a46b530da3dfc8ae8add741af4ec478622dbb60e8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0079/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7934f15c6b977945399686773425ade81143e9aad8a1f02a6f69bfe2bbe1a1ca",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "41340c8288c6e16fffc68b817892027abc611766004fdc4a2a47416a5af237c0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0080/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6a0faa10359de5b31232731c95d86447e8a590aa1abb57b70bcdec87afd377de",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8f88bb74846da71b1fc7d972b8e4b1850bbd4d6a6850eee96e826edfaa2d050f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0081/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "947fcd0412263b7ae674cd93d7d059ec3c1b2ec8f1e1c376d7b43e0769294dcc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c5cc1efc51268266546ed171b98b1efff4d256bfc8ced2f6ab2a28b239e60656"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0082/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dd9e1a54a01f0fa28ac2a1f163f11a30ccb9e5b2087827fca523aa45e89e7e51",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3d1390712b201eae6534a500c7617848e24888a1a2a1801341bf1f6d3b19f605"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0083/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9ea980c80f34a572da7cc06a970e352021deccb4995d64433587322353adff9b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "62f7a3a8a5c221769a06ac1a6326d1f44c8a27d86fa4319873a9387ed5e3105f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0084/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8084b3a3c63979fc182544639044c2a43d7ab6cf7283ca22e3e085864584250f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "87ae173f11a800d60525edc2ad572fc386afc9635a90f53ca5806e1c106c28ed"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0085/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "21599dc2405bff977630f37c3eeb9b7225290832a690557b69ecc4fe3b52b35a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c86bc9cc1da4243c826be95259ff53adf523df06e54aabcaa591891aa167f494"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0086/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "99b05e4ce2050ccdfaded24ee18791aa832a2ed900d959d5585e0245bc79e26a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d829d2b4d36f99958366f0d2d8f4937ec8cbf760cd22d90fed199a6b3b5ddd67"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0087/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3896f9a9fe7cef73eb737a67bb53f97daca567fec2622f236fad9394d7556396",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "dd943f793ad552a3d87578759eaf59262c1eb6dc4d16381cb3d02294d577924d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0088/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7ab20f09f2d7ec6e32608cb4fc82e56ccf1691b3e421df2fffb98d1810a1a6a9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2acd640f69d4caddc48582fb2504ad65b197d5ef93ea3680a1ad10c6505da472"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0089/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3291b3a15ca0da0c8de2c1a938723cfa908984a1593158e0cb02c1eaf242241e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e0ba7b6d56799a884ba68fb0ee5bf36587c90fa84f1551800c45884c99d47431"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0090/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f59fd47ccf373ab62db2c43d8f4f6a5c42046d1edc65f5f3814a0067a1e20feb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3c8a645d12c376a67a075049047e74eae480c90531fca758232e3d1a2f708fca"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0091/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "cd31da24a04b4e7e809cadaedc329192249dea9a55fd1a7d6fb1a34d1378404e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c3eb3757d1a86409695b88bb8f23f8d4e52b0e1be47d6710c0e20acb84f2b399"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0092/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a1f2f5b22f1f8806fc4f0616856f217b66af2ffac608e74bebec2c63d0de3457",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "daba31e8b7af37439f4b1fa85fcdb16ca8654f7f3aab5dd7ebd4578d639c8be9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0093/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "599bd791de6edb28ac0a4bbba7f41830cfe2927e06ae7b4b71c7703def5d7fdc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "fb7cf908f2b1677212ffdc809d716f6b89dda00928d6d6bfa83a7bebcbdd32bd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0094/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dab4feec74c16fe47e32c0d3929e588a2bc036ba929ea36c16d12f9433eb6906",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b115ddd086fd2f6078a82d3bdac58bc4969149b7df1da467ba7419e80d68d821"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0095/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f8dab77f2a7571cda5eec4263a898049959b244117319988f1364dc97b1fbb0d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6ea1491c4232dff283db81f31811e22bd46deda709cd7dc660b5159ad21fa362"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0096/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "049b25e30f5910aa1e1e42ddbd045d6eb1ad00ed98407af29ed4ff397bc10fdf",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bb3b98f0df52887005e0a056d549c517356383c331c6aaace12ea7cae3425459"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0097/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2f07faa6a31016983414f30df8c6702b938a229acb3e51ddc22294cace210678",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e2e4a886cae991bc581f72adf5effbf1c729f784f4a2bee20cbb07327ae8c4ba"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0098/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "be0f41e5c34fbf10d54314c7808a454dfba1828d69089017d089f0b31b9202e6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "277b8cd5ec6f1612aedf1d1523bbf7facc9df89a8310b4118162830d26f67e7b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0099/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9a6b6ddcc15f273c04eb0bdd1d0d83ca9decbc1da4baa250f8b4e1fa5838d395",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7dcb1ecbde48a8c6546d3ac0dffb716ff60ec6abe7f451a526238c00f034d174"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0100/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "549fe2aaf9d4a02f4fb0d631f43566d4e527269b825a4edd3053a2e64b6465e5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e19b72c60763485c927548b14cc96431d50b27219d58134a491f7ad48d302bd0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0101/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8a4b2bf4899f0a6fa0565c8d143c242e15aa311ab4e92f87efecb96d198d6277",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0ec9ff43b5917cb0aaadda0a9c0b23652c1951c7de9867031bc1b69a68a87a6f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0102/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5deda67fdb00d3c2680481fc69b04dc03276f49569bee04b75b7af0007cd630b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bd7ef4de99898c886371bf5020bd98286a8f1ff9d6a17c1c33734c0357242a9f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0103/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5faed7ac0f9457222660980d2dc21fd76d862152028d3d44d50645cde498c425",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "97dbe7e848f64cd5c8794ab73a0010699fd5282f9e259f0eb083afc22b852d0f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0104/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "41dce33f2f38740ad3d01810d0594f2174f234501cdabfef15206bc286069c97",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a2b9ec70208626bb9dc89be556a6a8e79ff771fe7e7e523f5be21f313f2b89b5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0105/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4d75305a1f1bcf6e874e6630067a974d57b2ea07f48927fc76f2670a688abfc4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c5ff16dae71f5b24b582bd21288146e363e72a75843e02cd5db40d5c09e004bc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0106/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2ebb3da232c49084598f67f136ca3681a506d351fd04844411b09e001837b3d7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "83e749ed7c582dcb9d2e54e7d98415668383c6b70d474bf3a172515721805b83"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0107/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d689225304d3dce708ac39c601a6881639c3ce4d0ae5f5a6cdc9c796728340dd",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0cf4e82ffc4dd8353c8a6b50559fea31ac388c52bc6a100bce99fcd7aa0faa5a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0108/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "635ffe7aaddfef07833e6eb96da71cdbf0da54dd6f68b6876540b27aa485ebde",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "583b5b1452e5bb26d82a39a4439bded1bd47c29af2b764a28abff78113ef4530"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0109/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "82793224b8aa0938e50e3f9db5c78bb1fd2da5b864fb144e643a86d634c10322",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2f0e3c421ed4f4897479aa7f4e3f674839d0c18052609ad78162ed469e267076"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0110/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ab8a5f238a5ca165f2fff5086cc045c296b6330524826f9de74580dd8de91302",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f96c0a216888b95913e018f1300c228ae0041fdcc1c0f70e20a04909517e348e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0111/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "445dcbe2e5c81cb16a038c2def7eabdb49fab6f6b930efc60f3987344bac830c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "057d2650df63aaff6ffa5e21c9bdfc1fd134395f1b07c9ed92c3710acf796743"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0112/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0f35def422cddbf18e640e64113a5ac245993d7299e047a2bccc3ead21be661f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "834087c149d1430111dc06e87e79afea9d5ac94a88322a365faf0adbc597a249"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0113/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0b30b6f4e1c845deef6e89297184a0d48e06aadc1b6b5f1c51ec0f8413f2d473",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7cdb345e6124e408f896c395a1daf27cec67dfa30b0d542e7fc127c7dbafd939"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0114/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4a171de5b6aa41286bfcbcfe9dcc5a42f5748834ff179dc5d594e28e89a88b4f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e18ebbc72b106e849e36e20e88475367301cb415f3a9373a321071c8a7e522bb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0115/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8c4631aa418de498b955408a6b285f41426e75765968a6695f7bd3217fdef975",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0ea9e85b79a830527c25a626d6acc3ba3a9a1d36dd5ab4fc6c4639732782f746"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0116/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1125ab0ba47af2dd381ddab91114a09705d1706dd219d7d4e8ea2a1a8fd5fbf6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4dfc664e8b6c8cb0a5e37bfe43144781e9d9adb22e142334ca41a50507d8681d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0117/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "64aaf0058902cfc62824ae4e787b906bc8a61c580b7ef3a5e3963de3aca2774e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "72b0a6ae4053fa381ab0ee37ba016f6f43b6a0c896448a1e5723a3d7190ceaa4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0118/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "baa652e1d1764a06d609e17e35a53e4c45f1672732844554ea4cb99d5706e039",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4b84869a886f5e373d9f48dbb3571eefa684a011c6dac07b6a309ec5efa3cf10"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0119/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2a4c43ab789e17dd4c3ac5672c9be9b4215d5854a288a91e15c03894c023c102",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "646d4603d9c8f1c7f66576439766d9ebaf4145aee78bc9a0101cdccc5243017a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0120/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b2d8a95316fd31f34fb892edc8a5bd415c10ed04f7687faa3e92827053f6fa9b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "03f8cc93b27f9a102cc2a70032a7a6c46aaca93d535f9d2de19e144343a5f345"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0121/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2a6c310af326310fd767d768db8ecd563bf5dc5f9babeae4383467d05001b00d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a2c1fa6561ee186c994e4a7f4b6f4d9cd594d5c5fdbb57af8d901b46880340a3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0122/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e6f4a91b83cdf56e29a484502017e1c50a7a9190fe3176b88dfcde864d535371",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "beb7b88af2191837ce9be9fb31ba7e1a5b3bc05e3135c16cf0ba11700d2d92ad"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0123/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a945d70d2f83f11bf40b9ae7fe4405f31577bf799dd771037c12a29c6ce393a8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3a380d7e2b818e8ae2c5f4597187cb2f625d163ad2136e51cec9ef582e36c721"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0124/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "287bd678023f8e3a4c2d5d6bb37c5cf0b81f3ad154a1351f72896d37040c4ef3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e54b3c547f61b510136d00d9a02475e701282d7712676d54f67d91b2b26705b0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0125/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "af510d564e78f21ca0b3aa722cbb80fe07b0c18126dc1e97cf60768208fc379d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b7079a8284d8a065b989aa77426edb65ef9688ee62cfa64b3a3ca02eef9c39e0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0126/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1af18f267f0bc450b372e698259550c2489424e0a4929798465472657e71f045",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1ea1d719f0b6549ac5eab0d41bb2904829e6c59ad9793b9c64d79f6ce58abf2a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0127/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b9900bc3c402cbc7987804579309ca75b9e9c80bddb6da4dae83693811a10203",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8cdfcc2f689f7311accd5865de6303680363a35198bd3154cc341c671a338ec7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0128/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1ae36d9c89579aee4dc62e99ad01ee6e629e9e572a56ef208bc7f4c110634ce3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8b3397fd01f95a65db16651a0de97e0235b7901d6a03f5b09001663948daeea1"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0129/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a0a944b721223f56949f2c3d71bad2e0e0ff550a04405453355a58e2b4ef11c5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d2e312d89dc952d680bfbd29771f5445105ba77a7bcdd39829e6a27bb312d736"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0130/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "714ce9589b1ee3995d95d2aa7dc82d9818ad7fca790edd3535072f22e1a1e666",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3319ceac3d44698a08475ef7df0e2d4326065d860d59b1e031aaad79303d06b4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0131/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "096fcbf89db4afe64d54e7d7d517a8622fb36d28431e67e547f2823a5b4da94e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3b35021fbb495f4c7e15a33357333e51769e0e7e344bfdbc34c14e2340a102e0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0132/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "22f26bc51922cca3d9c2767fa2d2a3a275cf1e3f93b2ef9d591937398b96d4b7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "27423d662b58ff1b10c4f1ba78a6ea3e341d07ed104b33954a6da69d56c699da"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0133/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "016a47b7e0ee28b1776b28173932fb11e570b6dbaf7cd24e9c6c7e3cb41da722",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ba1ed99f63cf2a780d7105d042c86ca94275bed950906910a102e01fa15c5ff2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0134/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "93fb74a8e7a0c8b5d61c6740190b3d6b69b6b955703a5d877a03e4bbb0159251",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8e8bbdc27c11e77cc9243fbc299c3f3cbd5c1e725c359cc828c9bee3b97c5fb9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0135/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dd596ca2a299629f8b83866e2023632b248184b549c3cc23d4322a688af4cc5b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b38a211be9116bd24ef4f38bf438f09d30d08a6aefaf852f557a923aada0c76e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0136/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "edaad89ed9dfab68353796d4eb8aa80b2cb329b8dc7f0f9c173cb96c6826cea7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "00e584da64b87916d6647284e4aabbe7119060c918ec0d4da96f33e98f914ba9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0137/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "84ad68e1c6d3564ee5f290deddd247a2922f0fb7b7423abec138d0e63e03fdf7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2d22e6792a381c4caa5ff71a120294db54f478e0e021dab5e3042e7331381787"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0138/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "326f72ac10a3f65da6cb6a12590e22e468d2c5b6924d553535b173ea609f4368",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "90bbcd59b194cf6058369ff77f7e37a36bdd6765d34309cca4189c49d33a43d7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0139/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f49333420c95b82e766c55ea5343a56ca8cd57d55b95615a2bc059147bad65e1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "5441a9af530937cb56980cafdac9c31e6659c09916c3f813974f2e776bfa20f3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0140/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9919d70190037ce1c29fa6509416e72b3221b4521c81e8b3d0d32f43b8ec0e0c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d40db6f3aa02df74c42d574e8d9ecef75f9c22b5a3a2a3b28c09ee5ddc11e989"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0141/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4e199a57de6b0b488049c96c37fea0f23a2e7128ddfdfdc6d5623738ba218ac2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e513918776035b4910f377a2ff0017311f2b1ee5129e3fd34174b4355deae7a3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0142/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3588ce07e8c8531fd536af9f461029ebddf16fda1116e1001574a345f466e228",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e51311812b07324ba7de3ac40f6cc685da4ef56348630d40f1777a5c1cee8d1e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0143/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "636da945c0f55cded3d51bc92485c74a9fbd53a4ce5a049320ff90cf330de466",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b85ad99f4726247dfc53097f4e41f833b35320eae0fae99ab0c4db0f844dc281"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0144/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "976741988c6d7efc733a09bffdda60f7d6b4ed4399854a6c01c183d23e9c8a1f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ec02062278d8dcfc9462a49030e080ab942ce16ecbe484d99c817384374cb2e8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0145/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "892e84564d38091940080f0c78e5aa8f6d8a8973a049ef2c4ba39a14b0b0c841",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f24399ac021f4a0948b3c989911da84883e94d536acd633b9639e378fa74bffb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0146/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3862f6a43fc6d3a76131cc627c0178c36a970df50b2d2e430b1c4c53d3a14b2e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "437770a780942d1858cb81c65b4c2ab6b03a62e1184bc920bee7e5d0d7387929"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0147/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7965e920ae157a925f0ea431d3cccce8ebf9c38cfb7efdfb14a5101363cc6911",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "46d17fb534a291c6e7cd692e883cb2c21b6eaf99ee54a4d5aefc9bb830176332"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0148/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6ade5c607e93edad20cf288bec8c4dff3973cebc2103cfffc92b85d57d65d3c2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d5fabe161e2c004ea1dc76bbb7ad71c96061eb47bd43c277537acf1b84ac6512"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0149/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4d8569241d3ed1a7a59ce38263e6e10704987cb948ce217155fef6b19973d04c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3dad8fa8df60077fb653d680ed65f081e31e06b1f14cd47a8da193af12caa0fb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0150/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3c00f47d20ed20209029d0831fa0a5af511043ed61c5ce030828c5bd17731d5b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1a84382ff3e082c13f70c7a3d5166bb536cbf6728e2923059ce0e38223a0b778"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0151/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fb923df89e5bea1b7b9de8e552956f165f73812edf7e2a1b2235ed1b0197d875",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e62728870defbb9f870bf1689b1cf905767f599ea1602a45621213213edf0951"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0152/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ba0e1ccf3674cc2369f2f3c87cbc959720e9a52829b67c3bf085ee567f739b5e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "18815e204d0a48d33de4b206ace5459587fc7a0de49ee56974132f7489e46a9b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/qwen/expanded/expanded-0153/predictions.jsonl",
+          "selected_rows": 24,
+          "selected_bytes_sha256": "0550c79112b00a94fc2b0a6d63b6c60e7cc0c785cfa91a1ddd02d9caa9c2d842",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c94d3a15877a2fd8b08e33cf37fe54404c756f8c3501c384656f3c37404f2a91"
+        }
+      ],
+      "model_ids_echoed": {
+        "Qwen/Qwen3.8-2.4T-A95B": 9204
+      },
+      "snapshot_sha256": "af4c935e9a2999ae6443c6005c11a87a0bcf3fbb6ba1c33cb2445540b17fbcdf"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "c73e057005dbe0495bd78d87aedd44d3f4f4fd1c53dc3108b09527e7ff39aa2d",
+    "accuracy.pdf": "952956e07ca363fec603314d27d60d6bd8a0b85e241077f7c7f3c6acb12acb94",
+    "accuracy.png": "5591711502e676df8c9e0312676c9915c83a81654d4dc56e1bbddb4c06465611",
+    "case_scores.csv": "47c1cf2f6bb93effe3f4ab524435756d41f3938e22b4f866d8f3f0735fa41b24",
+    "locked_predictions/qwen.jsonl": "af4c935e9a2999ae6443c6005c11a87a0bcf3fbb6ba1c33cb2445540b17fbcdf",
+    "output_diagnostics.json": "a934d727bf25e0ab8dd472fabcc7ed12396949bd3897cb78ad663aa69dc1054f",
+    "report.md": "9bd0877c0f948822509fefc934702840ef4539fc3b905bb45819c824b0dbec7e",
+    "report.pdf": "1a66ee77b18ad6329b1f5247b1a3a9d96fba269a260c1331d08c64e7a9f2e401",
+    "results.json": "7d2800639a9fc14e9484c7b888ea50b3c331800f2be71fca5a66496b14448f4d",
+    "scoring_plan.json": "595021a3985813dad8b3a5301f7710e5c3fb07e414613cd1fab53d384e7f9db9"
+  }
+}
