@@ -1,0 +1,38 @@
+{
+  "calls_per_model": 1608,
+  "cases": 201,
+  "contrasts": "Real minus matched at each length, and its paired change versus five. Resample 67 whole sellers.",
+  "frame_request_sha256": "fbf793ac1208adceb651e8131e9ff0cee5bd6227c902627b140bd3378923780c",
+  "inputs": "A separate fresh call at every length, including five and twenty. Same offers and donor at all lengths. No target labels used to select or generate cards.",
+  "lengths": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "models": [
+    "deepseek",
+    "qwen",
+    "kimi"
+  ],
+  "paired_checkpoint_sellers": [
+    10,
+    67
+  ],
+  "primary": "Original 5-example trial unchanged. This supplemental experiment was requested after the pilot.",
+  "roster_sha256": "3e265c7fbff38ab6b6f741b5a86458a00a738b4ad9b6c791d05e87fe17938d31",
+  "seed": 24306,
+  "sellers": 67,
+  "separate_glm": "reasoning if development-qualified",
+  "settings": {
+    "direct": [
+      "schema-direct",
+      8192
+    ],
+    "reasoning": [
+      "schema",
+      16384
+    ]
+  },
+  "version": 1
+}
