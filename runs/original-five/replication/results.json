@@ -1,0 +1,185 @@
+{
+  "offers": 2934,
+  "sellers": 978,
+  "received_per_model": 9204,
+  "actual": {
+    "accept": 2133,
+    "counter": 661,
+    "decline": 140
+  },
+  "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "name": "DeepSeek Flash",
+      "actions": {
+        "own5": 2047,
+        "matched5": 1707,
+        "none": 782,
+        "own20": 168,
+        "matched20": 151
+      },
+      "gain": {
+        "difference_pp": 11.588275391956374,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          9.168370824812543,
+          13.97494887525555
+        ],
+        "fixed": 711,
+        "spoiled": 371,
+        "unchanged_correctness": 1852
+      },
+      "own_minus_none": {
+        "difference_pp": 43.115201090661216,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          40.45671438309475,
+          45.77368779822768
+        ],
+        "fixed": 1470,
+        "spoiled": 205,
+        "unchanged_correctness": 1259
+      },
+      "own_minus_always_accept": {
+        "difference_pp": -2.931152010906612,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          -5.351056578050443,
+          -0.5453306066803
+        ]
+      },
+      "non_accepts_correct": 480,
+      "accepts_missed": 566,
+      "valid": {
+        "matched5": 2934,
+        "none": 2934,
+        "own5": 2934,
+        "own20": 201,
+        "matched20": 201
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "name": "Qwen 3.8",
+      "actions": {
+        "own5": 2155,
+        "matched5": 1825,
+        "none": 647,
+        "own20": 168,
+        "matched20": 148
+      },
+      "gain": {
+        "difference_pp": 11.247443762781186,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          8.827539195637355,
+          13.6332651670075
+        ],
+        "fixed": 686,
+        "spoiled": 356,
+        "unchanged_correctness": 1892
+      },
+      "own_minus_none": {
+        "difference_pp": 51.39740967961827,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          48.670756646216766,
+          54.09083162917511
+        ],
+        "fixed": 1757,
+        "spoiled": 249,
+        "unchanged_correctness": 928
+      },
+      "own_minus_always_accept": {
+        "difference_pp": 0.7498295841854125,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          -1.3974096796182687,
+          2.931152010906612
+        ]
+      },
+      "non_accepts_correct": 431,
+      "accepts_missed": 409,
+      "valid": {
+        "matched5": 2934,
+        "none": 2934,
+        "own5": 2934,
+        "own20": 201,
+        "matched20": 201
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "name": "Kimi K3.1 Pro",
+      "actions": {
+        "own5": 2143,
+        "matched5": 1813,
+        "none": 912,
+        "own20": 172,
+        "matched20": 147
+      },
+      "gain": {
+        "difference_pp": 11.247443762781186,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          8.827539195637355,
+          13.701431492842536
+        ],
+        "fixed": 671,
+        "spoiled": 341,
+        "unchanged_correctness": 1922
+      },
+      "own_minus_none": {
+        "difference_pp": 41.956373551465575,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          39.263803680981596,
+          44.68302658486708
+        ],
+        "fixed": 1474,
+        "spoiled": 243,
+        "unchanged_correctness": 1217
+      },
+      "own_minus_always_accept": {
+        "difference_pp": 0.34083162917518744,
+        "offers": 2934,
+        "sellers": 978,
+        "bootstrap_95_pp": [
+          -1.9086571233810499,
+          2.590320381731425
+        ]
+      },
+      "non_accepts_correct": 456,
+      "accepts_missed": 446,
+      "valid": {
+        "matched5": 2934,
+        "none": 2934,
+        "own5": 2934,
+        "own20": 201,
+        "matched20": 201
+      }
+    }
+  },
+  "proofs": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "source": "runs/format-repair/results/direct/deepseek_expanded_results",
+      "source_proof_sha256": "617382c9807bdc43f6adf362c03f33df1e8fc529dab0a360d640c138fc8b1b9f",
+      "raw_sha256": "6002992739234952e055d9d1f5500a689ec8d4c7bf886354e345fd3463394767"
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "source": "runs/format-repair/results/direct/qwen_expanded_results",
+      "source_proof_sha256": "430feb5e062bdc70d6eb127dc5384b5106abde58559839ecc3a65017ce23ffa8",
+      "raw_sha256": "af4c935e9a2999ae6443c6005c11a87a0bcf3fbb6ba1c33cb2445540b17fbcdf"
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "source": "runs/format-repair/results/direct/kimi_expanded_results",
+      "source_proof_sha256": "c3da4799c35da4d40340b126322569175be3076ed3ead1883d0b9e0e94bec4e6",
+      "raw_sha256": "18b494352811225cb5aa4e0b714be9064ac2d3a122fa4ad4277f75841e949237"
+    }
+  }
+}
