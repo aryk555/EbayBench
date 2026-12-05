@@ -1,4 +1,4 @@
-# EbayBench progress · December 05, 05:00 PM Eastern
+# EbayBench progress · December 05, 05:01 PM Eastern
 
 Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
@@ -11,11 +11,12 @@ Can an AI learn how one particular seller responds to offers? The answer key is 
 | DeepSeek Flash | 245/345 | 191/345 | 71/345 | +15.7 pp (+8.7, +22.9) | +50.4 pp | 86 / 32 | 1035/1035 |
 | Qwen 3.8 | 259/345 | 193/345 | 66/345 | +19.1 pp (+12.2, +26.1) | +55.9 pp | 98 / 32 | 1035/1035 |
 | Kimi K3.1 Pro | 252/345 | 206/345 | 90/345 | +13.3 pp (+6.1, +20.6) | +47.0 pp | 83 / 37 | 1035/1035 |
+| GLM 5.3 Flash | 257/345 | 197/345 | 83/345 | +17.4 pp (+10.7, +24.1) | +50.4 pp | 91 / 31 | 1017/1035 |
 | Claude Opus 5.5 | 267/345 | 207/345 | 112/345 | +17.4 pp (+10.4, +24.1) | +44.9 pp | 88 / 28 | 1035/1035 |
 
 Human decisions: 264 accepts, 20 declines, 61 counters. Counts show correct actions. Interval estimates resample whole sellers.
 
-[Two-page report](runs/original-five/checkpoints/deadline-6-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-6-models/accuracy.png) · [All action-specific and price results](runs/original-five/checkpoints/deadline-6-models/results.json)
+[Two-page report](runs/original-five/deadline/report.pdf) · [Graph](runs/original-five/deadline/accuracy.png) · [All action-specific and price results](runs/original-five/deadline/results.json)
 
 ## 60 identical offers from 20 sellers
 
