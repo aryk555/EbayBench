@@ -1,0 +1,220 @@
+"""Grade a frozen common cohort only when every named model has a terminal response."""
+import argparse
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+from urllib.parse import urlsplit
+
+import analysis
+import hosted
+from infer import packed
+
+ROOT = Path(__file__).resolve().parents[1]
+STAGES = {
+    'stage20': ('deadline', 'stage20_four_models_scoring_plan.json', 'stage20_four_models_results'),
+    'deadline': ('deadline', 'four_models_scoring_plan.json', 'four_models_results'),
+    'expanded': ('expanded', 'open_models_scoring_plan.json', 'open_models_results'),
+}
+PROVIDERS = {
+    'deepseek-ai/DeepSeek-V4.1-Flash-1017': 'deepseek',
+    'Qwen/Qwen3.8-2.4T-A95B': 'qwen',
+    'gpt-6.2-astra': 'astra',
+    'gpt-5.6-luna': 'luna',
+}
+
+
+def sources(root, family, model, stage):
+    provider = PROVIDERS[model]
+    if provider in ('astra', 'luna'):
+        path = root / 'runs' / family / 'models' / model / 'predictions.jsonl'
+        return [path] if path.exists() else []
+    base = root / 'runs/hosted' / provider / family
+    names = {'stage20': ['stage20-*'], 'deadline': ['stage20-*', 'extension95-*'],
+             'expanded': ['expanded-*']}[stage]
+    return sorted(p for name in names for p in base.glob(name + '/predictions.jsonl'))
+
+
+def selected_ids(study, plan):
+    frame = study / 'frame'
+    assignment_file = frame / 'assignments.jsonl'
+    analysis.require(analysis.digest(assignment_file) == plan['frame_sha256']['assignments.jsonl'],
+                     'Frozen assignment file changed.')
+    cases = set(plan['case_ids'])
+    all_requests = analysis.index(assignment_file, 'request')
+    selected = {rid for rid, row in all_requests.items() if row['case'] in cases}
+    analysis.require(len(selected) == plan['requests_per_model'], 'Invalid frozen request set.')
+    return all_requests, selected
+
+
+def counts_only(files, assignments, selected):
+    counts = {}
+    for model, paths in files.items():
+        seen = set()
+        for path in paths:
+            for row in analysis.lines(path):
+                rid = row['request']
+                analysis.require(rid in assignments and row.get('model') == model,
+                                 f'Unexpected model or request in {path}.')
+                if rid in selected:
+                    analysis.require(rid not in seen, f'Duplicate receipt for {model}/{rid}.')
+                    analysis.require(row.get('prompt_sha256') == assignments[rid]['prompt_sha256'],
+                                     f'Prompt hash mismatch for {model}/{rid}.')
+                    analysis.require(row.get('kind') in ('valid', 'invalid'),
+                                     f'Expected a terminal receipt for {model}/{rid}.')
+                    seen.add(rid)
+        counts[model] = len(seen)
+    return counts
+
+
+def verify_source(model, path, batches):
+    provider = PROVIDERS[model]
+    if provider in ('astra', 'luna'):
+        return {'interface': 'Codex isolated respondent', 'reasoning_effort': 'low'}
+    folder = path.parent
+    settings_file = folder / 'settings.json'
+    settings = json.loads(settings_file.read_text())
+    endpoint = settings['endpoint']
+    u = urlsplit(endpoint)
+    analysis.require(u.scheme == 'https' and u.hostname and not u.username and not u.password and
+                     not u.query and u.path.endswith('/chat/completions'), 'Invalid hosted endpoint.')
+    if provider == 'deepseek':
+        analysis.require(endpoint == hosted.DEEPSEEK[1], 'Unregistered DeepSeek endpoint.')
+    analysis.require(folder.name in batches, 'Unregistered inference shard.')
+    batch = batches[folder.name]
+    analysis.require(hosted.recorded(folder, batch, model, endpoint) == len(batch),
+                     f'Incomplete or relocated shard {folder.name}.')
+    return {'interface': 'Modal chat completions', 'endpoint': endpoint,
+            'settings_sha256': analysis.digest(settings_file)}
+
+
+def seal(root, study, planfile, stage, files, selected, output):
+    """Snapshot only the selected raw replies and verify the recorded inference provenance."""
+    plan = json.loads(planfile.read_text())
+    family, _, batch_list = hosted.get_lanes(stage)
+    batches = dict(batch_list)
+    sessions = {}
+    if family == 'deadline':
+        sessions = analysis.index(study / 'isolated_schedule.jsonl', 'request')
+    sources_manifest, specs = {}, []
+    merged = output / 'locked_predictions'
+    merged.mkdir()
+    for model in plan['models']:
+        provider = PROVIDERS[model]
+        target = merged / (provider + '.jsonl')
+        echoes = Counter()
+        model_sources = []
+        endpoints = set()
+        seen = set()
+        with target.open('xb') as dest:
+            for path in files[model]:
+                proof = verify_source(model, path, batches)
+                if 'endpoint' in proof:
+                    endpoints.add(proof['endpoint'])
+                log_hash = sha256()
+                used = 0
+                with path.open('rb') as raw:
+                    for line in raw:
+                        if not line.strip():
+                            continue
+                        rec = json.loads(line)
+                        rid = rec['request']
+                        if rid not in selected:
+                            continue
+                        analysis.require(rid not in seen, 'Duplicate terminal receipt in snapshot.')
+                        seen.add(rid)
+                        if provider in ('astra', 'luna'):
+                            analysis.require(rec.get('session') == sessions[rid]['session'] and
+                                             rec.get('interface') == 'Codex isolated respondent' and
+                                             rec.get('reasoning_effort') == 'low' and
+                                             isinstance(rec.get('raw'), str) and rec['raw'].strip(),
+                                             f'Unverifiable isolated response: {model}/{rid}.')
+                        else:
+                            analysis.require(isinstance(rec.get('http'), int) and 200 <= rec['http'] < 300,
+                                             f'No terminal HTTP response for {model}/{rid}.')
+                            returned = rec.get('returned_model')
+                            if returned:
+                                analysis.require(returned in (model, model.rsplit('/',1)[-1]),
+                                                 f'Provider returned unexpected model {returned!r} for {model}.')
+                            echoes[returned or '(not echoed)'] += 1
+                        dest.write(line)
+                        log_hash.update(line)
+                        used += 1
+                model_sources.append(dict(path=path.relative_to(root).as_posix(), selected_rows=used,
+                                          selected_bytes_sha256=log_hash.hexdigest(), **proof))
+        analysis.require(seen == selected and len(endpoints)<=1, f'Changed coverage or endpoint: {model}.')
+        sources_manifest[model] = {'sources': model_sources, 'model_ids_echoed': dict(echoes),
+                                   'snapshot_sha256': analysis.digest(target)}
+        specs.append(f'{model}={target}')
+    return sources_manifest, specs
+
+
+def grade(stage, check=False, root=ROOT):
+    family, planname, resultname = STAGES[stage]
+    study = root / 'runs' / family
+    planfile, final = study / planname, study / resultname
+    plan = json.loads(planfile.read_text())
+    assignments, expected = selected_ids(study, plan)
+    files = {model: sources(root, family, model, stage) for model in plan['models']}
+    totals = counts_only(files, assignments, expected)
+    opened = all(n == len(expected) for n in totals.values())
+    status = dict(cohort=stage, requests_per_model=len(expected), received=totals,
+                  state='ready' if opened else 'awaiting_predictions')
+    if not opened or check:
+        print(packed(status))
+        return opened
+    if final.exists():
+        proof=json.loads((final/'source_proof.json').read_text())
+        analysis.require(analysis.digest(planfile)==proof['scoring_plan_sha256'], 'Scoring plan changed after publication.')
+        for f,d in proof['outputs_sha256'].items():
+            analysis.require(analysis.digest(final/f)==d, f'Published file changed: {f}.')
+        for model, source in proof['models'].items():
+            for part in source['sources']:
+                h=sha256()
+                n=0
+                with (root/part['path']).open('rb') as inp:
+                    for line in inp:
+                        if line.strip() and json.loads(line)['request'] in expected:
+                            h.update(line)
+                            n+=1
+                analysis.require(h.hexdigest()==part['selected_bytes_sha256'] and n==part['selected_rows'],
+                                 f"Published source changed: {part['path']}.")
+        status.update(state='already_published', output=str(final.relative_to(root)))
+        print(packed(status))
+        return True
+
+    from hosted_brief import publish
+    from hosted_diagnostics import produce, appendix, landing_page
+    with TemporaryDirectory(dir=study) as folder:
+        temp = Path(folder)
+        proof, logs = seal(root, study, planfile, stage, files, expected, temp)
+        scored = temp / 'scored'
+        analysis.score(SimpleNamespace(frame=study/'frame', plan=planfile, log=logs, output_dir=scored))
+        (temp / 'locked_predictions').rename(scored / 'locked_predictions')
+        files={model: scored / 'locked_predictions' / (PROVIDERS[model]+'.jsonl') for model in plan['models']}
+        diagnostics=produce(scored, json.loads((scored/'results.json').read_text()), files)
+        with (scored/'report.md').open('a') as report:
+            report.write(appendix(diagnostics))
+        (scored/'README.md').write_text(landing_page(json.loads((scored/'results.json').read_text()),diagnostics))
+        publish(scored, stage, diagnostics)
+        checks = {p.relative_to(scored).as_posix(): analysis.digest(p) for p in sorted(scored.rglob('*')) if p.is_file()}
+        analysis.write_json(scored/'source_proof.json', dict(scoring_plan_sha256=analysis.digest(planfile),
+                                                            cohort=stage, models=proof, outputs_sha256=checks))
+        scored.rename(final)
+    status.update(state='published', output=str(final.relative_to(root)))
+    print(packed(status))
+    return True
+
+
+if __name__ == '__main__':
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('stage', choices=[*STAGES, 'all'])
+    ap.add_argument('--check',action='store_true', help='Only count receipt IDs and verify prompt hashes. Never grade.')
+    ap.add_argument('--require-complete',action='store_true',help='Exit 3 if any requested cohort is outstanding.')
+    args=ap.parse_args()
+    stages=list(STAGES) if args.stage=='all' else [args.stage]
+    outcomes=[grade(stage,args.check) for stage in stages]
+    if args.require_complete and not all(outcomes):
+        raise SystemExit(3)
