@@ -1,0 +1,43 @@
+name: Score Claude on the original 345 offers
+on:
+  push:
+    paths: [".github/workflows/claude-test.yml"]
+  workflow_run:
+    workflows: ["Validate Claude Opus on blinded development offers"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      max_usd:
+        description: Maximum Anthropic spend including development
+        required: false
+        default: "10"
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-claude-345-v1
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Run fixed five-example benchmark and replay the answers
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CAP: ${{ inputs.max_usd || '10' }}
+        run: |
+          set -euo pipefail
+          if ! test -f runs/claude/dev/predictions.jsonl; then echo 'Awaiting completed development run.'; exit 0; fi
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          python3 -m venv "$RUNNER_TEMP/claude-score"
+          py="$RUNNER_TEMP/claude-score/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          "$py" benchmark/claude_eval.py qualify
+          for stage in stage20 deadline; do
+            "$py" -u benchmark/claude_eval.py run --stage "$stage" --max-dollars "$CLAUDE_CAP"
+            "$py" benchmark/claude_eval.py score --stage "$stage"
+          done
