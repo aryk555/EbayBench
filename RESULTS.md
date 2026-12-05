@@ -70,6 +70,8 @@ Selected setting: direct32768. [Development replay](runs/format-repair/standalon
 
 [GLM history length, 30 offers from 10 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md)
 
+[GLM history length, 201 offers from 67 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/67-sellers/README.md)
+
 ## How many examples help?
 
 The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions from each of the same two sellers. A first checkpoint uses 30 of those offers. The change in the real-minus-similar advantage measures whether learning more about this particular person improves the prediction.
