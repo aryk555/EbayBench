@@ -50,15 +50,18 @@ jobs:
           repo = os.environ['GITHUB_REPOSITORY']
           events = collections.defaultdict(lambda: collections.defaultdict(list))
           seen = set()
+          file_sources = {}
           counts = collections.Counter()
           unread = []
           modal = re.compile(rb'(?i)([a-z0-9][a-z0-9-]*?)--[a-z0-9.-]+\.modal\.(?:direct|run)\b')
           email = re.compile(rb'(?i)\b[a-z0-9._%+-]+@([a-z0-9.-]+\.[a-z]{2,})\b')
           home = re.compile(rb'(?:/Users/|/home/|C:\\Users\\)([a-zA-Z0-9_.-]+)/')
-          tokens = re.compile(rb'(?i)\b(?:sk-(?:ant-|proj-|svcacct-|or-v1-)?[a-z0-9_-]{25,}|(?:ak|as)-[a-z0-9_-]{22,}|gh[pousr]_[a-z0-9]{30,}|github_pat_[a-z0-9_]{40,}|(?:AKIA|ASIA)[A-Z0-9]{16}|gsk_[a-z0-9]{30,}|hf_[a-z0-9]{24,}|AIza[\w-]{35}|xox[baprs]-[a-z0-9-]{15,}|eyJ[\w-]{12,}\.eyJ[\w-]{12,}\.[\w-]{12,}|-----BEGIN (?:RSA |OPENSSH |DSA |EC |ENCRYPTED )?PRIVATE KEY-----)')
+          tokens = re.compile(rb'(?i)\b(?:sk-(?:ant-|proj-|svcacct-|or-v1-)?[a-z0-9_-]{25,}|(?:ak|as|wk|ws)-[a-z0-9_-]{16,}|wk-[a-z0-9_-]{6,}\.ws-[a-z0-9_-]{8,}|gh[pousr]_[a-z0-9]{30,}|github_pat_[a-z0-9_]{40,}|(?:AKIA|ASIA)[A-Z0-9]{16}|gsk_[a-z0-9]{30,}|hf_[a-z0-9]{24,}|AIza[\w-]{35}|xox[baprs]-[a-z0-9-]{15,}|eyJ[\w-]{12,}\.eyJ[\w-]{12,}\.[\w-]{12,}|-----BEGIN (?:RSA |OPENSSH |DSA |EC |ENCRYPTED )?PRIVATE KEY-----)')
           basic = re.compile(rb'(?i)(?:https?://[^\s/@:]+:[^\s/@]{6,}@|(?:authorization.{0,9}bearer|x-api-key[\x22\x27: =]{1,8})\s+[a-z0-9_./+-]{18,})')
           slug = next(iter(modal.findall(Path('benchmark/hosted.py').read_bytes())), b'')
           owner_parts = [slug, slug.rstrip(b'0123456789')] if slug else []
+          street = re.compile(rb'\b\d{1,6}\s+(?:[A-Z][a-zA-Z\x27.-]*\s+){1,4}(?:Street|Road|Avenue|Lane|Boulevard|Drive|Terrace|Highway|Parkway|Court|Circle)\b')
+          address_label = re.compile(rb'(?i)\b(?:residential|mailing|street|home|billing|postal) (?:address|zip(?: code)?)\b')
           def notice(kind, scope, name):
               v = events[scope][kind]
               if name not in v: v.append(name)
@@ -66,20 +69,21 @@ jobs:
               return sp.check_output(args, stderr=sp.DEVNULL, **kwargs)
           def read_api(path):
               return json.loads(cmd('gh','api',path))
-          def capture(data, dest, suffix=''):
+          def capture(data, dest, suffix='', source=''):
               file = scan / dest / (hashlib.sha256(data).hexdigest() + suffix)
               file.parent.mkdir(exist_ok=True)
               if not file.exists(): file.write_bytes(data)
+              file_sources.setdefault(file.name, source)
           def check(data, scope, name, disk=False):
               counts[scope] += 1
-              for label,rx in [('credential pattern',tokens),('embedded authorization',basic),('account-specific deployment',modal)]:
+              for label,rx in [('credential pattern',tokens),('embedded authorization',basic),('account-specific deployment',modal),('street-address candidate',street),('address field',address_label)]:
                   if rx.search(data): notice(label,scope,name)
               matches = email.findall(data)
               if any(v.lower() not in (b'users.noreply.github.com',b'example.com',b'example.org',b'example.net',b'users.noreply.gitlab.com') for v in matches):
                   notice('email candidate',scope,name)
               if any(v.lower() not in (b'runner',b'agent',b'ubuntu',b'vagrant',b'linuxbrew') for v in home.findall(data)): notice('personal home path',scope,name)
               if owner_parts and any(x in data.lower() for x in owner_parts if len(x)>4): notice('workspace owner identifier',scope,name)
-              if disk: capture(data,'objects',Path(name).suffix if len(Path(name).suffix)<10 else '')
+              if disk: capture(data,'objects',Path(name).suffix if len(Path(name).suffix)<10 else '', source=name)
           def content(data, scope, name, disk=False):
               key = (scope,hashlib.sha256(data).digest())
               if key in seen: return
@@ -152,16 +156,23 @@ jobs:
               check((release['name']+'\n'+release['body']).encode(),'release metadata',release['tag_name'],True)
               for asset in release['assets']:
                   name=release['tag_name']+'/'+asset['name']
-                  content(download(f"repos/{repo}/releases/assets/{asset['id']}"),'release assets',name,True)
+                  try: payload=download(f"repos/{repo}/releases/assets/{asset['id']}")
+                  except sp.CalledProcessError:
+                      unread.append(['release assets',str(asset['id']),'unavailable']); continue
+                  content(payload,'release assets',name,True)
           for a in read_api(f'repos/{repo}/actions/artifacts?per_page=100')['artifacts']:
               if not a['expired']:
-                  content(download(f"repos/{repo}/actions/artifacts/{a['id']}/zip"),'action artifacts',a['name'],True)
+                  try: payload=download(f"repos/{repo}/actions/artifacts/{a['id']}/zip")
+                  except sp.CalledProcessError:
+                      unread.append(['action artifacts', str(a['id']), 'unavailable']); continue
+                  content(payload,'action artifacts',a['name'],True)
           for run in read_api(f'repos/{repo}/actions/runs?per_page=100')['workflow_runs']:
               if run['status']!='completed': continue
               try: logs=download(f"repos/{repo}/actions/runs/{run['id']}/logs")
               except sp.CalledProcessError:
                   unread.append(['actions logs',str(run['id']),'unavailable']); continue
               content(logs,'actions logs',str(run['id']),True)
+          (tmp/'scan-source.json').write_text(json.dumps(file_sources))
           for scope, kinds in events.items():
               for kind, names in kinds.items():
                   print('AUDIT',json.dumps([scope,kind,len(names),names[:5]]),flush=True)
@@ -176,5 +187,6 @@ jobs:
           from pathlib import Path
           rows=json.loads((Path(os.environ['RUNNER_TEMP'])/'findings.json').read_text()) or []
           print('GITLEAKS',len(rows),dict(collections.Counter(x['RuleID'] for x in rows)))
-          for row in rows[:35]: print('CANDIDATE',row['RuleID'],Path(row['File']).name,row['StartLine'])
+          sources=json.loads((Path(os.environ['RUNNER_TEMP'])/'scan-source.json').read_text())
+          for row in rows[:100]: print('CANDIDATE',row['RuleID'],sources.get(Path(row['File']).name,'unknown'),row['StartLine'])
           PY
