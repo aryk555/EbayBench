@@ -1,0 +1,14 @@
+{
+  "verified_targets": 2934,
+  "verified_independent_sellers": 978,
+  "verified_source_negotiations": 16615,
+  "verified_raw_offer_rows": 22009,
+  "verified_prompt_hashes": 9204,
+  "frozen_source_sha256": {
+    "answer_key.jsonl": "8830a1f8ad57b2e97685bf183332aeb6183d78a9c0e47bccab1a6e54fb72b55a",
+    "assignments.jsonl": "4e47a807b778f58a2320145480fa94b6ad0f568399e585f35522b46016a0bf54",
+    "history_links.jsonl": "e14d8f73a4d8df9ba4117012368c2ce909faf8016dc6abc007bc0e7d56b4ff15",
+    "history_records.jsonl": "62b123761bf4dad46587b80cdac4a08329202e846064af12fb6bb8798598eeec",
+    "requests.jsonl": "fbf793ac1208adceb651e8131e9ff0cee5bd6227c902627b140bd3378923780c"
+  }
+}

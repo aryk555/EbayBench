@@ -53,3 +53,17 @@ The cache is fingerprinted against both source files and selected scope. Fresh p
 The 800,000-listing, 4.8-million-event freeze selected 115 new test sellers, each with three separate targets, giving 1,035 requests per model. It had zero eligible deep sellers after the prior-pilot and separate-donor exclusions. Its disjoint dev set contains 160 requests for 52 sellers. Direct checks against the original CSV rows revalidated 1,741 source negotiations, 2,246 event rows, all 345 test answers and all 1,035 model prompt hashes. This is a bounded contingency frame. The earlier, less restrictive census and the 2,000-seller full design are separately documented.
 
 The expanded prefix frame joins all 47,377,200 event rows against the same 800,000 listings. Excluding the bounded run’s 115 test sellers yielded 978 new sellers and 2,934 held-out offers. Of these, 67 sellers contributed 201 offers eligible for the 20-example comparison. The total is 9,204 requests per model. The three five-example/no-history arms each cover 2,934 offers. The two additional 20-example arms each cover 201. The 596 matched sellers supported up to 33 targets each. These counts describe the available sample before model execution. To keep a later confirmatory test independent of any scored expanded frame, repeat `--exclude-previous-frame` with that frozen frame’s directory.
+
+## Verify the frozen release
+
+The bounded frame's sampler is in commit `cfb7729`. The expanded frame's sampler is in commit `cfee29a`. These versions reproduce the script hashes in their manifests. For an independent check, the current audit reloads the source CSV rows for every negotiation used, reconstructs the first buyer offer and real reply with the documented status decoder, and verifies each blinded prompt, assignment, case and historical sequence. The audit reads the source-row limits in the frame's manifest.
+
+```sh
+python3 benchmark/audit_frame.py runs/expanded/frame \
+  --listings raw/length_lists_prefix.gz --threads raw/anon_bo_threads.csv.gz \
+  --output runs/expanded/frame_audit.json
+```
+
+The source uses anonymized item, seller and negotiation identifiers. Seven negotiation IDs in the expanded historical records occur under multiple sellers. Its frozen links uniquely identify each record by seller and negotiation ID together. The full sampler explicitly records seller, listing and negotiation for every historical link.
+
+The authors describe the records as de-identified and cleared for public release for research. They request citation to Backus, Blake, Larsen and Tadelis (2020), “Sequential Bargaining in the Field: Evidence from Millions of Online Interactions,” *Quarterly Journal of Economics*. The study package includes derived research extracts. Download the upstream archives separately. [NBER data-use notice](https://www.nber.org/research/data/best-offer-sequential-bargaining) · [Published article](https://doi.org/10.1093/qje/qjaa003)

@@ -286,6 +286,8 @@ def freeze(db,directory,role,groups,donors,ingest,args,exclusion):
                 keys.append(dict(case=cid,**{v:t[v] for v in COLUMNS},stratum=label,weight=len(groups[label])/len(pool)))
                 links.append(dict(case=cid,donor=donor,own=[r['thread'] for r in own],matched=[r['thread'] for r in other],
                                   log_ask_distance=dp,offer_ask_ratio_distance=dr))
+                if args.kind=='full':
+                    links[-1].update(own_items=[r['item'] for r in own],matched_items=[r['item'] for r in other])
                 arms=[('none',[]),('own5',own[-5:]),('matched5',other[-5:])]
                 if k==20:arms += [('own20',own),('matched20',other)]
                 for arm,rows in arms:
