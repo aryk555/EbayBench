@@ -1,0 +1,134 @@
+name: Qualify and evaluate standalone GLM
+on:
+  push:
+    paths: [".github/workflows/standalone-glm.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-standalone-glm-v1
+  cancel-in-progress: false
+env:
+  MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    outputs:
+      profile: ${{ steps.selected.outputs.profile }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Install grading dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/glm-tools"
+          "$RUNNER_TEMP/glm-tools/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5
+          echo "$RUNNER_TEMP/glm-tools/bin" >> "$GITHUB_PATH"
+      - name: Replay GLM development and qualify the registered extension if needed
+        run: |
+          set -euo pipefail
+          test -f runs/format-repair/standalone-glm/plan.json
+          for try in 1 2 3; do
+            if python3 -u benchmark/standalone_glm.py qualify; then break; fi
+            bash benchmark/publish_format.sh standalone-glm
+            if test "$try" = 3; then exit 1; fi
+            sleep 20
+          done
+          bash benchmark/publish_format.sh standalone-glm
+      - name: Expose development selection
+        id: selected
+        run: echo "profile=$(python3 benchmark/standalone_glm.py selected)" >> "$GITHUB_OUTPUT"
+
+  checkpoint:
+    needs: qualify
+    if: needs.qualify.outputs.profile != 'unqualified'
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [stage20, length30]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Install scoring and reporting packages
+        run: |
+          python3 -m venv "$RUNNER_TEMP/glm-tools"
+          "$RUNNER_TEMP/glm-tools/bin/python" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          echo "$RUNNER_TEMP/glm-tools/bin" >> "$GITHUB_PATH"
+      - name: Collect and score the frozen checkpoint
+        env:
+          LANE: ${{ matrix.lane }}
+        run: |
+          set -euo pipefail
+          for try in 1 2 3 4; do
+            if python3 -u benchmark/standalone_glm.py collect --lane "$LANE" --jobs 4 --publish-shards; then break; fi
+            if test "$try" = 4; then exit 1; fi
+            sleep 30
+          done
+          python3 benchmark/standalone_glm.py score --lane "$LANE"
+          bash benchmark/publish_format.sh standalone-glm
+
+  expand:
+    needs: checkpoint
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: deadline, part: 0, parts: 1}
+          - {lane: length201, part: 0, parts: 1}
+          - {lane: expanded, part: 0, parts: 8}
+          - {lane: expanded, part: 1, parts: 8}
+          - {lane: expanded, part: 2, parts: 8}
+          - {lane: expanded, part: 3, parts: 8}
+          - {lane: expanded, part: 4, parts: 8}
+          - {lane: expanded, part: 5, parts: 8}
+          - {lane: expanded, part: 6, parts: 8}
+          - {lane: expanded, part: 7, parts: 8}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Install scoring and reporting packages
+        run: |
+          python3 -m venv "$RUNNER_TEMP/glm-tools"
+          "$RUNNER_TEMP/glm-tools/bin/python" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          echo "$RUNNER_TEMP/glm-tools/bin" >> "$GITHUB_PATH"
+      - name: Extend complete checkpoints, publishing each finished shard
+        env:
+          LANE: ${{ matrix.lane }}
+          PART: ${{ matrix.part }}
+          PARTS: ${{ matrix.parts }}
+        run: |
+          set -euo pipefail
+          for try in 1 2 3 4; do
+            if python3 -u benchmark/standalone_glm.py collect --lane "$LANE" --part "$PART" --parts "$PARTS" --jobs 4 --publish-shards; then break; fi
+            if test "$try" = 4; then exit 1; fi
+            sleep 30
+          done
+          # Recover any last shard committed locally during an earlier push race.
+          for try in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then break; fi
+            if test "$try" = 5; then exit 1; fi
+            sleep "$((try*2))"
+          done
+          if test "$LANE" != expanded; then
+            python3 benchmark/standalone_glm.py score --lane "$LANE"
+            bash benchmark/publish_format.sh standalone-glm
+          fi
+
+  expanded-report:
+    needs: expand
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Grade all expanded GLM receipts with seller-clustered intervals
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/glm-tools"
+          "$RUNNER_TEMP/glm-tools/bin/python" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          "$RUNNER_TEMP/glm-tools/bin/python" benchmark/standalone_glm.py score --lane expanded
+          bash benchmark/publish_format.sh standalone-glm
