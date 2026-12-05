@@ -1,0 +1,45 @@
+name: Run corrected format on all 2934 additional offers
+on:
+  workflow_run:
+    workflows: ["Validate and rerun the decision output format"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  infer:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 310
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [deepseek, qwen, kimi, glm]
+    concurrency:
+      group: ebaybench-corrected-expanded-${{ matrix.model }}
+      cancel-in-progress: false
+    env:
+      QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+      QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Run only the development-qualified common setting
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.model }}
+        run: |
+          set -euo pipefail
+          cfg=$(python3 benchmark/format_lane.py selected)
+          if test "$cfg" = pending; then echo 'Awaiting a common qualified setting.'; exit 0; fi
+          test -f "runs/format-repair/test/$cfg/$MODEL/deadline/deadline-status.json"
+          for try in 1 2 3 4 5 6 7 8; do
+            jobs=3
+            if test -f "runs/hosted/$MODEL/expanded/expanded-status.json" && python3 -c 'import json,sys;sys.exit(json.load(open(sys.argv[1]))["phase"]!="complete")' "runs/hosted/$MODEL/expanded/expanded-status.json"; then jobs=12; fi
+            result=0
+            python3 -u benchmark/format_lane.py test --provider "$MODEL" --cohort expanded --jobs "$jobs" || result=$?
+            bash benchmark/publish_format.sh "test/$cfg/$MODEL"
+            if test "$result" = 0; then exit 0; fi
+            sleep 25
+          done
+          exit 1
