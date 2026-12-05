@@ -1,0 +1,62 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "claude-opus-5-5": {
+      "arms": {
+        "none": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "end_turn": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "matched5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "end_turn": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "own5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "end_turn": 345
+          },
+          "invalid_finish_reasons": {}
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 345,
+          "correct_left": 267,
+          "correct_right": 207,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 17.391304347826086,
+          "bootstrap_95_pp": [
+            10.434782608695652,
+            24.065217391303715
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 345,
+          "correct_left": 267,
+          "correct_right": 112,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 44.927536231884055,
+          "bootstrap_95_pp": [
+            37.10144927536232,
+            52.46376811594203
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}
