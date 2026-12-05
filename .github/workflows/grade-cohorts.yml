@@ -2,7 +2,7 @@ name: Score completed benchmark cohorts
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["EbayBench", "Run funded benchmark", "Output limit sensitivity"]
+    workflows: ["EbayBench", "Run funded benchmark", "Output limit sensitivity", "Resume Qwen benchmark API requests", "Run Kimi and GLM on the frozen offers"]
     types: [completed]
   push:
     paths: [".github/workflows/grade-cohorts.yml"]
