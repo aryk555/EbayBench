@@ -136,27 +136,41 @@ def make(output,rev,verify):
         summary={'git_commit':commit,'verified_readout_directories':publications,
                  'upstream_data':'Official NBER archives are external. The release contains compact derived frames and selected pilot audit rows.'}
         (stage/'RELEASE.json').write_text(json.dumps(summary,indent=2)+'\n')
-        readout='runs/deadline/stage20_four_models_results'
+        # Prefer an independently verified multi-model result using the corrected format.
+        preferred = [
+            'runs/format-repair/results/direct/three_direct_expanded_results',
+            'runs/format-repair/results/direct/five_direct_deadline_results',
+            'runs/format-repair/results/direct/modal_only_deadline_results',
+            'runs/format-repair/results/direct/five_direct_stage20_results',
+            'runs/deadline/six_stage20_results',
+            'runs/deadline/stage20_four_models_results',
+        ]
+        readout = next(name for name in preferred if name in publications)
+        headline = json.loads((stage / readout / 'results.json').read_text())
+        nmodels, offers, sellers = len(headline['models']), headline['offers'], headline['sellers']
+        serving = 'corrected response format' if '/direct/' in readout else 'original serving configuration' 
         latest='\n'.join(f'- [{p}/]({p}/)' for p in publications)
         start=f"""# EbayBench offline release
 
-The primary four-model checkpoint has 720 predictions on 60 opening offers made to 20 real sellers. Each model saw five earlier decisions by the real seller, five from a matched seller, or no examples. The human seller's recorded action is the answer key.
+The featured {serving} comparison includes {nmodels} models, {offers:,} opening offers and {sellers:,} real sellers. Each model saw five earlier decisions by the real seller, five from a matched seller, or no examples. The human seller's recorded action is the answer key.
 
-[Two-page report]({readout}/report.pdf) · [Full results and truncation analysis]({readout}/README.md) · [Accuracy graph]({readout}/accuracy.png) · [One-minute demonstration](docs/demo-stage20.mp4)
+[Two-page report]({readout}/report.pdf) · [Scoring and output validity]({readout}/README.md) · [Accuracy graph]({readout}/accuracy.png) · [Original pilot demonstration](docs/demo-stage20.mp4)
 
 ## Reproduce the scores offline
 
 Use Python 3.11+ and install the reporting dependencies once. From the extracted EbayBench directory run:
 
 ```sh
-python3 -m pip install numpy reportlab pypdf pypdfium2 Pillow
+python3 -m pip install -r benchmark/report-requirements.txt
 python3 benchmark/grade_hosted.py stage20 --require-complete
-python3 benchmark/readouts.py --check
+python3 benchmark/readouts.py
 ```
 
 The first grading command verifies the saved output hashes, reconstructs every selected original request body, checks the provider response envelopes and compares the sealed raw replies. To regenerate all stage-20 scores and charts, rename the existing publication directory and run the command again. The included case_scores.csv, numerical results JSON and structured invalid-output diagnostics reproduce from the same raw replies. PDF file metadata can vary across renders.
 
-The SHA256SUMS file covers every other packaged file. Run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. The source commit is `{commit}`. Git history, credentials, unscored partial model responses and upstream archives are omitted. Frozen unscored frames are supplied for future runs. The compact selected pilot source extracts permit auditing the original cases. The complete authors' codebook and source downloads are available on the [NBER data page](https://www.nber.org/research/data/best-offer-sequential-bargaining).
+The supplemental Modal history-length study has its own fixed roster and fresh calls at 5, 10, 15 and 20 examples. It uses 201 identical targets. See `runs/format-repair/history-length/plan.json` and the `results/` subdirectory for any completed checkpoints.
+
+The SHA256SUMS file covers every other packaged file. Run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. The source commit is `{commit}`. The archive excludes Git history, credentials and the large upstream downloads. Each published result identifies its sealed inputs. Frozen unscored frames are supplied for future runs. The compact selected pilot source extracts permit auditing the original cases. The complete authors' codebook and source downloads are available on the [NBER data page](https://www.nber.org/research/data/best-offer-sequential-bargaining).
 
 ## Published source-verified readouts
 
