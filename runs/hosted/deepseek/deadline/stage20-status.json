@@ -3,14 +3,14 @@
   "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
   "frame_sha256": "8a5c7965d39749a1f00035da2820e46610a677e689953ff532f9508e00c269b9",
   "github_run_attempt": "1",
-  "github_run_id": "47560222179",
-  "github_sha": "07299060b9939e759b1b3f990248636ec1feae9b",
+  "github_run_id": "47560537312",
+  "github_sha": "7c90c5ec4a9eb8380457d5732c85ae1b13392c85",
   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "outstanding": 143,
-  "phase": "interrupted",
+  "outstanding": 0,
+  "phase": "complete",
   "planned": 180,
   "shards": 3,
   "task": "deepseek",
-  "terminal": 37,
-  "utc": "2026-12-05T19:33:31.323962+00:00"
+  "terminal": 180,
+  "utc": "2026-12-05T19:37:49.907513+00:00"
 }

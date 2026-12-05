@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "provider": "modal",
+  "utc": "2026-12-05T19:37:49.863411+00:00",
+  "planned": 60,
+  "terminal": 60,
+  "valid": 33,
+  "invalid": 27,
+  "pending": 0,
+  "session_terminal_per_minute": 104.84,
+  "remaining_minutes_at_session_rate": 0.0
+}
