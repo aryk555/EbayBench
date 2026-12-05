@@ -3,12 +3,14 @@ import argparse
 from collections import Counter
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
 
 import hosted
-from infer import packed
+from infer import answer, body, packed, sha
+from predict import prompt, validate
 
 BASE = hosted.RUNS / "format-repair"
 MODELS = ("deepseek", "qwen", "kimi", "glm")
@@ -81,6 +83,34 @@ def selected():
         if not all(p.exists() for p in files):
             return None
         if all(json.loads(p.read_text())["passed"] for p in files):
+            cards, assignment = sample_dev()
+            prompts = {c["request"]: prompt(c) for c in cards}
+            for provider, path in zip(MODELS,files):
+                record = json.loads(path.read_text())
+                config = json.loads((path.parent/"settings.json").read_text())
+                mode, cap = OPTIONS[name]
+                if (config["output_mode"],config["max_output_tokens"],config["temperature"]) != (mode,cap,0):
+                    raise ValueError("Development settings do not match selection.")
+                seen, counts = set(), Counter()
+                for row in hosted.rows(path.parent/"predictions.jsonl"):
+                    rid = row["request"]
+                    if rid in seen or rid not in prompts or row["model"]!=record["model"]:
+                        raise ValueError("Development roster or model changed.")
+                    seen.add(rid)
+                    if row["prompt_sha256"]!=sha(prompts[rid]) or row["sent_body_sha256"]!=sha(packed(body(config,prompts[rid]))):
+                        raise ValueError("Development request digest mismatch.")
+                    try:
+                        raw = answer(json.loads(row["provider_body"]),config["api"])
+                        validate(raw)
+                        valid = True
+                    except (TypeError,ValueError,KeyError,IndexError):
+                        valid = False
+                    if (row["kind"]=="valid")!=valid:
+                        raise ValueError("Development response replay failed.")
+                    if valid:
+                        counts[assignment[rid]]+=1
+                if seen!=set(prompts) or dict(counts)!=record["valid_per_arm"] or sum(counts.values())<89:
+                    raise ValueError("Development qualification file disagrees with original responses.")
             return name
     return None
 
@@ -91,13 +121,23 @@ def test(provider, stage, jobs):
         raise SystemExit("No common development-qualified response configuration.")
     family, _, groups = hosted.get_lanes(stage)
     base = BASE / "test" / profile / provider / family
-    for name, batch in groups:
+    for position, (name, batch) in enumerate(groups, 1):
         out = base / name
-        if evaluate(provider, profile, batch, out, jobs=jobs):
+        capacity = jobs
+        sibling = hosted.RUNS/"hosted"/provider/"expanded/expanded-status.json"
+        if stage=="expanded" and sibling.exists() and json.loads(sibling.read_text()).get("phase")=="complete":
+            capacity = max(capacity,12)
+        if evaluate(provider, profile, batch, out, jobs=capacity):
             raise SystemExit("Incomplete API shard; first returned replies were retained.")
         rows = list(hosted.rows(out / "predictions.jsonl"))
         if {r["request"] for r in rows} != {r["request"] for r in batch} or len(rows) != len(batch):
             raise ValueError("Incomplete shard or duplicate request.")
+        if stage=="expanded" and position%5==0 and os.getenv("GITHUB_ACTIONS")=="true":
+            hosted.save(base/"progress.json",hosted.stamp(dict(
+                stage=stage, profile=profile, provider=provider,
+                receipts=sum(len(items) for _,items in groups[:position]))))
+            subprocess.run(["bash",str(hosted.ROOT/"benchmark/publish_format.sh"),
+                            f"test/{profile}/{provider}"],check=True,cwd=hosted.ROOT)
     hosted.save(base / (stage + "-status.json"), hosted.stamp(dict(
         stage=stage, profile=profile, provider=provider, state="complete", receipts=sum(len(batch) for _, batch in groups))))
 
