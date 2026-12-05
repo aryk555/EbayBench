@@ -264,7 +264,8 @@ def load_observed(plan, frame, logs):
             "The full scoring frame has unexpected seller counts.",
         )
     require(
-        len(set(seller_counts.values())) == 1,
+        len(set(seller_counts.values())) == 1 or (plan["scope"] == "checkpoint" and
+            "schedule_sha256" in plan and max(seller_counts.values()) <= 3),
         "Each seller in the scored cohort must have the same number of targets.",
     )
     return keys, parsed, by_case, prompts, fingerprints
@@ -328,10 +329,11 @@ class SellerBootstrap:
             self.strata[name] = indices, inverse, float(weights[indices[0]])
 
     def estimate(self, values, included, adjusted_tests=1):
-        # Each comparison includes every target of every included seller. All sellers
-        # contribute equal target counts, so resampling within stratum fixes the denominator.
+        # Sample whole sellers. A partial-dispatch checkpoint can give sellers
+        # different numbers of completed targets, so its sampled denominator varies.
         rng = np.random.default_rng(self.seed)
         boot = np.zeros(self.draws)
+        bootstrap_denominator = np.zeros(self.draws)
         total = 0.0
         numerator = 0.0
         n_sellers = 0
@@ -341,17 +343,25 @@ class SellerBootstrap:
                 continue
             require(subset.all(), "The contrast must include whole strata.")
             sums = np.bincount(groups, weights=values[indices]).astype(int)
-            support, freq = np.unique(sums, return_counts=True)
-            boot += unit_weight * (
-                rng.multinomial(len(sums), freq / freq.sum(), size=self.draws) @ support
-            )
+            sizes = np.bincount(groups)
+            if np.all(sizes == sizes[0]):
+                support, freq = np.unique(sums, return_counts=True)
+                boot += unit_weight * (
+                    rng.multinomial(len(sums), freq / freq.sum(), size=self.draws) @ support
+                )
+                bootstrap_denominator += unit_weight * len(indices)
+            else:
+                support, freq = np.unique(np.column_stack((sums, sizes)), axis=0, return_counts=True)
+                sample = rng.multinomial(len(sums), freq / freq.sum(), size=self.draws) @ support
+                boot += unit_weight * sample[:, 0]
+                bootstrap_denominator += unit_weight * sample[:, 1]
             numerator += unit_weight * sums.sum()
             total += unit_weight * len(indices)
             n_sellers += len(sums)
         if not total:
             return None
         out = dict(difference_pp=pct(numerator, total), offers=int(included.sum()), sellers=n_sellers)
-        estimates = boot * 100 / total
+        estimates = boot * 100 / bootstrap_denominator
         out["bootstrap_95_pp"] = np.quantile(estimates, [0.025, 0.975]).tolist()
         if adjusted_tests > 1:
             alpha = 0.05 / adjusted_tests
