@@ -1,0 +1,368 @@
+{
+  "protocol": "ebaybench-5-20/scoring-v1",
+  "scope": "checkpoint",
+  "accuracy_weighting": "observed checkpoint offers, equal weights",
+  "offers": 60,
+  "sellers": 20,
+  "actual_counts": {
+    "decline": 3,
+    "accept": 49,
+    "counter": 8
+  },
+  "actual_weighted_pct": {
+    "accept": 81.66666666666667,
+    "decline": 5.0,
+    "counter": 13.333333333333334
+  },
+  "strata": {
+    "standard": {
+      "offers": 60,
+      "sellers": 20
+    }
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "primary_model": "Qwen/Qwen3.8-2.4T-A95B",
+  "models": {
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "arms": {
+        "none": {
+          "correct": 3,
+          "total": 60,
+          "raw_accuracy_pct": 5.0,
+          "accuracy_pct": 5.0,
+          "gap_to_recorded_actions_pp": 95.0,
+          "invalid": 31,
+          "by_actual_action": {
+            "accept": {
+              "correct": 0,
+              "total": 49,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "decline": {
+              "correct": 1,
+              "total": 3,
+              "accuracy_pct": 33.333333333333336,
+              "weighted_accuracy_pct": 33.333333333333336
+            },
+            "counter": {
+              "correct": 2,
+              "total": 8,
+              "accuracy_pct": 25.0,
+              "weighted_accuracy_pct": 25.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 26,
+            "invalid": 31,
+            "decline": 3
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 2,
+              "median_abs_pct_ask": 3.12578144536134,
+              "mean_abs_pct_ask": 3.12578144536134
+            },
+            "shared_5": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 27,
+          "total": 60,
+          "raw_accuracy_pct": 45.0,
+          "accuracy_pct": 45.0,
+          "gap_to_recorded_actions_pp": 55.0,
+          "invalid": 27,
+          "by_actual_action": {
+            "accept": {
+              "correct": 26,
+              "total": 49,
+              "accuracy_pct": 53.06122448979592,
+              "weighted_accuracy_pct": 53.06122448979592
+            },
+            "decline": {
+              "correct": 0,
+              "total": 3,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "counter": {
+              "correct": 1,
+              "total": 8,
+              "accuracy_pct": 12.5,
+              "weighted_accuracy_pct": 12.5
+            }
+          },
+          "predicted_counts": {
+            "accept": 28,
+            "invalid": 27,
+            "counter": 3,
+            "decline": 2
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 1,
+              "median_abs_pct_ask": 6.265664160401002,
+              "mean_abs_pct_ask": 6.265664160401002
+            },
+            "shared_5": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 36,
+          "total": 60,
+          "raw_accuracy_pct": 60.0,
+          "accuracy_pct": 60.0,
+          "gap_to_recorded_actions_pp": 40.0,
+          "invalid": 21,
+          "by_actual_action": {
+            "accept": {
+              "correct": 34,
+              "total": 49,
+              "accuracy_pct": 69.38775510204081,
+              "weighted_accuracy_pct": 69.38775510204081
+            },
+            "decline": {
+              "correct": 1,
+              "total": 3,
+              "accuracy_pct": 33.333333333333336,
+              "weighted_accuracy_pct": 33.333333333333336
+            },
+            "counter": {
+              "correct": 1,
+              "total": 8,
+              "accuracy_pct": 12.5,
+              "weighted_accuracy_pct": 12.5
+            }
+          },
+          "predicted_counts": {
+            "invalid": 21,
+            "accept": 35,
+            "decline": 3,
+            "counter": 1
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 1,
+              "median_abs_pct_ask": 0.0,
+              "mean_abs_pct_ask": 0.0
+            },
+            "shared_5": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 15.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            -3.3333333333333335,
+            33.333333333333336
+          ],
+          "fixed": 16,
+          "spoiled": 7,
+          "unchanged_correctness": 37
+        },
+        "own5_minus_none": {
+          "difference_pp": 55.0,
+          "offers": 60,
+          "sellers": 20,
+          "bootstrap_95_pp": [
+            40.0,
+            68.33333333333333
+          ],
+          "fixed": 35,
+          "spoiled": 2,
+          "unchanged_correctness": 23
+        }
+      }
+    }
+  },
+  "cross_model": [],
+  "shared_across_models": {
+    "own5": {
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "n": 1,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 0.0
+      }
+    },
+    "own20": {
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      }
+    }
+  },
+  "illustrations_selected_after_scoring": [
+    {
+      "kind": "helped",
+      "model": "Qwen/Qwen3.8-2.4T-A95B",
+      "case": "034c34fe95807def32",
+      "target": {
+        "category": "Coins & Paper Money",
+        "ask": 85.95,
+        "offer": 75.0
+      },
+      "actual": {
+        "action": "accept",
+        "counter": null
+      },
+      "predictions": {
+        "none": {
+          "action": "counter",
+          "counter_price": 80.0
+        },
+        "own5": {
+          "action": "accept",
+          "counter_price": null
+        },
+        "matched5": {
+          "action": "invalid",
+          "counter_price": null
+        }
+      },
+      "history": {
+        "own5": {
+          "action_counts": {
+            "counter": 1,
+            "accept": 3,
+            "decline": 1
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 159.95,
+            "category": "Coins & Paper Money",
+            "counter": null,
+            "offer": 140.0
+          }
+        },
+        "matched5": {
+          "action_counts": {
+            "accept": 3,
+            "counter": 2
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 79.95,
+            "category": "Coins & Paper Money",
+            "counter": null,
+            "offer": 71.01
+          }
+        }
+      }
+    },
+    {
+      "kind": "misled",
+      "model": "Qwen/Qwen3.8-2.4T-A95B",
+      "case": "429242323dc34536e0",
+      "target": {
+        "category": "Toys & Hobbies",
+        "ask": 30.0,
+        "offer": 20.0
+      },
+      "actual": {
+        "action": "accept",
+        "counter": null
+      },
+      "predictions": {
+        "none": {
+          "action": "counter",
+          "counter_price": 25.0
+        },
+        "own5": {
+          "action": "invalid",
+          "counter_price": null
+        },
+        "matched5": {
+          "action": "accept",
+          "counter_price": null
+        }
+      },
+      "history": {
+        "own5": {
+          "action_counts": {
+            "counter": 1,
+            "accept": 3,
+            "decline": 1
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "counter",
+            "ask": 24.0,
+            "category": "Toys & Hobbies",
+            "counter": 20.0,
+            "offer": 15.0
+          }
+        },
+        "matched5": {
+          "action_counts": {
+            "accept": 5
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 35.0,
+            "category": "Toys & Hobbies",
+            "counter": null,
+            "offer": 22.0
+          }
+        }
+      }
+    }
+  ],
+  "donor_sensitivity": {
+    "donors": 30,
+    "largest_targets_per_donor": 4,
+    "largest_target_sellers_per_donor": 3,
+    "own5_minus_matched5_leave_one_donor_out": {
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "valid_deletions": 30,
+        "min_gain_pp": 9.25925925925926,
+        "max_gain_pp": 21.56862745098039
+      }
+    }
+  },
+  "scoring_plan_sha256": "6094a7bf26bfff2c94ca5347da499eb70e19d6720cea8fdece2901bff316dc93",
+  "log_fingerprints": {
+    "Qwen/Qwen3.8-2.4T-A95B": [
+      {
+        "file": "qwen.jsonl",
+        "sha256": "f69e1bc72a56c6b07b871244e10d199e16a4f48ca4030710f51443fb7a772441"
+      }
+    ]
+  }
+}

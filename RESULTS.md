@@ -1,0 +1,35 @@
+# EbayBench results
+
+Each submitted decision is compared with the historical seller's actual manual reply. Every model in a given cohort receives identical offers. Five prior decisions come either from the real seller or from a different seller in a similar category and price range. A missing entry below means an entire registered cohort has yet to be scored.
+
+[Design and data counts](docs/available-run.md) · [How the output format is being tested](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
+
+## Development-qualified response format
+
+Awaiting completed, verified predictions.
+
+## Original serving configuration
+
+The four Modal endpoints shared a 1,024-token generation budget. Invalid final replies score zero. Some models used the allowance on reasoning before returning a decision. These operational scores include the effect of that limit.
+
+| Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
+|---:|---|---:|---:|---:|
+| 345 | [DeepSeek Flash](runs/deadline/deepseek_deadline_results/README.md) | 210 / 164 / 26 | 240 / 215 / 107 | +13.3 pp (+6.7 to +20.0) |
+| 345 | [Qwen 3.8](runs/deadline/qwen_deadline_results/README.md) | 199 / 155 / 21 | 226 / 197 / 135 | +12.8 pp (+5.8 to +19.7) |
+| 345 | [Kimi K3.1 Pro](runs/deadline/kimi_deadline_results/README.md) | 212 / 175 / 65 | 250 / 237 / 249 | +10.7 pp (+3.5 to +18.0) |
+| 345 | [GLM 5.3 Flash](runs/deadline/glm_deadline_results/README.md) | 238 / 187 / 84 | 308 / 298 / 313 | +14.8 pp (+7.2 to +22.3) |
+| 60 | [Astra](runs/deadline/six_stage20_results/README.md) | 48 / 36 / 17 | 60 / 60 / 60 | +20.0 pp (+0.0 to +40.0) |
+| 60 | [Luna](runs/deadline/six_stage20_results/README.md) | 50 / 36 / 13 | 60 / 60 / 60 | +23.3 pp (+5.0 to +43.3) |
+| 60 | [DeepSeek Flash](runs/deadline/six_stage20_results/README.md) | 38 / 30 / 5 | 43 / 35 / 21 | +13.3 pp (-5.0 to +31.7) |
+| 60 | [Qwen 3.8](runs/deadline/six_stage20_results/README.md) | 36 / 27 / 3 | 39 / 33 / 29 | +15.0 pp (-3.3 to +33.3) |
+| 60 | [Kimi K3.1 Pro](runs/deadline/six_stage20_results/README.md) | 39 / 33 / 10 | 45 / 45 / 46 | +10.0 pp (-10.0 to +30.0) |
+| 60 | [GLM 5.3 Flash](runs/deadline/six_stage20_results/README.md) | 43 / 32 / 15 | 52 / 54 / 58 | +18.3 pp (-1.7 to +38.3) |
+
+## Same offers with a higher reasoning budget
+
+Each linked sensitivity check reran all 180 conditions on the first 60 offers with 4,096 output tokens. Model settings, target offers and histories were otherwise fixed.
+
+- [DeepSeek Flash](runs/sensitivity/deepseek/stage20_results/README.md)
+- [Qwen 3.8](runs/sensitivity/qwen/stage20_results/README.md)
+
+The 60 offers are included in the 345-offer sample. The 2,934-offer sample is disjoint. The tables use the number of offers in the left column as the denominator for every condition. A model's report includes cases where history helped or hurt, counter-price errors and per-action recall.

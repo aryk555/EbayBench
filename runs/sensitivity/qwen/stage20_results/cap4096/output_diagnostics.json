@@ -1,0 +1,71 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "arms": {
+        "none": {
+          "n": 60,
+          "valid": 53,
+          "invalid": 7,
+          "finish_reasons": {
+            "length": 7,
+            "stop": 53
+          },
+          "invalid_finish_reasons": {
+            "length": 7
+          }
+        },
+        "matched5": {
+          "n": 60,
+          "valid": 45,
+          "invalid": 15,
+          "finish_reasons": {
+            "length": 15,
+            "stop": 45
+          },
+          "invalid_finish_reasons": {
+            "length": 15
+          }
+        },
+        "own5": {
+          "n": 60,
+          "valid": 48,
+          "invalid": 12,
+          "finish_reasons": {
+            "stop": 48,
+            "length": 12
+          },
+          "invalid_finish_reasons": {
+            "length": 12
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 37,
+          "correct_left": 35,
+          "correct_right": 29,
+          "sellers_with_valid_pairs": 19,
+          "difference_pp": 16.216216216216218,
+          "bootstrap_95_pp": [
+            2.3255813953488373,
+            34.375
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 41,
+          "correct_left": 39,
+          "correct_right": 5,
+          "sellers_with_valid_pairs": 20,
+          "difference_pp": 82.92682926829268,
+          "bootstrap_95_pp": [
+            65.90770509977827,
+            95.45454545454545
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}
