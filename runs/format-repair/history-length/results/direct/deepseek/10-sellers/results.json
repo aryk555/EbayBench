@@ -1,0 +1,205 @@
+{
+  "actual": {
+    "accept": 22,
+    "counter": 8
+  },
+  "lengths": {
+    "5": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 17,
+        "valid": 30
+      },
+      "own": {
+        "correct": 23,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          0.0,
+          40.0
+        ],
+        "difference_pp": 20.0,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "10": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -26.666666666666668,
+          23.333333333333332
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": -3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -33.333333333333336,
+          26.666666666666668
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 20,
+        "valid": 30
+      },
+      "own": {
+        "correct": 25,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -10.0,
+          20.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 6.666666666666667,
+        "familywise_95_bonferroni_pp": [
+          -13.333333333333334,
+          23.333333333333332
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          0.0,
+          33.333333333333336
+        ],
+        "difference_pp": 16.666666666666668,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "15": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -36.666666666666664,
+          30.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": -3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -40.0,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 19,
+        "valid": 30
+      },
+      "own": {
+        "correct": 24,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -20.0,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -26.666666666666668,
+          30.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          36.666666666666664
+        ],
+        "difference_pp": 16.666666666666668,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "20": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -20.0,
+          33.333333333333336
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -26.666666666666668,
+          40.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 20,
+        "valid": 30
+      },
+      "own": {
+        "correct": 27,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -6.666666666666667,
+          33.333333333333336
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 13.333333333333334,
+        "familywise_95_bonferroni_pp": [
+          -10.0,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          3.3333333333333335,
+          40.0
+        ],
+        "difference_pp": 23.333333333333332,
+        "offers": 30,
+        "sellers": 10
+      }
+    }
+  },
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "offers": 30,
+  "predictions": 240,
+  "profile": "direct",
+  "raw_receipts_sha256": [
+    "4294420a67fedbc7f168e9d1c359674c220c7026281f03053164e0772b062976",
+    "4fba822b2a6d27e492806dd903dc6456f81cc3f4ae0ce49fce5df580507b53bd"
+  ],
+  "sellers": 10
+}
