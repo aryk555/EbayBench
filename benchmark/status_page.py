@@ -105,6 +105,31 @@ def main():
         else:
             lines.extend(["Awaiting development qualification.", ""])
 
+    lengths = repaired / "history-length"
+    lines.extend(["## How many examples help?", "",
+                  "The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions "
+                  "from each of the same two sellers. A first checkpoint uses 30 of those offers. "
+                  "The change in the real-minus-similar advantage measures whether learning more "
+                  "about this particular person improves the prediction.", ""])
+    for sellers in (67,10):
+        graph = lengths / "summary" / f"{sellers}-sellers" / "report.pdf"
+        if graph.is_file():
+            lines.append(f"- [{sellers*3} offers, comparison graph]({graph.relative_to(ROOT)})")
+        for provider in ("deepseek","qwen","kimi"):
+            page = lengths / "results/direct" / provider / f"{sellers}-sellers/README.md"
+            if page.is_file():
+                lines.append(f"- [{provider}, {3*sellers} paired offers]({page.relative_to(ROOT)})")
+    lines.extend(["", "## Claude on the original 345 offers", ""])
+    for stage in ("deadline","stage20"):
+        folder = runs / "claude/results" / stage
+        if (folder / "audit.json").is_file():
+            lines.append(f"- [Claude scored on {'345' if stage=='deadline' else '60'} offers]({(folder/'report.pdf').relative_to(ROOT)})")
+        compared = runs / "claude/comparisons" / stage / "README.md"
+        if compared.is_file():
+            lines.append(f"- [Paired cross-model comparison, {stage}]({compared.relative_to(ROOT)})")
+    if not (runs / "claude/results/stage20/audit.json").is_file():
+        lines.append("Awaiting a completed first Claude checkpoint.")
+    lines.append("")
     lines.extend(["## Same offers with a higher reasoning budget", "",
                   "Each linked sensitivity check reran all 180 conditions on the first 60 offers with 4,096 "
                   "output tokens. Model settings, target offers and histories were otherwise fixed.", ""])
