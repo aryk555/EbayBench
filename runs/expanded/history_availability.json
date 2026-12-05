@@ -1,0 +1,84 @@
+{
+  "frame_manifest_sha256": "69afc388cc3d455d5d9dd169a7166cd11cd3912507ef6f6ce5abfec058f206c2",
+  "denominator": {
+    "offers": 2934,
+    "sellers": 978,
+    "offers_per_seller": 3
+  },
+  "definitions": {
+    "own_only": "Target seller has k eligible previous listings.",
+    "original_donor": "Target seller and the donor in this offer's frozen history link both have k.",
+    "allow_rematch": "Target seller has k and at least one seller in the frozen donor pool has k. Includes the original donor whenever eligible.",
+    "eligibility": "Same category and inclusive half-to-double target asking price, history completed before the cutoff, within the frozen source and seller roles."
+  },
+  "counts": {
+    "5": {
+      "own_only": {
+        "offers": 2934,
+        "sellers_with_any": 978,
+        "sellers_with_all_three": 978
+      },
+      "original_donor": {
+        "offers": 2934,
+        "sellers_with_any": 978,
+        "sellers_with_all_three": 978
+      },
+      "allow_rematch": {
+        "offers": 2934,
+        "sellers_with_any": 978,
+        "sellers_with_all_three": 978
+      }
+    },
+    "10": {
+      "own_only": {
+        "offers": 1175,
+        "sellers_with_any": 490,
+        "sellers_with_all_three": 287
+      },
+      "original_donor": {
+        "offers": 476,
+        "sellers_with_any": 239,
+        "sellers_with_all_three": 95
+      },
+      "allow_rematch": {
+        "offers": 1109,
+        "sellers_with_any": 472,
+        "sellers_with_all_three": 260
+      }
+    },
+    "15": {
+      "own_only": {
+        "offers": 614,
+        "sellers_with_any": 267,
+        "sellers_with_all_three": 136
+      },
+      "original_donor": {
+        "offers": 247,
+        "sellers_with_any": 106,
+        "sellers_with_all_three": 67
+      },
+      "allow_rematch": {
+        "offers": 541,
+        "sellers_with_any": 246,
+        "sellers_with_all_three": 115
+      }
+    },
+    "20": {
+      "own_only": {
+        "offers": 371,
+        "sellers_with_any": 167,
+        "sellers_with_all_three": 77
+      },
+      "original_donor": {
+        "offers": 218,
+        "sellers_with_any": 79,
+        "sellers_with_all_three": 67
+      },
+      "allow_rematch": {
+        "offers": 330,
+        "sellers_with_any": 153,
+        "sellers_with_all_three": 67
+      }
+    }
+  }
+}
