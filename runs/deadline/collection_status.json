@@ -1,0 +1,24 @@
+{
+  "models": [
+    "gpt-6.2-astra",
+    "gpt-5.6-luna"
+  ],
+  "predictions": {
+    "stage20": {
+      "required_per_model": 180,
+      "received": {
+        "gpt-6.2-astra": 74,
+        "gpt-5.6-luna": 55
+      }
+    },
+    "bounded115": {
+      "required_per_model": 1035,
+      "received": {
+        "gpt-6.2-astra": 74,
+        "gpt-5.6-luna": 55
+      }
+    }
+  },
+  "completed_reports": [],
+  "last_progress_utc": "2026-12-05T19:25:01+00:00"
+}
