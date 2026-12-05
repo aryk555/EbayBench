@@ -1,0 +1,181 @@
+case,seller,stratum,model,condition,request,category,ask,offer,actual,actual_counter,predicted,predicted_counter,correct
+01a9b6e92ae8e797dd,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,cc5f7d69247f5db211ed2e62,Toys & Hobbies,30.0,15.0,decline,,counter,25.0,0
+02b452a9d728a6714e,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,b93c576718fea3c4c4a011d7,Books,34.99,22.0,accept,,invalid,,0
+034c34fe95807def32,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,d847914f7db2a0192f3130b7,Coins & Paper Money,85.95,75.0,accept,,counter,80.0,0
+04b0a3de7b6388a48c,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,d640f0675b9e9e1b71d16d30,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,invalid,,0
+087e5e5bf7faebc46f,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,b4bbff7cef32386b34405dfe,Books,34.99,22.0,accept,,invalid,,0
+1716671177d5110487,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6a1c3a48a1be2d93b3a48a0c,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,counter,4.0,0
+178f42a4c28e80bd70,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6842558ec7ca8142a230e399,Collectibles,148.0,25.0,decline,,invalid,,0
+1b64e324e846963987,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,e8d16543fb6b08c084e07b0d,Coins & Paper Money,99.95,80.0,counter,90.0,invalid,,0
+2e0ef73096ef69271b,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,4ceb916f6392e8f394e97a5f,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,invalid,,0
+2fb2450b6e46552fb2,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,7759af646c3362ec35fb48e2,Sporting Goods,25.0,15.0,accept,,counter,20.0,0
+2fbf3543c5360521e7,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,f6f96acce55b4238f0246b04,Entertainment Memorabilia,19.99,15.0,accept,,invalid,,0
+3b1f8b85cb8c37ba46,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,08e2da945d8d404caaeb529b,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,invalid,,0
+421a50dd1ea02a7257,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,12592040620f907d95fe37ae,Collectibles,95.0,55.0,accept,,counter,75.0,0
+429242323dc34536e0,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,f62229c419644337e8eadc85,Toys & Hobbies,30.0,20.0,accept,,counter,25.0,0
+49e39f9712af9c6b8c,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,fdba312b8f2e5fa44168d0d7,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,counter,24.99,0
+4a7ef5291c90faca13,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,aa0559a5855ca972bf593c06,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,invalid,,0
+563a02b653b6f323d3,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,61cd7e7ec9ccab27f7fc3df0,Coins & Paper Money,59.0,52.0,accept,,invalid,,0
+5bdcc89643c8b88227,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,40d73ed3303cfff592d6c381,Toys & Hobbies,24.0,15.0,counter,20.0,counter,20.0,1
+607af9935cbb4876ee,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,b3895f646f0fb0b4e5c72f71,Coins & Paper Money,139.95,120.0,accept,,invalid,,0
+619bf5db850d42e108,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6de0e0fc094fd078e53519df,Collectibles,41.99,22.0,accept,,invalid,,0
+6ea64a4eb22ae1303f,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,b12d2b790b3a9230f1831d0a,Collectibles,75.85,44.5,accept,,invalid,,0
+7847a0ba92d1fb5d3f,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,66d6ec3d558438bba22561b3,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,invalid,,0
+7997f9e55c18587840,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,5ef735531ca0c5c5d83bb85f,Collectibles,27.45,15.0,accept,,counter,22.0,0
+7c9c1a36ef641e1a60,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,9abb38e1e5816b20a17d1c1a,Coins & Paper Money,299.0,279.0,accept,,counter,289.0,0
+7daf8d1bc1653bc192,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,a16d511550c26f434126dfc5,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,counter,75,0
+7f656a2d73b454971f,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,5663bfc6815f666d80cf6c01,Coins & Paper Money,65.0,55.0,accept,,counter,60.0,0
+824baa476ada99fd01,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,998688493ecba3ade8127963,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,68e8e5772a7be8807f0192ca,Collectibles,76.0,65.0,accept,,invalid,,0
+87ffe3f69de78d7292,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,66efae94ce15318fdd8f0e6a,Pottery & Glass,275.0,200.0,accept,,counter,250,0
+8ae98cc5650a9e36bb,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,419da5db47e9a3a22d671f66,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,invalid,,0
+8b9d58d66b255f7ca7,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,ae390a3db44272301df75aeb,Collectibles,65.0,35.0,accept,,invalid,,0
+8bfe0004ab9c5d9dee,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,bba7c8329f7e6e9c3bcb422d,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,invalid,,0
+95520d965e781edf13,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,d1b947803f7a7cd72d610b29,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,invalid,,0
+9ece1097e7143497a4,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6382f0e801f0e39a97c16baa,Collectibles,168.0,135.5,decline,,invalid,,0
+a93479a6ef75fa51dd,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,1bcfd584bc6fe580d3bbea8e,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,invalid,,0
+ab02a8c4d805ec2d5a,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,cd2588bc9653b76a37c8a240,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,counter,75.0,1
+ae272f1ed461838ad2,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,86a0161db389713ab991183e,Entertainment Memorabilia,39.99,20.0,counter,32.5,invalid,,0
+aee9662523ac00b2a2,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,1e0df96e8e764c1479193e07,Collectibles,12.99,9.5,accept,,invalid,,0
+b6b76b5c5d0444f72c,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,e9f81302fa04f8cf4b3d98b8,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,counter,15.99,0
+b7bcc6794b33af8e2e,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,f9a1ccfa9b3fa1dc977e574e,Sporting Goods,40.0,34.0,accept,,invalid,,0
+bad76924c6ba7cfd80,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,85e5ccd95531c191260c1563,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,invalid,,0
+be479dbfdbe2087ac9,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,72a301c941addbf364aeccaa,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,invalid,,0
+cf6567e27e447195f5,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,4ed3e8a936d6f2e13b5fae5b,Collectibles,12.99,11.75,accept,,invalid,,0
+d1089eb984c6e58bc9,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,e3aceb820abc36f46fbd9cb6,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,invalid,,0
+d25c799968c2adce6c,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6096e70c3e0569a9a1c762ae,Collectibles,39.99,31.0,accept,,invalid,,0
+d5657956c15b064f4b,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,e40174b34e3e09021d7c6caa,Collectibles,36.25,25.0,accept,,invalid,,0
+d9fe9788dba1289191,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,8b450bdcb12c46b107891984,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,counter,3.0,1
+db683a88ef4203b446,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,85607e9be12c0b4fbfb0ac94,Collectibles,115.0,50.0,accept,,invalid,,0
+dd7b8ac5a56d1dc8d7,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,06b6775bbbcf042f52a07c84,Music,6.99,4.5,accept,,invalid,,0
+dfab3c057664e7e846,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,fc35d4e24f9fe17ba6dc487e,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,counter,15.99,0
+e332b871b50cbbc1d6,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,7aec50628222623b1317c012,Pottery & Glass,295.0,175.0,accept,,invalid,,0
+e4ef4d275f367b2aa5,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,18e6d7b6ebcaf82ad6d178b4,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,counter,24.99,0
+e566ee94c1c9503af7,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,a5b742ac4466b60a9614efcd,Collectibles,34.99,20.0,accept,,invalid,,0
+e710376a43be884390,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,364be566b36eea38302a36a2,Entertainment Memorabilia,29.99,22.5,accept,,invalid,,0
+f141bde343ebe93720,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,879466537bbcb0587fffc490,Music,7.0,6.0,accept,,invalid,,0
+f2f0fbfd6f8bb68c6a,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,ea757af68e8d5eca90eeb9f5,Collectibles,44.5,34.5,accept,,invalid,,0
+f7e881b4bd82ac9824,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,fff3e3391e90af62034c2585,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,invalid,,0
+f9325e56bf3614cc9f,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,91df0cac305d83d8433e4778,Music,8.0,7.0,accept,,accept,,1
+fa4ffb84389d670862,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,03665bf474cd2a76e80dbf1c,Pottery & Glass,350.0,275.0,accept,,invalid,,0
+ff2f1a403a38ff9f3d,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,none,6192ab07abcf8439ce119d47,Sporting Goods,35.0,25.0,accept,,counter,30.0,0
+01a9b6e92ae8e797dd,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,69674dfdbf0ed6557efc60f2,Toys & Hobbies,30.0,15.0,decline,,invalid,,0
+02b452a9d728a6714e,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,aed51cc693622d57f82a0328,Books,34.99,22.0,accept,,accept,,1
+034c34fe95807def32,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,3068045273ebbdde87c7211f,Coins & Paper Money,85.95,75.0,accept,,accept,,1
+04b0a3de7b6388a48c,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,5ad01babf9caa8575b278576,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+087e5e5bf7faebc46f,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,2b1d5038ebe9dfa7f2b41fdc,Books,34.99,22.0,accept,,accept,,1
+1716671177d5110487,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,5416b5e974fd85abe736b859,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,accept,,1
+178f42a4c28e80bd70,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,6175bf214cccf3ca552d62c7,Collectibles,148.0,25.0,decline,,invalid,,0
+1b64e324e846963987,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,46262b59dc5d250102a367cb,Coins & Paper Money,99.95,80.0,counter,90.0,invalid,,0
+2e0ef73096ef69271b,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,8abb65720f3cdddcf945cce0,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,invalid,,0
+2fb2450b6e46552fb2,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,4b35ce208205103efffd7fbc,Sporting Goods,25.0,15.0,accept,,invalid,,0
+2fbf3543c5360521e7,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,6dcac094451925b6bfe11123,Entertainment Memorabilia,19.99,15.0,accept,,counter,18.5,0
+3b1f8b85cb8c37ba46,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,252320ee383bf951c9349b53,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,accept,,1
+421a50dd1ea02a7257,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,e7f1638a3275b322030e3307,Collectibles,95.0,55.0,accept,,invalid,,0
+429242323dc34536e0,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,c12892264d0ab0e3eb767bb9,Toys & Hobbies,30.0,20.0,accept,,accept,,1
+49e39f9712af9c6b8c,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,4b1cee1c65f1e1ec7f4067a0,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,accept,,1
+4a7ef5291c90faca13,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,fbfd18bf0bc96a2ab4efbb48,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,invalid,,0
+563a02b653b6f323d3,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,101606ba654ac35835a5d2c3,Coins & Paper Money,59.0,52.0,accept,,counter,55,0
+5bdcc89643c8b88227,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,1a145d406695033a6357e92c,Toys & Hobbies,24.0,15.0,counter,20.0,invalid,,0
+607af9935cbb4876ee,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,c716637a9671e5acedb99f2b,Coins & Paper Money,139.95,120.0,accept,,accept,,1
+619bf5db850d42e108,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,cd37a89970853cff6d8330f0,Collectibles,41.99,22.0,accept,,invalid,,0
+6ea64a4eb22ae1303f,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,25aa5d8f7e9368606cbfa4b2,Collectibles,75.85,44.5,accept,,invalid,,0
+7847a0ba92d1fb5d3f,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,65f8197851245e3e58793940,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,invalid,,0
+7997f9e55c18587840,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,180866110b3e38f2795daee9,Collectibles,27.45,15.0,accept,,invalid,,0
+7c9c1a36ef641e1a60,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,418e5b4ff9eef04ddbe179f4,Coins & Paper Money,299.0,279.0,accept,,accept,,1
+7daf8d1bc1653bc192,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,f5f75bd7b2b4b8ac963849a9,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,accept,,1
+7f656a2d73b454971f,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,746a2ad6db93c291e55f4267,Coins & Paper Money,65.0,55.0,accept,,counter,60,0
+824baa476ada99fd01,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,b7fca5b56f1002bb38920831,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,657d5b61db69f75bbec87c26,Collectibles,76.0,65.0,accept,,accept,,1
+87ffe3f69de78d7292,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,4323cbcfd818a9abaa75b348,Pottery & Glass,275.0,200.0,accept,,invalid,,0
+8ae98cc5650a9e36bb,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,768fb383944b2c1a27208f09,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,invalid,,0
+8b9d58d66b255f7ca7,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,5848d26afe5e14c610560a18,Collectibles,65.0,35.0,accept,,invalid,,0
+8bfe0004ab9c5d9dee,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,910e8248dade42763df30815,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,accept,,1
+95520d965e781edf13,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,dfeeb425e5fa6d87ac91a0e1,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+9ece1097e7143497a4,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,e376a030da696b89c63190d7,Collectibles,168.0,135.5,decline,,accept,,0
+a93479a6ef75fa51dd,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,1db780fcaee56fb6dfeb5e59,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+ab02a8c4d805ec2d5a,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,6eb24157c98453e37b07c971,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,accept,,0
+ae272f1ed461838ad2,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,03cf7950a0181352c24c88bb,Entertainment Memorabilia,39.99,20.0,counter,32.5,invalid,,0
+aee9662523ac00b2a2,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,f9ebf8b1df387d06f8ed2205,Collectibles,12.99,9.5,accept,,accept,,1
+b6b76b5c5d0444f72c,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,3d980cc2a754ab829305bfda,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,invalid,,0
+b7bcc6794b33af8e2e,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,ddd232e46373ce6069078be0,Sporting Goods,40.0,34.0,accept,,invalid,,0
+bad76924c6ba7cfd80,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,94d41f25e82e81f14e8babc6,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,invalid,,0
+be479dbfdbe2087ac9,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,7b1d862e24e2b77a09ccdc7f,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,accept,,1
+cf6567e27e447195f5,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,98886e27229c52046535c2f4,Collectibles,12.99,11.75,accept,,accept,,1
+d1089eb984c6e58bc9,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,647c71dd1be0bfd89de69a93,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,accept,,1
+d25c799968c2adce6c,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,7b8db59d4f70d36cad846443,Collectibles,39.99,31.0,accept,,accept,,1
+d5657956c15b064f4b,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,e667d86820a1a0c6ec88ad48,Collectibles,36.25,25.0,accept,,accept,,1
+d9fe9788dba1289191,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,b60c0b92e99c1cebecbee9c6,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,counter,2.75,1
+db683a88ef4203b446,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,cb5fa0ba5635672e18dd9c69,Collectibles,115.0,50.0,accept,,invalid,,0
+dd7b8ac5a56d1dc8d7,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,3eb2dd172f520f7261f4ad59,Music,6.99,4.5,accept,,accept,,1
+dfab3c057664e7e846,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,37e62edccca821cfb4b6e346,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,accept,,1
+e332b871b50cbbc1d6,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,43aec5830bc05f69633efb77,Pottery & Glass,295.0,175.0,accept,,invalid,,0
+e4ef4d275f367b2aa5,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,22842a1df5bf916a57c908a2,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,invalid,,0
+e566ee94c1c9503af7,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,4cdf6fef0e22e7d472f06a53,Collectibles,34.99,20.0,accept,,accept,,1
+e710376a43be884390,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,ff857fe1e25eeaf86973a586,Entertainment Memorabilia,29.99,22.5,accept,,invalid,,0
+f141bde343ebe93720,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,bec1ccdd5a4bc203ff646338,Music,7.0,6.0,accept,,accept,,1
+f2f0fbfd6f8bb68c6a,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,dd313705c1aff9d8eabd3a75,Collectibles,44.5,34.5,accept,,accept,,1
+f7e881b4bd82ac9824,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,198d2a044ec56271d18499d6,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,invalid,,0
+f9325e56bf3614cc9f,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,3fa90040c5698cfa56907686,Music,8.0,7.0,accept,,accept,,1
+fa4ffb84389d670862,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,d398a2c3e3114d4ef2508fee,Pottery & Glass,350.0,275.0,accept,,accept,,1
+ff2f1a403a38ff9f3d,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,matched5,6ad0290aeeb0a9d34230f717,Sporting Goods,35.0,25.0,accept,,invalid,,0
+01a9b6e92ae8e797dd,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,26a562d67098b45fa11337a0,Toys & Hobbies,30.0,15.0,decline,,accept,,0
+02b452a9d728a6714e,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,10074d2847da049742c825fb,Books,34.99,22.0,accept,,accept,,1
+034c34fe95807def32,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,ac84e1b81dc4c4106ca1db09,Coins & Paper Money,85.95,75.0,accept,,accept,,1
+04b0a3de7b6388a48c,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,f34be8b619766f6113bc7e3e,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+087e5e5bf7faebc46f,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,4dce399f7be012b0d1cbab8e,Books,34.99,22.0,accept,,invalid,,0
+1716671177d5110487,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,780ea6449998d20aef2cc184,"Sports Memorabilia, Cards & Fan Shop",5.0,3.0,accept,,accept,,1
+178f42a4c28e80bd70,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,2c6ff962b405726054c699c0,Collectibles,148.0,25.0,decline,,invalid,,0
+1b64e324e846963987,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,3147954ea7ac41c01300d8a5,Coins & Paper Money,99.95,80.0,counter,90.0,decline,,0
+2e0ef73096ef69271b,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,73ac0a80a07507d00c57c5d8,"Sports Memorabilia, Cards & Fan Shop",199.99,130.0,accept,,invalid,,0
+2fb2450b6e46552fb2,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,4a77c9959f37ec46dc9691f7,Sporting Goods,25.0,15.0,accept,,invalid,,0
+2fbf3543c5360521e7,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,9a4a9b47231b4625c91adea4,Entertainment Memorabilia,19.99,15.0,accept,,accept,,1
+3b1f8b85cb8c37ba46,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,1ee3574954d1d80331605719,"Sports Memorabilia, Cards & Fan Shop",125.0,110.0,accept,,accept,,1
+421a50dd1ea02a7257,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,d683d4e7e95f4cee6219863c,Collectibles,95.0,55.0,accept,,accept,,1
+429242323dc34536e0,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,52dfaedae41bd3d34d375121,Toys & Hobbies,30.0,20.0,accept,,invalid,,0
+49e39f9712af9c6b8c,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,93e29f373921f59785957209,"Sports Memorabilia, Cards & Fan Shop",29.99,16.5,accept,,accept,,1
+4a7ef5291c90faca13,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,8a8738ffa0055703161ad9df,"Sports Memorabilia, Cards & Fan Shop",6.0,3.0,accept,,accept,,1
+563a02b653b6f323d3,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,22bccd0351dc641ebb16d8ba,Coins & Paper Money,59.0,52.0,accept,,accept,,1
+5bdcc89643c8b88227,4525246,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,bc820ece20e4efe461bbeed8,Toys & Hobbies,24.0,15.0,counter,20.0,counter,20.0,1
+607af9935cbb4876ee,6592830,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,05d3a20dcb7aaa06ae75a65d,Coins & Paper Money,139.95,120.0,accept,,counter,130.0,0
+619bf5db850d42e108,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,1d5f359705ff072f58a5e9ee,Collectibles,41.99,22.0,accept,,invalid,,0
+6ea64a4eb22ae1303f,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,6cb153f38498d15aade33018,Collectibles,75.85,44.5,accept,,invalid,,0
+7847a0ba92d1fb5d3f,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,e032435156b7e47c518010cd,"Sports Memorabilia, Cards & Fan Shop",299.99,75.0,counter,150.0,invalid,,0
+7997f9e55c18587840,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,16a87674daad428e428c6f5f,Collectibles,27.45,15.0,accept,,invalid,,0
+7c9c1a36ef641e1a60,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,36f8bfa5b688fb4aebfc4c3a,Coins & Paper Money,299.0,279.0,accept,,accept,,1
+7daf8d1bc1653bc192,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,468ca84a175b13f7136070cf,"Sports Memorabilia, Cards & Fan Shop",85.0,65.0,accept,,accept,,1
+7f656a2d73b454971f,10408534,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,dd191543fca74c8ce12759cc,Coins & Paper Money,65.0,55.0,accept,,accept,,1
+824baa476ada99fd01,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,182ba5f34a82c3a58d38e254,Music,8.0,7.0,accept,,accept,,1
+82d1c36615284e104c,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,71099576f6e1dda30bf28ded,Collectibles,76.0,65.0,accept,,accept,,1
+87ffe3f69de78d7292,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,68d07ef904b703a394c2f3a8,Pottery & Glass,275.0,200.0,accept,,accept,,1
+8ae98cc5650a9e36bb,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,93bf95b076b317d2790f2e36,"Sports Memorabilia, Cards & Fan Shop",34.99,12.0,accept,,invalid,,0
+8b9d58d66b255f7ca7,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,38780d6fae05feb03c337327,Collectibles,65.0,35.0,accept,,accept,,1
+8bfe0004ab9c5d9dee,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,d0ba632c708033a85616e2e1,"Sports Memorabilia, Cards & Fan Shop",49.99,32.5,accept,,accept,,1
+95520d965e781edf13,8037778,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,8d80f42a734e41e7dae12598,"Sports Memorabilia, Cards & Fan Shop",59.99,35.0,accept,,accept,,1
+9ece1097e7143497a4,9206074,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,f3fd41fc12dc4d90cac511c1,Collectibles,168.0,135.5,decline,,accept,,0
+a93479a6ef75fa51dd,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,4e053bb1b306c2b02961e484,"Sports Memorabilia, Cards & Fan Shop",2.0,1.0,accept,,accept,,1
+ab02a8c4d805ec2d5a,688180,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,d70b9dc33bc8e6d0e139d3b3,"Sports Memorabilia, Cards & Fan Shop",99.99,50.0,counter,75.0,invalid,,0
+ae272f1ed461838ad2,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,24987367a8298483257001dd,Entertainment Memorabilia,39.99,20.0,counter,32.5,invalid,,0
+aee9662523ac00b2a2,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,452f9d848fe767615c4cd19a,Collectibles,12.99,9.5,accept,,accept,,1
+b6b76b5c5d0444f72c,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,87682049b24cff24a92365e4,"Sports Memorabilia, Cards & Fan Shop",19.99,8.0,accept,,accept,,1
+b7bcc6794b33af8e2e,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,90efba86c3b1df9aefea7ce1,Sporting Goods,40.0,34.0,accept,,accept,,1
+bad76924c6ba7cfd80,1756644,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,8aa707bece1086a10322757c,"Sports Memorabilia, Cards & Fan Shop",5.0,1.25,counter,4.0,counter,4.0,1
+be479dbfdbe2087ac9,6733813,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,62e78ce2c52c4da9d3eafd4b,"Sports Memorabilia, Cards & Fan Shop",110.0,91.0,accept,,accept,,1
+cf6567e27e447195f5,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,a30c6d08ba43eeecf844e683,Collectibles,12.99,11.75,accept,,accept,,1
+d1089eb984c6e58bc9,6440333,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,74aaa04d447194debc6eedd1,"Sports Memorabilia, Cards & Fan Shop",5.0,2.5,accept,,invalid,,0
+d25c799968c2adce6c,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,e3d0eaec8b0b16d820d0c36f,Collectibles,39.99,31.0,accept,,accept,,1
+d5657956c15b064f4b,7739899,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,e55f51576b7a712aa58eec7b,Collectibles,36.25,25.0,accept,,accept,,1
+d9fe9788dba1289191,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,d6ff546c00f9c78e3fa37a83,"Sports Memorabilia, Cards & Fan Shop",3.99,2.0,counter,3.0,invalid,,0
+db683a88ef4203b446,5747181,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,c2476479a1a3768f46deacc7,Collectibles,115.0,50.0,accept,,accept,,1
+dd7b8ac5a56d1dc8d7,2891352,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,8180f23a406d2913ef1a544d,Music,6.99,4.5,accept,,accept,,1
+dfab3c057664e7e846,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,102d4c9dabd2bf5f3f3e73d0,"Sports Memorabilia, Cards & Fan Shop",19.99,11.5,accept,,invalid,,0
+e332b871b50cbbc1d6,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,6ab4d3b56dcd6fcf1ea12e1c,Pottery & Glass,295.0,175.0,accept,,invalid,,0
+e4ef4d275f367b2aa5,6327358,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,c0e196226b9d884961283766,"Sports Memorabilia, Cards & Fan Shop",29.99,15.0,accept,,accept,,1
+e566ee94c1c9503af7,1355153,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,8f131be2b05a3219b11f9d24,Collectibles,34.99,20.0,accept,,decline,,0
+e710376a43be884390,3577571,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,baea313182a5d33866b4b27e,Entertainment Memorabilia,29.99,22.5,accept,,accept,,1
+f141bde343ebe93720,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,0499b3044f321c900f146fc8,Music,7.0,6.0,accept,,accept,,1
+f2f0fbfd6f8bb68c6a,6738608,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,3b01117f0e85242550e9a368,Collectibles,44.5,34.5,accept,,accept,,1
+f7e881b4bd82ac9824,10094017,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,fc09845034fee42809180ed9,"Sports Memorabilia, Cards & Fan Shop",9.99,6.22,counter,7.5,invalid,,0
+f9325e56bf3614cc9f,4482974,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,6c223f3363a554b75e40df1f,Music,8.0,7.0,accept,,accept,,1
+fa4ffb84389d670862,2163837,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,964170fa69bf59d69795d50b,Pottery & Glass,350.0,275.0,accept,,accept,,1
+ff2f1a403a38ff9f3d,10691052,standard,deepseek-ai/DeepSeek-V4.1-Flash-1017,own5,ba09d948b10ddbdbb9892337,Sporting Goods,35.0,25.0,accept,,accept,,1
