@@ -1,0 +1,1258 @@
+{
+  "scoring_plan_sha256": "79c9c82480192703d7bcde53db3203938946e05e7b695dbd50e040d4c5f27e62",
+  "cohort": "expanded",
+  "models": {
+    "moonshotai/Kimi-K3.1-Pro": {
+      "sources": [
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "06c076d59e42d8c46e26f21e7a3dce1193882959645d685ea3bab2e1e1b06552",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3268049214a68f8a7f166ed4cd979e682c472beb9b993850e78956754096d31d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "34b147c5ca122dc7ddaa6131209d260ab4f5bfb66d77362d4ed632ad501fbb9c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d1453249b258b1e794dceaa20744d99e3f941fdd180e0802b40238924a04dd79"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "41c86f1df31955dc872e96672924fb517b3bcb206236632c29f674c1c46d1b54",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d705419b5c6f214740829bc22f6cb84a8dcc0cd7b27a6d9cb453352e8eabc949"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0003/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dcb34729a7b8ffe200abb32df064fb32709808c7043e4f100392747c81a35a93",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e4c7bf81fb497e61eb6470eba0d023c471702f229d22ef20f3f8af56f93c880b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0004/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "86a71f124856ab134b55de8e9cb05b56096ed650d2925a6dd0bc20c8a17e19e2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "513b97b7896f0f5aa2706adf4c4820b71f6a9a5af71e4e4cff31900f962cfcd3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0005/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "312de505cb4c11eb3f49415efc6d7a92e93a8ba2d5ab97b15fe913c43f007ed2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "219658863bb16baf81cd7d7fea1832e08626b6cb7cad6b22e7982dcfb56128fa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0006/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1d30fb7145cd6c6f3189bd307d5f5cf6411e69cccd3191df48b4463fa89c059a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "06932fe9974ad1f0d3e407fe48f792c44c641b937d80242d7b9bf542cc078d92"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0007/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f5f9821000908fa1c6ec1cac8b644e38da9bd4af7c937cb19fb5a7cfd8d47d31",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1257ee7f204fde368790f682b89da971d4cdb04f2486480600f28909b1c0f338"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0008/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ac6e19f710a86a65665bbad155e2ba22ff801b8720ba2e1bf9cd33583eb8d7dc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0b23b1e1879aca57617959a6234a40ece6756b5b833eb18cbec3fe6ea8bd9915"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0009/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f97cab2b58fd9073e332ea1488838e2165cc60fb9cf75887004c1715a20a7a81",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "809deb39cbd6dfdc9f998d2e5074c30b09796d50371653058684db244886d6b9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0010/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fe4e7202bb6b1159cda54de506aefaf30bcd82e45bd0d29366f9dee73c892a9c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f5bf65f7ab1ac023377aa708ac25973132aa31e42a6dd147a108f91f1d4c2f2c"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0011/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f1178cc41b78c4ec7c5af5e920d8699115853cf2d582cb54fe33ec25124b49d1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3447cf16c2a84a124df4db5d125ead907cd5fb61c88f507a304727cb532ff6de"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0012/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9a07a70bd714fe6b509d5d8f3036fe935d3b9aa51d0f38289ba79c28d7dc8e3d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "939c48e7f159b374778d7bfce046603579386f675b2c14ec06599a6502c2dbda"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0013/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9a3f6b57f76a816f37a5ccc63fba6304ea2f96923ed22663f9a6099d372cdbaf",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3fd569bf133c2f0bb0ef73704483aa1ba6f9819810100ac4d290a593feedc975"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0014/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "814233afe8704aa85d166e85f8336a2494083ad2398970228cfcb9d169c838a9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b9d77fe855c14476c2b9080745ac99b56f281fc49fd43468e2634f08dd5ef323"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0015/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9827ebc42646a1a539fcb7464ab94cd96377f427ac16c4f6cfc0ad0303a85bc2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "43ae8892123b6bcd5cc58f76e1ab83230d35580082e8e2ef72b8126c21b0de7e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0016/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "dd24950cdbc37414b0528d87de1fc37b882652a420f1f93f9dc98a845d2e9c3c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e1ab57d3f73a6807884f0a336651beb14359d3b29afc45d80bec4465a1aa31fb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0017/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f3f70a3d9296126980dee6dd63000fbb15ffad6b7d88ec2ac24d4154f699434d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "963c32a91bbb6b31d3c42c50bad0ae6faa45279ad838e76f401f32493cb0ded1"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0018/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "de9c718474d8d9bde4a290b130560aa6cc550e87b048daa4db238273725fb101",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1323c2f1391f84c6923d95f12e14b943594bdae52d559fae1d48976658fa700e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0019/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f86acfacd4b4b2a0ed4d2e6f883e4ad4bc98f3cf439edce85b24cfea171f620a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1d1257273e9f1fee400a26f7a434df8b649f549b9f77e83793a6687c2b73dcc8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0020/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6843ab75244cb7bd40adcec59744c94daebac542f73540879e2a9bbc2a96e40c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1a03aa750365e8f778aab57bb62a575829943d6f893e2cf977565c0c3d63e6c8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0021/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "12a1abc5d2a5bf180700193d9751e207c21108baf8d176918dc115d986f2be7b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c1711c0d61ed4886f9716748a6084cb6e48486f8ec85156ea2027d8b4f085905"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0022/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "89451dd701ec37142b479b38945fe7165b95f735e79269bb34a1f1aee86e97a8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e9ce67c440740fa1069b92a0c36b2f1c0af97d558ee907ab2716f6279be9568f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0023/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b34af1ea2b4d91aa0e38758de4050ea7a8c904b311245a3b04ca0cdf92587667",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d0bb4f7c7831f8d84d353340918bb1f28ad880563fbfb2d64092352a03832622"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0024/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ec1e9da3fa7b49a0e352eace459d900c1d3877dd9de0dfc59f16f082937f54a6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "9f5307781ae41b4919ec5c2dad9abe6a156ea1baa30cb551a853ec797cc125bd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0025/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e61d8e84eb4b456c1621ae0713250bead4c35ac7aae0f804299b00a7a59d38ae",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "38f2bf9a5be5723e6bdb7f9e596b5391476e7b75b0135e45522aea534ebf0fbb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0026/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e424311eb959868d9806a99a3220bbb414c0ec5fdef73a5dc751f0fbe55e0d63",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1c309495ecf480d1beb61e6346a6c9a2cb58c37167416f47dba7e67b4b0edc92"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0027/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bba9d16aaa812d2bbed4c72bcf21780632ad239a6970599757da6321c1782b2a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "854b5e47fd192e434b9d36fdd4b8982ce0ce4f6f64d500f540b9e6ac50a23dfa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0028/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9f423f655f41aff17ec69fd3346f3e8abe48aca97619311bb03a06e9e284be4c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d3726db1a83b8e88d8447b5f36036927c8e3a0c6408db85044d580dcca7cd507"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0029/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e35a6d28187b5fed0ac2250e096d165405e0a959e5fa949af6f6f279e4aa8810",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "45f4b70ddccd6e4363926ddef7770134d27d723eaabaf1794f59d03e077d9f21"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0030/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c900998e05a645dfba8725fd3111ceda6104c0871b6e15b07d484faa16cc75e9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "69d9295d8d95a913709e8349b0fb4734227460a0d988d0277f5122f26649bcb0"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0031/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0439c15b40490bab1d37afdef5af5493bae9b76f5c8fd2247ceda43838360206",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f9faf8ae12612de55567dab2cd5b490f10cd06f3c4b10aa47d501136d753a8dc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0032/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8ffae87f44e41368c22d6768911c6e892748c126041fbb88af3cf85d065f3783",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "9fb5be396f81f3d3d99ffc59d7182f5ad98bbf5fd92e77b38e136cb1e7575808"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0033/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "66a13cc81a92b3354d158c5d4c3b98548086a0158d66b600e0d6d423239b6dba",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "9b61a589bcbf37c3b9c17160806e5977f890c3116c0aa152bbfdf114ca01a873"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0034/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a661776e210cafa1c11bce04cd7697ae525066c585332689bd031f3ba7504a0a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8d6b6aa4029a0545c541863ed2de9b5310c83af0397d558baeb711743465cf2c"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0035/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "078cc006436965c169a0e20fc69aa230607ea8c474318ef55788f9838abbe648",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "60bf4313a8ec9ee131d3cc7501fe0fcf86ee45d2618480eba197db553f5fdca5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0036/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4f3daaf5c35b24d6f0d9a12007ac03c9866a10e2821df2184c025306534ae02f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c7a4d004ad9a1ba0688185e05809542a76cb5e9f660f42b71aed70177086a551"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0037/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f45c353aa03aeee6fcf908f73716034105108822c92965b7fc99ff6ee95b9952",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0771ebdcd1bd4aee8fe89a8aed0cb41f58a03a369145b299862a3e04056d97a9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0038/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "517f8eca13fad63cf47c98e9495c51fd171da6bf63a2a5e07664a791b7aa9112",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "dfb99f81ee5b8a31471de9c69eaa12213d7a593c1495e55c67f6bdda761858db"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0039/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bdcf4fac6ff6953c86376117c40a9a309fc0f0ffeb6012f50d1edbdc13f74234",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d988e6ef318b897f0910d1ed80eda9782a3e119ca9e178c8724ff8cab4f2c66a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0040/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "053d435f187361c6b738cee9d7fd7d996bddef3d6b71fc656893b4e7c637fe96",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "85d5029fe3fe1c681eb639cc11f37e0f7512d8acbdbd67ac1b36c8d456e06343"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0041/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f80a685cacab93cb4cc6566d85b75300584dc27b39eb966db8299ba1a54879e1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "264528884b2925c61bff3c70fdc87cd9816a68432f722e7af6fd9d8207dcb7db"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0042/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "11ec03a6bc5fe33b211fe222fbdd86e8bb0e734f9689a77eef0360bddab360d6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a589e4299cd737afc5c7507a60ca66957547884fb55042f39d7d5e01e6ab022f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0043/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a175ba8794704c6dbf62006d9d7c93fcfa21810238f5d1df4b9bc0be8357b473",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ff17e4ae1b5f1a8b2baa643d6e9db778f9a8f9ba6a8bba305817d7555bccfcc6"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0044/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3ecc206b0faff59533ea19a2c85830da50a7f5d2864fedbef4d632053a963fdb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b4394db2c5214aa715f622aec7786996a922fee178e1b92f2d88973c595089f5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0045/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0ba15638396c088cc019861f135cd73df1a54961a42f18811e9c4fa9c7a274c6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f018ab741f0f4fd6fdec3d41f804f5213d14fc5c0bcf3edf914ec20a55983f59"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0046/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5a601a0c91b23170aeff1fe4d739835f47f1c2ac9616ff17b3a531023e8448fa",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "892bd27a47dcd05e7e6ef4ba29822dfe59fa896b5b9e5e8682afb3d835651d30"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0047/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "76b9f27a4b1043eb5e1330b0fc6ad67b70e1a5a288e02ebd680341d9b90c45bb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "57b6ad1cd9999e6ec9709c0b732fcec279238da66907b990a86bf67ed17e0536"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0048/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e59f86bd5ebec16da4ba74b243d8390d14b011274aec06c9f1aa6172307870c4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "cd137df6d0c200597dcab631009aa2492e041c49d1a3ed0cf815934df4dbc5f4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0049/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a7c3b9dde494b47e8eeeed27f0add2feec8ee7218086d840c63e096c6e584492",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a2ff1cf189fd20e155b8f1727ce6cf2c9392a885cd0fa845bf47be56a13a9222"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0050/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "336705b4a5f624082af30b7aec154e0f013d0cd77586381cb55117ec90d43445",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "0064710c937ef8747b02462d7426811938258b6fa7e22429a974546d249a0391"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0051/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e16cbfc82d0bebf02f0726fe564777024f09e08da2a993da61c5c24df422d37f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1d30d353a1d926421cfb9f888e40d43477e894280999dd8d6e50298ae81696f1"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0052/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b996c23f134d13fc2fb9bec22f7a63d8c8ca40eb12bc73a18689c384670a1978",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "36b255b6258860d00a55b890d897a4ffa2eaa5ae2380203c30096a1043e0bc4a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0053/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d0817edc919bdab6fa82c0eed966b5e8a53d56315c2e2da45873ce77311e241f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "608f04e1afd7dc56f95b544caaccafd875e4e6f547dbecb72de32f8af307181e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0054/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f569ef16b43e8a2cf0da215741fc593fd508e70750c30227ed576a3e40fd6ffb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "93b4931d92af44ce7121aa22589c822a5597e408682b171b20249fbf72b8876d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0055/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7b4021c84f2f25069dac4dff10b9232f7fe285e4dd5b22807f3d9c86f046a40c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e469bc97c654b787b9065682166d5bf1c5de583907de67052ad1a642c33bbcb3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0056/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "29da9cfeb345eb2fac96fb81a33d1e4b62a2dae534b5946aec6c88232f2fb00f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7264f807b794694ad37721c9b648478bf0307a78c55fa99c5cbd7129482296d8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0057/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4a9a1bdd451695f6a198cda2ac52e79299405cb7626e1b6755901a448dc1c76c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a99533bdc09d7db49ef577c13b3eb9e501d7e28db09b8497bf4a1c3cf775127d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0058/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a6997ad854dbe6ea49b104eeeebe3805a89f9dd27a875b472e1a5a14dd41a64d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "21d941d7ae2bf3e53a39dd132ab0f6b682facbe1a0ed3922daf5e050d42cce8a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0059/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e1148365e739a27e5d920ab66a18d7588670254af31e5a406a832fe582618531",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f573a53e3777469d3a4fa40f7f3a40f9baf0727b21dcca65a245ccb4503ea8d4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0060/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b66aa7e3d156da84b350e152fd44fdef7f564671ff1be8122b7c73a70a524337",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e778f3aaa6007e623acd562b24b5eea06d269c7f8599b7d8dfd03e47c7edec01"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0061/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5cf45eaadb5eeb89ef2da92ba48075d291c20967b78d5db3ceac15f1d2b2e611",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ab7eaddf2270506dee918add6f96f123eee193b736d5fed4138653b036722d9f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0062/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1747c9115cccbba08373f3d9762be54ad2755bf67c6f8d44415d2917c2f28684",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ef3c988ed1c0c7b346796bed51a567d9d18cf9656c6864664d84abb931fdccf2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0063/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "477e184b0d4ba9c49fcd1655e07c830c4ef37475eefd0d75f15c5adb41245deb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f41dd422032376fb2d2221dfb33dd1afc8cfbcef8be2e2f4375cb1b5bee0baf5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0064/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "15fc8fb620e3b91024c0a72d9612c6d5b58f525daa9ea17b60854f719d24ca55",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7b6e48b3a8bd88ffbfed1e0fb6d80bf775d1a75e0e343413dd2d4dd45b585f43"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0065/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1c2ef6c9d45b1d9f40685e4f236dae46fa4e2884d364f67ec1518473fb53b0f9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "232083e329dd52e81fc2fd41cf1c772720d22a1837c6b6f864a67802c282726a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0066/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c2ed4a381b19e89cd5cd8d010fea7f9db6dae906b04e4a44e5b10fa4fdab81eb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "dee42e85048cbad3ae606c6667be0800fa34c55423f2175fae2266e6cbbd42cd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0067/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d21033083f3090dcb7e12f0779554255ea8f3507b5eefff76c79a0188b4d1b1f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ce47ed03500974d5bfc463d5653756fd2c6dce3ff21b051bee73875238f0e5de"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0068/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f85cf4d8f41c9c616159ed5dfe327dca2be3a9c1d85fbb8c0659089b47011c86",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c9f0c260b7af13842f26f6395891d37ee15e75b64b9124f15e2a6c098692460e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0069/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "86dd9e6e3647129a555f363b9e525278236552db9da5d0e0dd834cd8b3d1fd83",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "7f9c4405017143c23915456babfa09d60d670d74623893890868481f004bab66"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0070/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "75ec69e92e56728f1d5d2580f4d4e99b0fb345b5105df0156874c085debfdadd",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d12e33ffe108decb66e8b1eef34e0bd94f07733a04c64ed712e41195bd18c71e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0071/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ebabfa83df315681c23434c9e2f79f67abcde401fdbeabdb4278d6c758d7fec0",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "52978c0323340a4439ca6693e889ae0d2f1e385e995c9faf29b641225223902d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0072/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "28f251e7d2e5917ee4c71b38dbe76b963e307166739a0d78cfaadcead2f6868f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3b830b72b5fcb7041137805126ff3e11668ff39bd1c1d899ce7ae65f565fa6e3"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0073/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fe923b4e345e59247401a7bc901a4bd311b912fb03a2e8342600ebce6842a0af",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ac83678b26ffae7ca0b4dcc41f558ea1345bc7b18c112647e2251beb1e27a58b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0074/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fa9e319464d59d642c133e6f21ab7721e78b63717cb9471facdeeafe935e9936",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "94a6fc8fef562056963689ad97e43ab6185effd80e3dfce067d708326ae162b7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0075/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c8a2154b9e9a8a5818f1c9fd7a6ab8c9892f71b918a04bd68da204059ac0a277",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "90a5cd3cbfc3db53e233df4c13bfdc81b58ad8932b22403ef242f6020e53e041"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0076/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "119b42721e1c064beac9bb227976f92574b7ace4831c7ddffe51fe3983235948",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "cf7ac695a6e3fab6ef08ee7c00ed986354a54c8eb3108cd86c7452e0625720bd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0077/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "da4e75b53b33fb43ccf49eedf79a84732af82a178b5d20ddec5957c3d79a1478",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "382ebfe8f546c270c9fb51aa217537013086e242f4a4583e0e642bc1e834b40d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0078/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3953312ba083063038c173b30ccb5112384c0229284c810c8cc4538cd44504ad",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3a46b6acee9d622bf3dfbd151ae28fe70f8c41d62b58aae2bcd11481174bd8bd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0079/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2aae9fa067b29058659b1f3c4bff03d425d59ea12c555df0ef839c566ba9fd93",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "86d7c8c6da834e20c4afda947d3ac856074ec2ef6894d357c78769d4aad7ad82"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0080/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "704eb3e0fd08ea4752b06bee64587c405f95a9c02bdae3c45adec5bbcf4e5278",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "cfb1008777f474bcdd787957535457fdf8dda5323c7aab0819624cbf5dbde750"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0081/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e892c891843e9aefa23b175f707b2c974c2679591cfa93dd701fb742bd7965e8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "951273abd5c5e1cbb44e83c5259e74ea225e6d6ac451c5cb3ec7f5e2fca799f9"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0082/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6c527d4aede1f3435e74c777ab288aea355edf06521f4a038a9652efee71a385",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "92abf617a4eddb3bf3a8d7d589ff98b37e512c1f12ad901d5863580ea679a1be"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0083/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ba219d33f89588d6a323f89e2549037fc2ea6d7880b1738db96f0f704b7f610e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3d9c37416292d7760dc7adb6a794d8083b10cdca09e8d123100f7de0123d2e48"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0084/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0ab88a68891a06430db333c80042d62ffb44ee542cd530280aafe809cfc9609f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a12a974027f1809ad973febee4ee122d0b0b39075853409c98fc54499c417cde"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0085/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d3e63b3883b06ba8163e508cbab306d0ac885d2d03a064c27884fc0030c31b3a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f527e464e34c2da7315a61eae4eed3c5daaa00bcf2e863c21adb9fa3a2df6242"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0086/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2003c442b9146c9a8ab41bd7fd997ec0d41db99cfce086613bb9753f344749cb",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4624c8ec9603e3ca249d33dd447a03a620d2f4ec49e2c1cb2501de4b1a91a171"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0087/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "62cd15d54f0ffc84b420587820c615efc3386a036b75f2a8a59c2274bd6ab365",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2dc7ad491a74742a0b3a9ea5057cd40f4dfb6573a7dcd33be70ebdbae3daa010"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0088/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c130e37e18b14e2d4c66f1fea2cd14da2138ee93e81af4437ac510c210256312",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "89b4676560fe16023b62dd1e066c582c7112c86538bdf94e693fb9d455d552fa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0089/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8bf80c186e0842540fdfd6ae24b6a4632174963a1772877e152dcb308877b983",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "61808944a988635fb84a698c0592d9b0a8695f951572f4ba5a20d4b018bbc5e5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0090/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b56055f47dcb3c6249aef618edc48653d77762955a10af57287c0439b4319cd0",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "35447acddc73e2ba6436f9f00696de0462897ac0c26fcb4e01ca994f10b876aa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0091/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c9268968b9ea8bce6b1e26b78a151ec460156b3dee6f2c39cb113dfb126dbee2",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3cee3cfce26a5418aaa9b8ccb1fe127d240cf2bfbf09d72ee280cdf947e8a06f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0092/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "41d439b2f0a515f2281d8bfced40eec0f907676ee7afbccb3ccb5f6589cd6550",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f4951053951ddd2f44b3d9b6a3a1fbed6a3f0e2c14698fd869223b4a52f75fdf"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0093/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b6de3be2b6e7584ba6dcdd77c0946fa7aa3431e18500fa45e8f08f64b664bfdc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "24ee27e90819790b0842e670ba0ebe92c012f552c49180179548085d7d5b3235"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0094/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "cf950f84a2a31ffbedde66956be8005aae0494ea5563bc16a32251dd0ada9dc9",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "36016dfeb2cc2de2ab40ee708a34f1ced9cc9da3b19acf1e8da2213d0ff00ebd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0095/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8e0298e5ecf73170350485de8d9170abb808bd980c628a97414a86adbde60c5d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "822a63940db0baafbec2be12818368318248b452bcdb58ff4a6865bf39bcd60a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0096/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3b302c1408447c1662e4d1acb7456462002b2eb2eba6a35ca69db6ba6c0e4185",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c0d1f62ec3632d527a1b4811da39af9a9c5c779d7c60148ee560474b299c209e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0097/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "119189b50dbc92f4c5e188f8d607a49ba966777d0606fda68294acef3bf635dc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b955880d3a2570f447b117561c1ae10db067f3bb60cfecd834c7bb13d01b51ac"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0098/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d836400729aeb8b176eff1396546e2560acc10e40311ed8ea674140c8e1d010c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "63a16226adf54962d632d187fdd684abb56b529fd1595f01c06a5962db3fcf4f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0099/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ea175dcde547d24a08c395eb3f12b7a851f3e220449429d87553536c4feee132",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "fad53a47dcaac041219b0dfcce9c457a547972be5ca0e2667ebcfbe987a8fa01"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0100/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "05a4d1d18a86ce98bd4047b37ab987c2c1c7395073069ea18e36bad2682c0c88",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4caab5d1defeed877cf18593d39f4ca50756f20d83d6df2a487d6b38d0f72323"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0101/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0509d7f55866b4ca7299ff22b11396bb7e1db7f087c88e0835dc0e4f8a6b35fa",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b5fdbd9452faca4fb2055c0b75f472e0b81f682ec34e9fe5637a9725271b1ffc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0102/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b631b11c99f8b31415bda25300ea8d131c8d6bf813dde128a99fc9fdfa8d7256",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "8e77eada07676589c3e9be2d683c5ae60c08d10756c99c90e240c4ec5485ceea"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0103/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "99c2593b18034cf6971348ee0119e24691b449ffab7686e3f6dafac2a22d6f36",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "55c2081f027e9f7049c9bcfb24a4764db261247ddb4a51ccf340b3c8f5e8c395"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0104/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "58b71d2b38799c543ef0c69c53745e0eec244cd5e8a8ddd975800bff60211bbe",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3eed803876872a214a4495ff5da8ea01e13c6de36c07656152242c2b0803a89d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0105/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a3157e6693056a9e0da0b8e02602454f83a093960a4af9c24b22d0bfa47a50c8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ca9b601b5587d6ed4cd2a10f8c04ad66d8799db2966ce7f260f5b9ce6935dd82"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0106/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f8ce7ef4aeeebb295643d90738ba432ec02acd3ac922d9145dc5e21b3d30408b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "b40efa973e8f7ca1a42030f5389e23e58f1f7afce228a9528442878d2b7efccf"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0107/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "af6c874e39203cf0b77cb42f6638c755f69bf44c8a1cbcac74aa8c62318a05e7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c190dde94d33ada2016760f55589e62c4fec822bbfa5bda9c46bd9f693ed8742"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0108/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5a4737bc588a9bf4fdb83060e69c603b1c68422a902e1b33f670148487224652",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "77615fc20b594ac43a9f271111dbeb9a110dd5906732b47ca9cc34c3363f28e2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0109/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6b130d65c511bac1497e6f24330a5394365fd85cb10a0170ee67550da1fc6b3c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "04561d06cf0120d5acfdfc69a8e294bfd604875d140324fad82bdfdebed7af73"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0110/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b56fb221f9a33576ca3c8a2c22d19a2c8911ae3630e8f15c1dc204489b5bd2e4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "65580b76bbd1e8c6c264445e49fbfb54e6b8bde347073cea4f0afe77e0cd549e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0111/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3376afe893301b5a8a20425dbf457adf7e35215de84fbedb4e704cfe843875c0",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c2a245b0899097fe69a9faeaecd2440bbd48fdb9e8ee4916d1c165cc3d40b5e7"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0112/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2355f6a03af3a432e6931b3ebf4e8e3ae93ce8b3b51c0b346ba79b862ffe38d6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "2960329d6089ef7ef4e70f938ea7f8f94538281be1394c2e35f9ec88acc8dddb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0113/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7b9092d35ce8abeab94016a4b68088a7c8996ce36b4a5d050f0e3ecfb88b0bc4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "721ce2d1db33c8355c36346871036d62380dc1fb809d96f392574bdc5a502550"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0114/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8bb54f4812eb7f82591ccfbe3c48ae19d3136f0facd34a0fb81f524dba4ce6d1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ff7cc8a543a5699e19db83f09a6eb33de272b892ca57b4d400a87531504be036"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0115/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4075612219c0124079a40705424693a6bbab3f6803383fb736cb946817a10fd6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a51faa39f70578174703801474ed6037c338e7f6362c1a4e0032f91736eb3864"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0116/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "66e0afef6e849817391a2693aff84d18ea275050e51e5a7bbe4c81764987e9cc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1eeb07c8b6115ed53e9b08f80ca3b91e1c9a7cd48ace5f3de664fe2b877e5c87"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0117/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b9cdebca86bd77fa9b4925716a95b7e4cdd1e9692c278aa08ecf41113e4f7ab4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e6a27d9d3da1039cf7d6ac9a0e89ff9d040540e29fdf7103fa16e5d3627ed00e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0118/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6ef240f63da8a04322840fafec896adf45bf4856ace4c3dbd9049556800119df",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "cf35cb2b343191bffe172459685f43f08a79a5bcff4e30fc61ca5784300354f4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0119/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "fb5da51d3e1bfb6ee266cb525eaa5179ac75a515cf310e004b0a1b43c0dd798a",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "379ffd5666c8c2363d6b2dcfc1bd0b9636228227876e28c3c0c11d2b60739fdd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0120/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1306149d56642278e4dfa00c7b32cb7711c4125765fb3b4762c2125c56154ae1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "84ff5965ee71aa3d16f3eb420231780883a5435a44fbf59d071ebdb69a2bf98a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0121/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f04c10475d290af43bce8d66e119bb8a48e3b2d82083406e6a0e82c196323d42",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ea58f55bcf541c5c3d22ba733b65073106027b9cddcb42475a7377d79c4ad4de"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0122/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "04c141f215dbb049cdb260c6192a2c097e39f1cd530d8647656dd4be3d7a1393",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "278fea961b136fe238f04c951606586c963eb1ea3aa99ba8bd9a9213c3c7339a"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0123/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "5b392405252c50342d2c6c12af59a124daa46e224befc1c00fce6cba4790965b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6a379ba077aaa6c4c8351a39e2684d0e39d5f4b36c16f367debd4abf6acf6926"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0124/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a031b53ac6a28ce13c6a1122de9499b30e8f9f9364860debd6eee0a0b7d1b679",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e2941fc3b7a819c78782fea72777547fc8ad45cdf121b342c22f3a350e17c2c6"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0125/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "92a34e58e534516e50e546e73f3dcb393744f041a302516f26f44f908af5e947",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "de48549311dcb070aeb70c47e139a1c62863756325542f33192fe1e0515c4091"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0126/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ab23391ae4805d966f68cec11e41176bad482b9c1c9fb51722257a3681a8e863",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e9a69f509973947434745f30363b3ea9d6ede33b1eaa3bdca8a60ea0e3d92145"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0127/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "769cfd9c4d926a073424d7fcfa54b032871c6cf6e6b2a747188faf5b686c3eff",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3bd2ce568992c65cc11936e68f22112045b4c7ff9f4477fe742ef5dd2e0d18cc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0128/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9248abcf70d1de73b6c34776348e5737ab0c565de48799fce18ef7578e5ce79e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "385a7401307674a283d4bfbcca5606d969ab07abdab9a3199cbdb5b6fc86379e"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0129/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b1d2351ddcb097f6de6d1df1641238c42179dea440016c4c04f95e1804099c23",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "10ae1d99abab8ba19464414b376aa67d153a9ecf9a1ef1d97b73ca55507228d2"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0130/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a1c1b2de555889a9ef7e0f0b0c9c049c913c7f19ac3576f49fab886189809b62",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ca192a3f64215b0be57295e3052da01ca1f1615c6d373d36b10fef19d268d4d4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0131/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "44887f635968204461d0db5f3910dd1d3caad10d3feafca44a7748b7ad2af8f8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "5d36ae8ca9842005c07650efdc505929dd2cfcb4d0390a52248b0a097206f165"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0132/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "70a0ff3dac954dd67506f4a0de70f963fd0812abfd4b577cf99ff861a9e53f96",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ab39ec4e26f7660ed21c777483b104a640b25ee791f60c28b4e069588d4cfe2f"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0133/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a34b83188fee2a3e78004797d73bb788c51fa5c3468c7b841ac3db57152db621",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "3251c7233c71492ad77fc9e8d97d1574caeeffbdba7320378290250cbeb733fb"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0134/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "72b5d179fcabe1a1ab2cfd78e69d309b211b002b3796b12ec443b619586ad7bc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "539c768274de5aed61ad1b40ce656751c0ee3b2763ef74782722ee5a3f794c85"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0135/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b34f80f966961d1cf6be335460c7a5ac041897744b3c606de7acf96759856588",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "120cf6c1ace37a607412c2bc4c7e7d59c6537ecc1bfb01b203920c5d70d347c4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0136/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a7f59d73834ee80c02974d5c7dbbba69fa2b7478bc7b6dbd58141461173eca2f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f24e718cbf9caf32b7fe17963851aa87adbb3da6381193e48f519a01f79d0fcc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0137/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "65b75633b0ab8efd5d7393e6413b38b3a6c40ea27a3684ee6ecd81f2475f601d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "efce5363d9dbb60064b1eedb99bd80081835ea0521329a03e901dfd2f69ad0fc"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0138/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ff937f12fc050289476b7544685d30930a710918aeb4a06a56500d8ecbac17ec",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bb7eb657bd727c8b29c2d06b7edf9626f71e7c968470104426faf39d5206c8f5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0139/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0958a6ccd161669da8331e54a28b17ffa5e3ee4cd4f0874cd16839aef8fe974d",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "fe23178c3824ea18c723c9c34b77e6c08dbdab8438af360e44ae46122a58a557"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0140/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6a4960cf371fd2a0829c829c979d0cfd2701fd1288032063677864cf8291c2b8",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "673d415d8742ec8385116e416b96bb762306c56b02bb883675b72f96ccb98bc4"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0141/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "86adcea8f7b29332f39ea40c974e89e35da9a5f750645fa7c3197d90dbdbf96b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6bf8060d6c9356ba5688c073ee288d1e1d0997d4af5eeffd346fc514f7ae1d5b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0142/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8d19e228274bccf92beb40609fe48dd5205a1b092dc4222be4080e2a1e16424b",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "9a03f12cf151ed88330aac8800d239dc5c3e9f0788bf0a946db22d5dfd5fe60d"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0143/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "a38ff5985fa8bca644e88917c185d00fc182ea2c9f23084a0a750b82d6ee773c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "ae17bb3515764d370957ec669e1d19f26eb92747b7c655a4ad58c90033b71f09"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0144/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8087259e1e5bf899b19a990ccadf500e4f47049f8370165a3ce4fae4320fba9c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d6807cb883ea8348ac96dcd3b91d3fa34e2e534072d077e7d953b0ca5c574aaa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0145/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c74637db2808bea6e163bb85a0eb97aebe2b16b3bef39fbe66b310ed18e334a5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "444cef99705ab599965b5ab560c2a5f52f3a2e50463539f7d967dd35e0476ec8"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0146/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "549d4e03745758d557b8b52f08dffff37d5f2ab1093cd52d387092fd775a0610",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "9f84da8d9e75a36bd570a6ae375d225be4480d2d9c70109960774698b121236b"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0147/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "9a529028fbf11c7653ef604caa28ed8e6829e2744c38ab7f96e1cb7b734aabe4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d6a67d282918f7e6d502d47708ce56bc096e6d2d149d27cda7d3e1b10ff935bd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0148/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "577fb92a3fed9ad89e02540c92a57f9b61f4b108a8d44ce8516e44342da65a47",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "32958bd377f009b37fed2689c154ca984857a122b8e15629b2c0f626e5e429e5"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0149/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4f15bcbee34ecf9bc5408422af304f02b7934167114dcb9e15860881547d4301",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e3e7ed5b83fce1af2bffc8307d914d8c08d39cbfbe54bfdcdb34993c6b5655d1"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0150/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ed9993e04c30113d531ca683a128dfaa4646bc813b3e46d48233860bad5e3a28",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "a7ae57a51f972966de560e75617dd532bd4c72ff164e15989976564a823dd0cd"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0151/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f637f6896ec22e95f5785bdf21241425f68ebcf0c0de5fcac4db09a3ee4b3f58",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4f3471451e8e98c4361a7591f7a253943b8117b9cbaafaf39c1ba80f06c79441"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0152/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "6a6a315c1bfabaee4893318ce014462efaf8027c1c7788966409c21ef02b2c15",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "208afc2f24fe01d44b727a705c81ebc1a824c842e21893837e3a2e3e5a33b4aa"
+        },
+        {
+          "path": "runs/format-repair/test/direct/kimi/expanded/expanded-0153/predictions.jsonl",
+          "selected_rows": 24,
+          "selected_bytes_sha256": "5eba788099bf0e82edb3c98d42474cbbdd670c5697e40f49abdab8173a70f598",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "722eb710931b073729d44e276306bbf7c56b1a3a8726cbda8d591160f9aec478"
+        }
+      ],
+      "model_ids_echoed": {
+        "moonshotai/Kimi-K3.1-Pro": 9204
+      },
+      "snapshot_sha256": "18b494352811225cb5aa4e0b714be9064ac2d3a122fa4ad4277f75841e949237"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "856c08810e91a2b6af9853f95a5bca182bd4ce1bbdaf1500b0449a9af4409226",
+    "accuracy.pdf": "508bcc927739ac3d4b7c3576a33f26ad3196ffd96d541a65452381eeaed3c1f1",
+    "accuracy.png": "c90c36189b5a39de919cf7a00fb2e60d776082701bcb73622a30d1f4973e1930",
+    "case_scores.csv": "a1ce328242c13b242ad6c689aec0faeef4af119a6d6b2722e187f8e808ba0125",
+    "locked_predictions/kimi.jsonl": "18b494352811225cb5aa4e0b714be9064ac2d3a122fa4ad4277f75841e949237",
+    "output_diagnostics.json": "2af8b831b7136b1e9f63378d9f052186d327b56d30832b8a4f3d14e405d16f2c",
+    "report.md": "b37694903ea955a7113b7b4b3f294250fbb5af0b0cc03bcbd94e184c70478956",
+    "report.pdf": "ccacd40969d3087130e73e3d16f6568ccace70e1c19377732bcd95a47a48a6b7",
+    "results.json": "c6cf7dfb6f2691b8bcbd08bb54730d01273608d4d398d8918998ca73138c5952",
+    "scoring_plan.json": "ce152f641bda46a7278cef4f4e5d3caea5b29c85e591e592c7baf6d7a958c5e8"
+  }
+}
