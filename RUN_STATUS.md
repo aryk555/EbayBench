@@ -1,38 +1,62 @@
-# EbayBench | December 5 checkpoint, 3:54 p.m. Eastern
+# EbayBench progress · December 05, 04:07 PM Eastern
 
-**The primary comparison uses five prior decisions.** On 345 identical offers from 115 sellers, the real seller's history improved action accuracy by 13.3–19.1 percentage points for the three completed direct-answer models. All 3,105 responses were valid.
+Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
-| Model | Real seller | Similar seller | No history | Gain over similar seller, 95% seller interval |
+## 345 identical offers from 115 sellers
+
+| Model | Real history | Similar history | No history | Real minus similar, 95% seller interval | Real minus none | Fixed / spoiled | Valid replies |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DeepSeek Flash | 245/345 | 191/345 | 71/345 | +15.7 pp (+8.7, +22.9) | +50.4 pp | 86 / 32 | 1035/1035 |
+| Qwen 3.8 | 259/345 | 193/345 | 66/345 | +19.1 pp (+12.2, +26.1) | +55.9 pp | 98 / 32 | 1035/1035 |
+| Kimi K3.1 Pro | 252/345 | 206/345 | 90/345 | +13.3 pp (+6.1, +20.6) | +47.0 pp | 83 / 37 | 1035/1035 |
+
+Human decisions: 264 accepts, 20 declines, 61 counters. Counts show correct actions. Interval estimates resample whole sellers.
+
+[Two-page report](runs/original-five/checkpoints/deadline-3-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-3-models/accuracy.png) · [All action-specific and price results](runs/original-five/checkpoints/deadline-3-models/results.json)
+
+## 60 identical offers from 20 sellers
+
+| Model | Real history | Similar history | No history | Real minus similar, 95% seller interval | Real minus none | Fixed / spoiled | Valid replies |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Astra | 48/60 | 36/60 | 17/60 | +20.0 pp (+0.0, +40.0) | +51.7 pp | 18 / 6 | 180/180 |
+| Luna | 50/60 | 36/60 | 13/60 | +23.3 pp (+5.0, +43.3) | +61.7 pp | 18 / 4 | 180/180 |
+| DeepSeek Flash | 47/60 | 33/60 | 10/60 | +23.3 pp (+8.3, +38.3) | +61.7 pp | 17 / 3 | 180/180 |
+| Qwen 3.8 | 47/60 | 33/60 | 9/60 | +23.3 pp (+6.7, +41.7) | +63.3 pp | 19 / 5 | 180/180 |
+| Kimi K3.1 Pro | 47/60 | 35/60 | 15/60 | +20.0 pp (+0.0, +40.0) | +53.3 pp | 18 / 6 | 180/180 |
+| GLM 5.3 Flash | 46/60 | 35/60 | 12/60 | +18.3 pp (-1.7, +38.3) | +56.7 pp | 19 / 8 | 175/180 |
+| Claude Opus 5.5 | 51/60 | 34/60 | 16/60 | +28.3 pp (+10.0, +46.7) | +58.3 pp | 21 / 4 | 180/180 |
+
+Human decisions: 49 accepts, 3 declines, 8 counters. Counts show correct actions. Interval estimates resample whole sellers.
+
+[Two-page report](runs/original-five/stage20/report.pdf) · [Graph](runs/original-five/stage20/accuracy.png) · [All action-specific and price results](runs/original-five/stage20/results.json)
+
+## Collection status
+
+Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.
+
+- Astra: 728/1,035 recorded.
+- Luna: 727/1,035 recorded.
+- Claude Opus 5.5: 960/1,035 recorded. Settled Claude API use including development: USD 2.92.
+- GLM uses its separately qualified 32,768-token serving configuration. [Raw development qualification](runs/format-repair/standalone-glm/qualification.json).
+
+## Disjoint replication
+
+The larger frozen sample adds 2,934 offers from 978 different sellers. Per model, 8,802 calls cover the three primary conditions and 402 additional calls cover a twenty-example subset.
+
+- deepseek: 7,800/9,204 recorded.
+- qwen: 7,800/9,204 recorded.
+- kimi: 6,900/9,204 recorded.
+
+## Additional history-length experiment
+
+A fixed subset of 201 offers from 67 sellers supported all four history lengths. The same comparison seller was used at each length. All 4,824 predictions from the three direct-answer models were valid.
+
+| Model | 5 examples | 10 examples | 15 examples | 20 examples |
 |---|---:|---:|---:|---:|
-| DeepSeek V4.1 Flash | 245/345 (71.0%) | 191/345 | 71/345 | +15.7 pp (+8.7 to +22.9) |
-| Qwen 3.8 | 259/345 (75.1%) | 193/345 | 66/345 | +19.1 pp (+12.2 to +26.1) |
-| Kimi K3.1 Pro | 252/345 (73.0%) | 206/345 | 90/345 | +13.3 pp (+6.1 to +20.6) |
+| deepseek | 148/201 | 170/201 | 168/201 | 169/201 |
+| qwen | 157/201 | 174/201 | 168/201 | 169/201 |
+| kimi | 155/201 | 173/201 | 170/201 | 172/201 |
 
-The real sellers accepted 264 offers, declined 20 and countered 61. Each prompt contains either five decisions by the seller, five by one similar seller, or no history. Each target was the first buyer offer, and the actual manual decision is the answer key. The interval resamples whole sellers.
+Ten scored highest for all three models on this selected group. The similar-seller histories also became more informative. The primary benchmark keeps five examples.
 
-[Two-page report](runs/format-repair/results/direct/modal_only_deadline_results/report.pdf) · [Graph](runs/format-repair/results/direct/modal_only_deadline_results/accuracy.png) · [Per-action accuracy, counter-price errors and two real examples](runs/format-repair/results/direct/modal_only_deadline_results/report.md) · [Raw source proof](runs/format-repair/results/direct/modal_only_deadline_results/source_proof.json)
-
-## Benchmarks still in progress
-
-- **Astra and Luna:** 645/1,035 and 617/1,035 recorded predictions at 3:53:51 p.m. A coordination slot now runs an additional isolated respondent, for five in parallel. Original model IDs, prompts and five-example histories are preserved. [Live counts](runs/deadline/collection_status.json) · [Handoff record](runs/deadline/dispatch-handoff.json)
-- **Claude Opus 5.5:** 90/90 development replies were valid. On the first 60 test offers (20 sellers), it got 51/60 correct with real history, 34/60 with similar history and 16/60 without history. All 180 test replies were valid. At least 410 of the full 1,035 test predictions were logged. [Report](runs/claude/results/stage20/report.pdf) · [Raw replies](runs/claude/results/stage20/predictions.jsonl) · [Usage ledger](runs/claude/usage.json)
-- **GLM 5.3 Flash:** 89/90 valid development replies qualified its separately reported 32,768-token setting. Its result uses a different serving configuration from the direct-answer trio. [Qualification and native sources](runs/format-repair/standalone-glm/qualification.json)
-- **Large replication:** 2,934 different offers from 978 sellers. The direct-answer workers have logged at least 4,500/9,204 requests for DeepSeek, 4,500/9,204 for Qwen and 3,300/9,204 for Kimi. Each model has 8,802 required five-example or no-history requests and 402 additional twenty-example requests. [Frozen frame](runs/expanded/frame/manifest.json)
-
-On the same first 60 offers, Astra got 48/60 right with real history, 36/60 with similar history and 17/60 without it. Luna got 50/60, 36/60 and 13/60. These 60 are included in the original 345. [Five-model checkpoint](runs/format-repair/results/direct/five_direct_stage20_results/README.md)
-
-## Separate history-length check
-
-All three Modal models finished all eight conditions on the same 201 offers and 67 sellers, with 4,824 valid decisions. Each length uses the same real seller and the same comparison seller for an offer. Counts below are correct predictions with the real seller's history.
-
-| Model | 5 examples | 10 | 15 | 20 | Extra correct from 5 to 10 | Change in real-minus-similar gain, 95% seller interval |
-|---|---:|---:|---:|---:|---:|---:|
-| DeepSeek | 148 | 170 | 168 | 169 | +22 | +8.0 pp (+0.5 to +15.4) |
-| Qwen | 157 | 174 | 168 | 169 | +17 | +4.5 pp (−3.0 to +11.9) |
-| Kimi | 155 | 173 | 170 | 172 | +18 | +3.5 pp (−4.0 to +11.4) |
-
-Ten had the highest observed own-history accuracy for all three models on this group. The similar-seller histories also improved predictions. Intervals in the table are pointwise; each model's JSON also reports intervals adjusted for three length contrasts. Only 67 of the 978 sellers supported twenty examples for every target, so the primary evaluation retains five.
-
-[DeepSeek](runs/format-repair/history-length/results/direct/deepseek/67-sellers/results.json) · [Qwen](runs/format-repair/history-length/results/direct/qwen/67-sellers/results.json) · [Kimi](runs/format-repair/history-length/results/direct/kimi/67-sellers/results.json) · [Eligibility counts](runs/expanded/history_availability.json) · [Frozen length protocol](runs/format-repair/history-length/plan.json)
-
-[All verified panels and later updates](RESULTS.md) · [Reproducible releases](https://github.com/aryk555/EbayBench/releases) · [Research assessment and track fit](docs/research-brief.md)
+[Length report](runs/format-repair/history-length/summary/67-sellers/report.pdf) · [Sampling and data restrictions](docs/available-run.md) · [Research assessment and track fit](docs/research-brief.md) · [All scored cohorts](RESULTS.md) · [Reproducible releases](https://github.com/aryk555/EbayBench/releases)
