@@ -3,6 +3,7 @@ from pathlib import Path
 from hashlib import sha256
 import argparse, json, sys, os
 import fcntl
+import time
 from tempfile import NamedTemporaryFile
 from datetime import datetime, timezone
 root=Path(__file__).resolve().parents[1]
@@ -37,8 +38,9 @@ def main():
     responses=[]
     for r in schedule:
         p=sp/args.model/(r['session']+'.json')
-        if not p.exists():continue
+        if not p.exists() or time.time()-p.stat().st_mtime<1:continue
         raw=p.read_text().strip()
+        if not raw:continue
         try:validate(raw);kind='valid'
         except (ValueError,TypeError):kind='invalid'
         responses.append(dict(**r,raw=raw,kind=kind,model=args.model,utc=stamp(p),interface='Codex isolated respondent',reasoning_effort='low'))
