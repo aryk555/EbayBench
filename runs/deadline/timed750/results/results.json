@@ -1,0 +1,1499 @@
+{
+  "protocol": "ebaybench-5-20/scoring-v1",
+  "scope": "checkpoint",
+  "accuracy_weighting": "observed checkpoint offers, equal weights",
+  "offers": 139,
+  "sellers": 76,
+  "actual_counts": {
+    "decline": 7,
+    "accept": 112,
+    "counter": 20
+  },
+  "actual_weighted_pct": {
+    "accept": 80.57553956834532,
+    "decline": 5.0359712230215825,
+    "counter": 14.388489208633093
+  },
+  "strata": {
+    "standard": {
+      "offers": 139,
+      "sellers": 76
+    }
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "primary_model": "gpt-6.2-astra",
+  "models": {
+    "gpt-6.2-astra": {
+      "arms": {
+        "none": {
+          "correct": 46,
+          "total": 139,
+          "raw_accuracy_pct": 33.093525179856115,
+          "accuracy_pct": 33.093525179856115,
+          "gap_to_recorded_actions_pp": 66.90647482014388,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 27,
+              "total": 112,
+              "accuracy_pct": 24.107142857142858,
+              "weighted_accuracy_pct": 24.107142857142858
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 18,
+              "total": 20,
+              "accuracy_pct": 90.0,
+              "weighted_accuracy_pct": 90.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 106,
+            "accept": 27,
+            "decline": 6
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 18,
+              "median_abs_pct_ask": 3.028534370946823,
+              "mean_abs_pct_ask": 3.7286268831071485
+            },
+            "shared_5": {
+              "n": 6,
+              "median_abs_pct_ask": 3.639382902684403,
+              "mean_abs_pct_ask": 4.755054782681914
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 87,
+          "total": 139,
+          "raw_accuracy_pct": 62.589928057553955,
+          "accuracy_pct": 62.589928057553955,
+          "gap_to_recorded_actions_pp": 37.410071942446045,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 78,
+              "total": 112,
+              "accuracy_pct": 69.64285714285714,
+              "weighted_accuracy_pct": 69.64285714285714
+            },
+            "decline": {
+              "correct": 0,
+              "total": 7,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "counter": {
+              "correct": 9,
+              "total": 20,
+              "accuracy_pct": 45.0,
+              "weighted_accuracy_pct": 45.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 89,
+            "counter": 45,
+            "decline": 5
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 9,
+              "median_abs_pct_ask": 6.265664160401002,
+              "mean_abs_pct_ask": 9.305244116253197
+            },
+            "shared_5": {
+              "n": 6,
+              "median_abs_pct_ask": 6.82854647595833,
+              "mean_abs_pct_ask": 7.357848067399175
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 103,
+          "total": 139,
+          "raw_accuracy_pct": 74.10071942446044,
+          "accuracy_pct": 74.10071942446044,
+          "gap_to_recorded_actions_pp": 25.899280575539564,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 88,
+              "total": 112,
+              "accuracy_pct": 78.57142857142857,
+              "weighted_accuracy_pct": 78.57142857142857
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 14,
+              "total": 20,
+              "accuracy_pct": 70.0,
+              "weighted_accuracy_pct": 70.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 95,
+            "counter": 40,
+            "decline": 4
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 14,
+              "median_abs_pct_ask": 0.8079847908745245,
+              "mean_abs_pct_ask": 5.146150726495611
+            },
+            "shared_5": {
+              "n": 6,
+              "median_abs_pct_ask": 2.5025025025025025,
+              "mean_abs_pct_ask": 4.79286550866946
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 11.510791366906474,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            0.6896551724137931,
+            22.62773722627737
+          ],
+          "fixed": 30,
+          "spoiled": 14,
+          "unchanged_correctness": 95
+        },
+        "own5_minus_none": {
+          "difference_pp": 41.007194244604314,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            29.496402877697843,
+            52.083333333333336
+          ],
+          "fixed": 64,
+          "spoiled": 7,
+          "unchanged_correctness": 68
+        }
+      }
+    },
+    "gpt-5.6-luna": {
+      "arms": {
+        "none": {
+          "correct": 30,
+          "total": 139,
+          "raw_accuracy_pct": 21.58273381294964,
+          "accuracy_pct": 21.58273381294964,
+          "gap_to_recorded_actions_pp": 78.41726618705036,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 9,
+              "total": 112,
+              "accuracy_pct": 8.035714285714286,
+              "weighted_accuracy_pct": 8.035714285714286
+            },
+            "decline": {
+              "correct": 2,
+              "total": 7,
+              "accuracy_pct": 28.571428571428573,
+              "weighted_accuracy_pct": 28.571428571428573
+            },
+            "counter": {
+              "correct": 19,
+              "total": 20,
+              "accuracy_pct": 95.0,
+              "weighted_accuracy_pct": 95.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 125,
+            "decline": 5,
+            "accept": 9
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 19,
+              "median_abs_pct_ask": 3.775009437523594,
+              "mean_abs_pct_ask": 7.183844439054242
+            },
+            "shared_5": {
+              "n": 3,
+              "median_abs_pct_ask": 6.25156289072268,
+              "mean_abs_pct_ask": 5.8582972255114685
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 86,
+          "total": 139,
+          "raw_accuracy_pct": 61.8705035971223,
+          "accuracy_pct": 61.8705035971223,
+          "gap_to_recorded_actions_pp": 38.1294964028777,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 78,
+              "total": 112,
+              "accuracy_pct": 69.64285714285714,
+              "weighted_accuracy_pct": 69.64285714285714
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 7,
+              "total": 20,
+              "accuracy_pct": 35.0,
+              "weighted_accuracy_pct": 35.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 92,
+            "counter": 35,
+            "decline": 12
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 7,
+              "median_abs_pct_ask": 6.265664160401002,
+              "mean_abs_pct_ask": 10.068691620237052
+            },
+            "shared_5": {
+              "n": 3,
+              "median_abs_pct_ask": 8.727181795448868,
+              "mean_abs_pct_ask": 8.072392415975754
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 102,
+          "total": 139,
+          "raw_accuracy_pct": 73.38129496402878,
+          "accuracy_pct": 73.38129496402878,
+          "gap_to_recorded_actions_pp": 26.618705035971217,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 89,
+              "total": 112,
+              "accuracy_pct": 79.46428571428571,
+              "weighted_accuracy_pct": 79.46428571428571
+            },
+            "decline": {
+              "correct": 2,
+              "total": 7,
+              "accuracy_pct": 28.571428571428573,
+              "weighted_accuracy_pct": 28.571428571428573
+            },
+            "counter": {
+              "correct": 11,
+              "total": 20,
+              "accuracy_pct": 55.0,
+              "weighted_accuracy_pct": 55.0
+            }
+          },
+          "predicted_counts": {
+            "decline": 9,
+            "accept": 95,
+            "counter": 35
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 11,
+              "median_abs_pct_ask": 2.7237354085603127,
+              "mean_abs_pct_ask": 4.4671954167446755
+            },
+            "shared_5": {
+              "n": 3,
+              "median_abs_pct_ask": 6.25156289072268,
+              "mean_abs_pct_ask": 4.37277350260712
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 11.510791366906474,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            0.0,
+            22.794117647058822
+          ],
+          "familywise_95_bonferroni_pp": [
+            -2.962962962962963,
+            26.056732184149812
+          ],
+          "comparisons_in_family": 4,
+          "fixed": 31,
+          "spoiled": 15,
+          "unchanged_correctness": 93
+        },
+        "own5_minus_none": {
+          "difference_pp": 51.798561151079134,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            39.130434782608695,
+            63.333333333333336
+          ],
+          "fixed": 83,
+          "spoiled": 11,
+          "unchanged_correctness": 45
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "arms": {
+        "none": {
+          "correct": 24,
+          "total": 139,
+          "raw_accuracy_pct": 17.26618705035971,
+          "accuracy_pct": 17.26618705035971,
+          "gap_to_recorded_actions_pp": 82.73381294964028,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 7,
+              "total": 112,
+              "accuracy_pct": 6.25,
+              "weighted_accuracy_pct": 6.25
+            },
+            "decline": {
+              "correct": 0,
+              "total": 7,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "counter": {
+              "correct": 17,
+              "total": 20,
+              "accuracy_pct": 85.0,
+              "weighted_accuracy_pct": 85.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 123,
+            "decline": 9,
+            "accept": 7
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 17,
+              "median_abs_pct_ask": 7.129277566539924,
+              "mean_abs_pct_ask": 9.824028558030852
+            },
+            "shared_5": {
+              "n": 4,
+              "median_abs_pct_ask": 6.900790882884934,
+              "mean_abs_pct_ask": 6.281227637895398
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 81,
+          "total": 139,
+          "raw_accuracy_pct": 58.273381294964025,
+          "accuracy_pct": 58.273381294964025,
+          "gap_to_recorded_actions_pp": 41.726618705035975,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 69,
+              "total": 112,
+              "accuracy_pct": 61.607142857142854,
+              "weighted_accuracy_pct": 61.607142857142854
+            },
+            "decline": {
+              "correct": 0,
+              "total": 7,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "counter": {
+              "correct": 12,
+              "total": 20,
+              "accuracy_pct": 60.0,
+              "weighted_accuracy_pct": 60.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 76,
+            "decline": 7,
+            "counter": 56
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 12,
+              "median_abs_pct_ask": 7.847656013099643,
+              "mean_abs_pct_ask": 9.049557794922165
+            },
+            "shared_5": {
+              "n": 4,
+              "median_abs_pct_ask": 7.697236809202304,
+              "mean_abs_pct_ask": 6.679450601054083
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 91,
+          "total": 139,
+          "raw_accuracy_pct": 65.46762589928058,
+          "accuracy_pct": 65.46762589928058,
+          "gap_to_recorded_actions_pp": 34.53237410071942,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 77,
+              "total": 112,
+              "accuracy_pct": 68.75,
+              "weighted_accuracy_pct": 68.75
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 13,
+              "total": 20,
+              "accuracy_pct": 65.0,
+              "weighted_accuracy_pct": 65.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 46,
+            "accept": 81,
+            "decline": 12
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 13,
+              "median_abs_pct_ask": 2.376425855513308,
+              "mean_abs_pct_ask": 3.550849906754657
+            },
+            "shared_5": {
+              "n": 4,
+              "median_abs_pct_ask": 2.2926358475514226,
+              "mean_abs_pct_ask": 2.709208646456381
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 7.194244604316546,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            -3.7037037037037037,
+            17.80821917808219
+          ],
+          "familywise_95_bonferroni_pp": [
+            -6.666666666666667,
+            20.689809113300548
+          ],
+          "comparisons_in_family": 4,
+          "fixed": 28,
+          "spoiled": 18,
+          "unchanged_correctness": 93
+        },
+        "own5_minus_none": {
+          "difference_pp": 48.201438848920866,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            37.69230769230769,
+            58.13953488372093
+          ],
+          "fixed": 74,
+          "spoiled": 7,
+          "unchanged_correctness": 58
+        }
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "arms": {
+        "none": {
+          "correct": 21,
+          "total": 139,
+          "raw_accuracy_pct": 15.107913669064748,
+          "accuracy_pct": 15.107913669064748,
+          "gap_to_recorded_actions_pp": 84.89208633093526,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 0,
+              "total": 112,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 20,
+              "total": 20,
+              "accuracy_pct": 100.0,
+              "weighted_accuracy_pct": 100.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 131,
+            "decline": 8
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 20,
+              "median_abs_pct_ask": 6.258613525561842,
+              "mean_abs_pct_ask": 6.754338725713049
+            },
+            "shared_5": {
+              "n": 2,
+              "median_abs_pct_ask": 2.0833333333333335,
+              "mean_abs_pct_ask": 2.0833333333333335
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 82,
+          "total": 139,
+          "raw_accuracy_pct": 58.992805755395686,
+          "accuracy_pct": 58.992805755395686,
+          "gap_to_recorded_actions_pp": 41.007194244604314,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 74,
+              "total": 112,
+              "accuracy_pct": 66.07142857142857,
+              "weighted_accuracy_pct": 66.07142857142857
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 7,
+              "total": 20,
+              "accuracy_pct": 35.0,
+              "weighted_accuracy_pct": 35.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 87,
+            "decline": 8,
+            "counter": 44
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 7,
+              "median_abs_pct_ask": 6.25156289072268,
+              "mean_abs_pct_ask": 6.929429925713398
+            },
+            "shared_5": {
+              "n": 2,
+              "median_abs_pct_ask": 2.0833333333333335,
+              "mean_abs_pct_ask": 2.0833333333333335
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 99,
+          "total": 139,
+          "raw_accuracy_pct": 71.22302158273381,
+          "accuracy_pct": 71.22302158273381,
+          "gap_to_recorded_actions_pp": 28.776978417266193,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 89,
+              "total": 112,
+              "accuracy_pct": 79.46428571428571,
+              "weighted_accuracy_pct": 79.46428571428571
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 9,
+              "total": 20,
+              "accuracy_pct": 45.0,
+              "weighted_accuracy_pct": 45.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 35,
+            "accept": 98,
+            "decline": 6
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 9,
+              "median_abs_pct_ask": 0.0,
+              "mean_abs_pct_ask": 2.5316443638569286
+            },
+            "shared_5": {
+              "n": 2,
+              "median_abs_pct_ask": 1.8686296715741761,
+              "mean_abs_pct_ask": 1.8686296715741761
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 12.23021582733813,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            1.4285714285714286,
+            23.404255319148938
+          ],
+          "familywise_95_bonferroni_pp": [
+            -1.4598540145985401,
+            26.53087983445136
+          ],
+          "comparisons_in_family": 4,
+          "fixed": 33,
+          "spoiled": 16,
+          "unchanged_correctness": 90
+        },
+        "own5_minus_none": {
+          "difference_pp": 56.115107913669064,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            43.47826086956522,
+            67.91115984960688
+          ],
+          "fixed": 89,
+          "spoiled": 11,
+          "unchanged_correctness": 39
+        }
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "arms": {
+        "none": {
+          "correct": 31,
+          "total": 139,
+          "raw_accuracy_pct": 22.302158273381295,
+          "accuracy_pct": 22.302158273381295,
+          "gap_to_recorded_actions_pp": 77.6978417266187,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 11,
+              "total": 112,
+              "accuracy_pct": 9.821428571428571,
+              "weighted_accuracy_pct": 9.821428571428571
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 19,
+              "total": 20,
+              "accuracy_pct": 95.0,
+              "weighted_accuracy_pct": 95.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 126,
+            "accept": 11,
+            "decline": 2
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 19,
+              "median_abs_pct_ask": 2.7237354085603127,
+              "mean_abs_pct_ask": 5.951970709460632
+            },
+            "shared_5": {
+              "n": 5,
+              "median_abs_pct_ask": 2.228285584356519,
+              "mean_abs_pct_ask": 4.798654177552647
+            },
+            "shared_20": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "matched5": {
+          "correct": 85,
+          "total": 139,
+          "raw_accuracy_pct": 61.15107913669065,
+          "accuracy_pct": 61.15107913669065,
+          "gap_to_recorded_actions_pp": 38.84892086330935,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 76,
+              "total": 112,
+              "accuracy_pct": 67.85714285714286,
+              "weighted_accuracy_pct": 67.85714285714286
+            },
+            "decline": {
+              "correct": 0,
+              "total": 7,
+              "accuracy_pct": 0.0,
+              "weighted_accuracy_pct": 0.0
+            },
+            "counter": {
+              "correct": 9,
+              "total": 20,
+              "accuracy_pct": 45.0,
+              "weighted_accuracy_pct": 45.0
+            }
+          },
+          "predicted_counts": {
+            "accept": 87,
+            "decline": 8,
+            "counter": 44
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 9,
+              "median_abs_pct_ask": 6.265664160401002,
+              "mean_abs_pct_ask": 6.936900141293632
+            },
+            "shared_5": {
+              "n": 5,
+              "median_abs_pct_ask": 8.727181795448868,
+              "mean_abs_pct_ask": 7.826418432568436
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        },
+        "own5": {
+          "correct": 96,
+          "total": 139,
+          "raw_accuracy_pct": 69.06474820143885,
+          "accuracy_pct": 69.06474820143885,
+          "gap_to_recorded_actions_pp": 30.935251798561154,
+          "invalid": 0,
+          "by_actual_action": {
+            "accept": {
+              "correct": 83,
+              "total": 112,
+              "accuracy_pct": 74.10714285714286,
+              "weighted_accuracy_pct": 74.10714285714286
+            },
+            "decline": {
+              "correct": 1,
+              "total": 7,
+              "accuracy_pct": 14.285714285714286,
+              "weighted_accuracy_pct": 14.285714285714286
+            },
+            "counter": {
+              "correct": 12,
+              "total": 20,
+              "accuracy_pct": 60.0,
+              "weighted_accuracy_pct": 60.0
+            }
+          },
+          "predicted_counts": {
+            "counter": 41,
+            "accept": 90,
+            "decline": 8
+          },
+          "counter_prices": {
+            "conditional": {
+              "n": 12,
+              "median_abs_pct_ask": 3.05684259933083,
+              "mean_abs_pct_ask": 3.5947008643246043
+            },
+            "shared_5": {
+              "n": 5,
+              "median_abs_pct_ask": 5.005005005005005,
+              "mean_abs_pct_ask": 4.8177740880662485
+            },
+            "shared_all_5_conditions": {
+              "n": 0,
+              "median_abs_pct_ask": null,
+              "mean_abs_pct_ask": null
+            }
+          }
+        }
+      },
+      "paired": {
+        "own5_minus_matched5": {
+          "difference_pp": 7.913669064748201,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            -3.076923076923077,
+            19.23076923076923
+          ],
+          "familywise_95_bonferroni_pp": [
+            -6.383085106382978,
+            22.302158273381295
+          ],
+          "comparisons_in_family": 4,
+          "fixed": 29,
+          "spoiled": 18,
+          "unchanged_correctness": 92
+        },
+        "own5_minus_none": {
+          "difference_pp": 46.76258992805755,
+          "offers": 139,
+          "sellers": 76,
+          "bootstrap_95_pp": [
+            35.41586538461538,
+            57.4468085106383
+          ],
+          "fixed": 73,
+          "spoiled": 8,
+          "unchanged_correctness": 58
+        }
+      }
+    }
+  },
+  "cross_model": [
+    {
+      "left": "gpt-6.2-astra",
+      "right": "gpt-5.6-luna",
+      "metric": "own5",
+      "difference_pp": 0.7194244604316546,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -5.517241379310345,
+        7.299715150436137
+      ]
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "gpt-5.6-luna",
+      "metric": "gain5",
+      "difference_pp": 0.0,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -6.993006993006993,
+        7.246376811594203
+      ],
+      "familywise_95_bonferroni_pp": [
+        -9.790244069655834,
+        10.447761194029852
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "metric": "own5",
+      "difference_pp": 8.633093525179856,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        1.4184397163120568,
+        16.31205673758865
+      ]
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "metric": "gain5",
+      "difference_pp": 4.316546762589928,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -4.132373895696779,
+        13.138686131386862
+      ],
+      "familywise_95_bonferroni_pp": [
+        -7.752061685634174,
+        17.48260680924923
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "own5",
+      "difference_pp": 2.8776978417266186,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -4.026845637583893,
+        9.79020979020979
+      ]
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "gain5",
+      "difference_pp": -0.7194244604316546,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -7.913669064748201,
+        6.617647058823529
+      ],
+      "familywise_95_bonferroni_pp": [
+        -10.869565217391305,
+        9.72239219114235
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "own5",
+      "difference_pp": 5.0359712230215825,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        0.0,
+        10.077519379844961
+      ]
+    },
+    {
+      "left": "gpt-6.2-astra",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "gain5",
+      "difference_pp": 3.597122302158273,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -1.3986013986013985,
+        8.823529411764707
+      ],
+      "familywise_95_bonferroni_pp": [
+        -3.2470256253813297,
+        11.510791366906474
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "metric": "own5",
+      "difference_pp": 7.913669064748201,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        1.4184397163120568,
+        14.634534721143357
+      ]
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "metric": "gain5",
+      "difference_pp": 4.316546762589928,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -3.4722222222222223,
+        12.307692307692308
+      ],
+      "familywise_95_bonferroni_pp": [
+        -6.617769607843137,
+        16.05839416058394
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "own5",
+      "difference_pp": 2.158273381294964,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -3.125,
+        7.638888888888889
+      ]
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "gain5",
+      "difference_pp": -0.7194244604316546,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -7.142857142857143,
+        5.797101449275362
+      ],
+      "familywise_95_bonferroni_pp": [
+        -9.701492537313433,
+        8.571582733813093
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "own5",
+      "difference_pp": 4.316546762589928,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -1.6263494602159132,
+        10.638297872340425
+      ]
+    },
+    {
+      "left": "gpt-5.6-luna",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "gain5",
+      "difference_pp": 3.597122302158273,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -3.6231884057971016,
+        10.94890510948905
+      ],
+      "familywise_95_bonferroni_pp": [
+        -6.870229007633588,
+        13.970588235294118
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "own5",
+      "difference_pp": -5.755395683453237,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -12.857142857142858,
+        1.3333333333333333
+      ]
+    },
+    {
+      "left": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "right": "Qwen/Qwen3.8-2.4T-A95B",
+      "metric": "gain5",
+      "difference_pp": -5.0359712230215825,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -12.751677852348994,
+        2.1739130434782608
+      ],
+      "familywise_95_bonferroni_pp": [
+        -16.260209869540557,
+        5.072556331323476
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "own5",
+      "difference_pp": -3.597122302158273,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -9.92379946943858,
+        2.2222222222222223
+      ]
+    },
+    {
+      "left": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "gain5",
+      "difference_pp": -0.7194244604316546,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -8.51063829787234,
+        7.142857142857143
+      ],
+      "familywise_95_bonferroni_pp": [
+        -12.121266233766233,
+        10.317592592592716
+      ],
+      "comparisons_in_family": 10
+    },
+    {
+      "left": "Qwen/Qwen3.8-2.4T-A95B",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "own5",
+      "difference_pp": 2.158273381294964,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -3.7037037037037037,
+        8.333333333333334
+      ]
+    },
+    {
+      "left": "Qwen/Qwen3.8-2.4T-A95B",
+      "right": "moonshotai/Kimi-K3.1-Pro",
+      "metric": "gain5",
+      "difference_pp": 4.316546762589928,
+      "offers": 139,
+      "sellers": 76,
+      "bootstrap_95_pp": [
+        -3.1254913522012573,
+        12.142857142857142
+      ],
+      "familywise_95_bonferroni_pp": [
+        -6.153978779840849,
+        15.328607523863129
+      ],
+      "comparisons_in_family": 10
+    }
+  ],
+  "shared_across_models": {
+    "own5": {
+      "gpt-6.2-astra": {
+        "n": 7,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 1.1838690939713927
+      },
+      "gpt-5.6-luna": {
+        "n": 7,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 1.5729741523371517
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "n": 7,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 1.2925057045091441
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "n": 7,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 2.7210771330805725
+      },
+      "moonshotai/Kimi-K3.1-Pro": {
+        "n": 7,
+        "median_abs_pct_ask": 0.0,
+        "mean_abs_pct_ask": 2.7210771330805725
+      }
+    },
+    "own20": {
+      "gpt-6.2-astra": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      },
+      "gpt-5.6-luna": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      },
+      "moonshotai/Kimi-K3.1-Pro": {
+        "n": 0,
+        "median_abs_pct_ask": null,
+        "mean_abs_pct_ask": null
+      }
+    }
+  },
+  "illustrations_selected_after_scoring": [
+    {
+      "kind": "helped",
+      "model": "gpt-6.2-astra",
+      "case": "178f42a4c28e80bd70",
+      "target": {
+        "category": "Collectibles",
+        "ask": 148.0,
+        "offer": 25.0
+      },
+      "actual": {
+        "action": "decline",
+        "counter": null
+      },
+      "predictions": {
+        "none": {
+          "action": "decline",
+          "counter_price": null
+        },
+        "own5": {
+          "action": "decline",
+          "counter_price": null
+        },
+        "matched5": {
+          "action": "counter",
+          "counter_price": 135
+        }
+      },
+      "history": {
+        "own5": {
+          "action_counts": {
+            "accept": 5
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 89.0,
+            "category": "Collectibles",
+            "counter": null,
+            "offer": 55.0
+          }
+        },
+        "matched5": {
+          "action_counts": {
+            "counter": 3,
+            "accept": 2
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "counter",
+            "ask": 89.99,
+            "category": "Collectibles",
+            "counter": 80.0,
+            "offer": 45.0
+          }
+        }
+      }
+    },
+    {
+      "kind": "misled",
+      "model": "gpt-6.2-astra",
+      "case": "0a8a94ac4a0412d946",
+      "target": {
+        "category": "Sports Memorabilia, Cards & Fan Shop",
+        "ask": 12.0,
+        "offer": 9.0
+      },
+      "actual": {
+        "action": "accept",
+        "counter": null
+      },
+      "predictions": {
+        "none": {
+          "action": "counter",
+          "counter_price": 10.0
+        },
+        "own5": {
+          "action": "counter",
+          "counter_price": 10
+        },
+        "matched5": {
+          "action": "accept",
+          "counter_price": null
+        }
+      },
+      "history": {
+        "own5": {
+          "action_counts": {
+            "decline": 2,
+            "counter": 2,
+            "accept": 1
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 10.0,
+            "category": "Sports Memorabilia, Cards & Fan Shop",
+            "counter": null,
+            "offer": 8.0
+          }
+        },
+        "matched5": {
+          "action_counts": {
+            "accept": 4,
+            "counter": 1
+          },
+          "nearest_historical_offer_fraction": {
+            "action": "accept",
+            "ask": 19.99,
+            "category": "Sports Memorabilia, Cards & Fan Shop",
+            "counter": null,
+            "offer": 15.0
+          }
+        }
+      }
+    }
+  ],
+  "donor_sensitivity": {
+    "donors": 53,
+    "largest_targets_per_donor": 7,
+    "largest_target_sellers_per_donor": 5,
+    "own5_minus_matched5_leave_one_donor_out": {
+      "gpt-6.2-astra": {
+        "valid_deletions": 53,
+        "min_gain_pp": 7.077625570776255,
+        "max_gain_pp": 11.971830985915494
+      },
+      "gpt-5.6-luna": {
+        "valid_deletions": 53,
+        "min_gain_pp": 5.707762557077626,
+        "max_gain_pp": 10.648148148148149
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "valid_deletions": 53,
+        "min_gain_pp": 1.5981735159817354,
+        "max_gain_pp": 6.621004566210045
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "valid_deletions": 53,
+        "min_gain_pp": 7.762557077625572,
+        "max_gain_pp": 12.03703703703704
+      },
+      "moonshotai/Kimi-K3.1-Pro": {
+        "valid_deletions": 53,
+        "min_gain_pp": 1.1415525114155247,
+        "max_gain_pp": 6.531531531531531
+      }
+    }
+  },
+  "scoring_plan_sha256": "5a5f387f752770bf105dbe1c4beed454af16c0f2145f611707f623c62310cdf8",
+  "log_fingerprints": {
+    "gpt-6.2-astra": [
+      {
+        "file": "astra.jsonl",
+        "sha256": "a21bbca795a919f6cc97ac4cb30853458de18282601253676058424f414c2add"
+      }
+    ],
+    "gpt-5.6-luna": [
+      {
+        "file": "luna.jsonl",
+        "sha256": "bbc703ad313e51739f388337f11d49fffb850289ce7a8db03b6535f27b3a5b73"
+      }
+    ],
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": [
+      {
+        "file": "deepseek.jsonl",
+        "sha256": "7b9502aff2adc3448f3d1baa4c52a440d24d0d8ed311ea080415a09d42d82f49"
+      }
+    ],
+    "Qwen/Qwen3.8-2.4T-A95B": [
+      {
+        "file": "qwen.jsonl",
+        "sha256": "4289bd7fcab44c663799fba853aad8f92858cadad5f6b24457657504399435bf"
+      }
+    ],
+    "moonshotai/Kimi-K3.1-Pro": [
+      {
+        "file": "kimi.jsonl",
+        "sha256": "a039e4f84086332d088052684470eb82a98e9131bfd6ab18f20c5ed64266e6a0"
+      }
+    ]
+  }
+}
