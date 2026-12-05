@@ -48,15 +48,31 @@ def build(full, small):
                f"Claude gets {b['own_correct']}/345, a difference of {g['difference_pp']:+.1f} points "
                f"(95% interval {lo:+.1f} to {hi:+.1f}). It caught {b['non_accepts_correct']} declines or counters "
                f"but missed {b['accepts_missed']} accepts. This descriptive comparison was added after scoring.",9.4,12)
-    y=h2(c,y-6,"All seven models on the same first 60 offers")
-    rows=[]
-    for key,m in small["models"].items():
-        a=m["arms"];g=m["paired"]["own5_minus_matched5"];lo,hi=g["bootstrap_95_pp"]
-        rows.append([NAMES[key],a["own5"]["correct"],a["matched5"]["correct"],a["none"]["correct"],
-                     f"{g['difference_pp']:+.1f} ({lo:+.1f}, {hi:+.1f})"])
-    y=small_table(c,y,["Model","Real seller","Similar","None","Gain in points (95% interval)"],rows,[105,100,63,60,168])
-    y=para(c,y,"Each cell is a count correct out of 60. These 20 sellers are included above. Small differences between models "
-           "are uncertain. Five GLM replies were invalid and were counted as wrong in this checkpoint.",9.2,12,color=MUTED)
+    y=h2(c,y-5,"How much do ten examples help?")
+    length_rows=[]
+    for name, provider in (("Claude Opus 5.5","claude"),("Qwen 3.8","qwen"),
+                           ("Kimi K3.1 Pro","kimi"),("DeepSeek Flash","deepseek")):
+        if provider=="claude":
+            source=hosted.RUNS/"claude/history-length/results.json"
+            if not source.is_file(): continue
+            data=json.loads(source.read_text())
+            if data["received"]!=804 or data["valid"]!=804:
+                raise ValueError("Incomplete Claude history comparison")
+            five,ten=(data["correct"][k] for k in ("own5","own10"))
+            interval=data["comparisons"]["own10_minus_own5"]["bootstrap_95_pp"]
+        else:
+            source=hosted.RUNS/"format-repair/history-length/results/direct"/provider/"67-sellers/results.json"
+            if not source.is_file(): continue
+            data=json.loads(source.read_text())
+            five,ten=(data["lengths"][k]["own"]["correct"] for k in ("5","10"))
+            interval=data["lengths"]["10"]["own_change_vs_five"]["bootstrap_95_pp"]
+        if (data["offers"],data["sellers"])!=(201,67): raise ValueError("Unexpected history cohort")
+        length_rows.append([name,f"{five}/201 ({100*five/201:.1f}%)",f"{ten}/201 ({100*ten/201:.1f}%)",
+                            f"{100*(ten-five)/201:+.1f} ({interval[0]:+.1f}, {interval[1]:+.1f})"])
+    y=small_table(c,y,["Model","5 real examples","10 real examples","Gain in points (95% interval)"],
+                  length_rows,[110,118,118,174])
+    y=para(c,y,"Both columns use the same 201 offers from 67 sellers with longer histories. Astra, Luna and GLM "
+           "have no ten-example result on this cohort.",9.2,12,color=MUTED)
     protected(y)
     head(2,"What the comparison tells us")
     y=para(c,691,"Backus, Blake, Larsen and Tadelis published anonymized eBay negotiations. We held out listings from repeat sellers "
@@ -71,10 +87,15 @@ def build(full, small):
            "real history, a $15 counter with the similar history and a $17.99 counter without history. The seller accepted.",10.4,14)
     y=para(c,y-6,"<b>History misled.</b> A buyer offered $15 for a $19.99 clothing item. The seller previously accepted $20 on a $24.99 listing. "
            "DeepSeek predicted accept with the real history, a $18.99 counter with similar history and an $18 counter without history. The seller countered at $17.99.",10.4,14)
-    y=h2(c,y-5,"Would ten examples work better?")
-    y=para(c,y,"On the same 201 offers from 67 highly active sellers, giving ten real examples instead of five added 22 correct predictions for "
-           "DeepSeek (+10.9 points), 17 for Qwen (+8.5) and 18 for Kimi (+9.0). Ten scored highest of 5, 10, 15 and 20 for all three. "
-           "The comparison sellers' longer histories also helped. Our primary comparison keeps five, which many more sellers can supply.",10.4,14)
+    history=hosted.RUNS/"claude/history-length/results.json"
+    if history.is_file():
+        d=json.loads(history.read_text())["comparisons"]
+        gain=d["change_in_seller_specific_gain"]; lo,hi=gain["bootstrap_95_pp"]
+        matched=d["matched10_minus_matched5"]["difference_pp"]
+        y=h2(c,y-5,"Do extra examples teach more about the individual?")
+        y=para(c,y,f"Claude also gained {matched:.1f} points when the additional examples came from a similar seller. "
+               f"The real seller's advantage grew by {gain['difference_pp']:.1f} points (95% interval {lo:+.1f} to {hi:+.1f}). "
+               "Ten examples improved accuracy. The additional seller-specific benefit is uncertain.",10.4,14)
     replication=hosted.RUNS/"original-five/replication/results.json"
     if replication.exists():
         r=json.loads(replication.read_text()); bounds=[m["gain"]["difference_pp"] for m in r["models"].values()]
