@@ -955,6 +955,7 @@
       "shard": "test/extension95-0005/part-4"
     },
     {
+      "charge_micro_usd": 26484,
       "request_ids": [
         "649a212f9d176fe325df8b09",
         "64e6279e360fc84bdf741b85",
@@ -968,6 +969,7 @@
         "675dc15c8b0b48482da1026c"
       ],
       "reserve_micro_usd": 608024,
+      "returned": 10,
       "shard": "test/extension95-0005/part-5"
     }
   ],
