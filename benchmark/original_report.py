@@ -84,10 +84,21 @@ def take(stage):
         own=hit(model,"own5")
         between[model]={"own_accuracy_minus_reference":sampler.estimate(own-ref,include,6),
                         "seller_gain_minus_reference":sampler.estimate(own-hit(model,"matched5")-refgain,include,6)}
+    # Descriptive benchmark requested after seeing the action mix; no tuning on targets.
+    all_accept=np.array([int(row["actual"]=="accept") for row in keys])
+    accept_reference={}
+    for model in summary:
+        own=hit(model,"own5")
+        accept_reference[model]=dict(
+            constant_correct=int(all_accept.sum()),own_correct=int(own.sum()),
+            non_accepts_correct=int(np.sum((own==1)&(all_accept==0))),
+            accepts_missed=int(np.sum((own==0)&(all_accept==1))),
+            own_minus_constant=sampler.estimate(own-all_accept,include))
     sources={str(p.relative_to(hosted.ROOT)):g[3] for (p,_),g in zip(paths,groups)}
     return dict(models=summary,valid=diag,offers=n,sellers=len({k['seller'] for k in keys}),
                 actual_counts=groups[0][0]["actual_counts"],examples=groups[0][0]["illustrations_selected_after_scoring"][:2],
-                reference_model=anchor, paired_model_comparisons=between, sources=sources)
+                reference_model=anchor, paired_model_comparisons=between,
+                post_hoc_accept_reference=accept_reference, sources=sources)
 
 
 def render(folder, d):
