@@ -39,11 +39,13 @@ def include(name):
         return False
     if p.suffix.lower() in {'.gz','.tgz','.zip','.sqlite','.db','.gguf','.pkl','.key','.pem','.p12','.pyc','.bundle','.sync'}:
         return False
-    if p.name=='Codebook.xlsx' or name.startswith('pilots/partial/'):
+    if name.startswith('pilots/partial/'):
         return False
     if p.parts[:2]==('runs','hosted') or (p.parts[:1]==('runs',) and 'models' in p.parts):
         return False
     if p.parts[:2]==('runs','sensitivity') and any(v.startswith(('test-','dev-')) for v in p.parts):
+        return False
+    if p.parts[:3]==('runs','format-repair','test'):
         return False
     return p.name not in ('collection_status.json',)
 
@@ -201,6 +203,7 @@ def check(zip_path,target):
     observed=json.loads((final/'source_proof.json').read_text())
     insist(observed['models']==expected['models'] and observed['scoring_plan_sha256']==expected['scoring_plan_sha256'],
            'Fresh source proofs differ.')
+    subprocess.run([sys.executable,'benchmark/readouts.py'],cwd=folder,check=True)
     print('Clean extraction verified every SHA256 and exactly reproduced 720 predictions, all case scores, numeric results and raw provider proofs.')
 
 
