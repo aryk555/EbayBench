@@ -26,14 +26,15 @@ def graph(c,s,x,y,w):
         c.setFillColor(HexColor(COLORS[i]))
         c.circle(p,y+5,3.4,stroke=0,fill=1)
         label(c,p+7,y+2,name,8.5)
-    height=29*len(models)
+    row_height=25 if len(models)>4 else 29
+    height=row_height*len(models)
     for tick in [0,25,50,75,100]:
         p=left+width*tick/100
         c.setStrokeColor(HexColor(RULE))
         c.line(p,y-9,p,y-9-height)
         label(c,p-6,y-22-height,f'{tick}%',8,color=MUTED)
     for i,(model,m) in enumerate(models.items()):
-        h=y-24-29*i
+        h=y-24-row_height*i
         label(c,x,h-3,NAMES[model],10,'Helvetica-Bold')
         for j,(arm,_) in enumerate(ARMS):
             val=m['arms'][arm]['accuracy_pct']
