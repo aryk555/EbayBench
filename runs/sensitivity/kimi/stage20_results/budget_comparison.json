@@ -1,0 +1,252 @@
+{
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "offers": 60,
+  "sellers": 20,
+  "scope": "Same 60 offers. Output cap fixed after observing truncation in the original low-cap experiment.",
+  "conditions": {
+    "own5": {
+      "caps": {
+        "1024": {
+          "correct": 39,
+          "total": 60,
+          "n": 60,
+          "valid": 45,
+          "invalid": 15,
+          "finish_reasons": {
+            "stop": 45,
+            "length": 15
+          },
+          "invalid_finish_reasons": {
+            "length": 15
+          }
+        },
+        "4096": {
+          "correct": 47,
+          "total": 60,
+          "n": 60,
+          "valid": 57,
+          "invalid": 3,
+          "finish_reasons": {
+            "stop": 57,
+            "length": 3
+          },
+          "invalid_finish_reasons": {
+            "length": 3
+          }
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": 13.333333333333334,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          6.666666666666667,
+          20.0
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": 20.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          11.666666666666666,
+          28.333333333333332
+        ]
+      },
+      "output_changes": {
+        "invalid_to_valid": 12,
+        "new_valid_and_correct": 8,
+        "correctness_gains_both_valid": 0,
+        "correctness_losses_both_valid": 0
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 45,
+        "correct_left": 39,
+        "correct_right": 39,
+        "sellers_with_valid_pairs": 20,
+        "difference_pp": 0.0,
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 1,
+        "median_abs_pct_ask": {
+          "1024": 0.0,
+          "4096": 0.0
+        }
+      }
+    },
+    "matched5": {
+      "caps": {
+        "1024": {
+          "correct": 33,
+          "total": 60,
+          "n": 60,
+          "valid": 45,
+          "invalid": 15,
+          "finish_reasons": {
+            "length": 15,
+            "stop": 45
+          },
+          "invalid_finish_reasons": {
+            "length": 15
+          }
+        },
+        "4096": {
+          "correct": 35,
+          "total": 60,
+          "n": 60,
+          "valid": 53,
+          "invalid": 7,
+          "finish_reasons": {
+            "stop": 52,
+            "length": 8
+          },
+          "invalid_finish_reasons": {
+            "length": 7
+          }
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": 3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          10.0
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": 13.333333333333334,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          5.0,
+          23.333333333333332
+        ]
+      },
+      "output_changes": {
+        "correctness_gains_both_valid": 0,
+        "correctness_losses_both_valid": 1,
+        "invalid_to_valid": 9,
+        "new_valid_and_correct": 3,
+        "valid_to_invalid": 1,
+        "lost_valid_and_correct": 0
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 44,
+        "correct_left": 32,
+        "correct_right": 33,
+        "sellers_with_valid_pairs": 19,
+        "difference_pp": -2.272727272727273,
+        "bootstrap_95_pp": [
+          -7.142857142857143,
+          0.0
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 1,
+        "median_abs_pct_ask": {
+          "1024": 6.265664160401002,
+          "4096": 6.265664160401002
+        }
+      }
+    },
+    "none": {
+      "caps": {
+        "1024": {
+          "correct": 10,
+          "total": 60,
+          "n": 60,
+          "valid": 46,
+          "invalid": 14,
+          "finish_reasons": {
+            "length": 14,
+            "stop": 46
+          },
+          "invalid_finish_reasons": {
+            "length": 14
+          }
+        },
+        "4096": {
+          "correct": 12,
+          "total": 60,
+          "n": 60,
+          "valid": 60,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 60
+          },
+          "invalid_finish_reasons": {}
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": 3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          10.0
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": 23.333333333333332,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          11.666666666666666,
+          36.666666666666664
+        ]
+      },
+      "output_changes": {
+        "correctness_gains_both_valid": 1,
+        "correctness_losses_both_valid": 1,
+        "invalid_to_valid": 14,
+        "new_valid_and_correct": 2
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 46,
+        "correct_left": 10,
+        "correct_right": 10,
+        "sellers_with_valid_pairs": 19,
+        "difference_pp": 0.0,
+        "bootstrap_95_pp": [
+          -6.25,
+          6.122448979591836
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 5,
+        "median_abs_pct_ask": {
+          "1024": 0.0,
+          "4096": 0.0
+        }
+      }
+    }
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "change_in_own_minus_matched_gain_pp": {
+    "difference_pp": 10.0,
+    "offers": 60,
+    "sellers": 20,
+    "bootstrap_95_pp": [
+      1.6666666666666667,
+      20.0
+    ]
+  },
+  "change_in_own_minus_none_gain_pp": {
+    "difference_pp": 10.0,
+    "offers": 60,
+    "sellers": 20,
+    "bootstrap_95_pp": [
+      0.0,
+      18.333333333333332
+    ]
+  }
+}

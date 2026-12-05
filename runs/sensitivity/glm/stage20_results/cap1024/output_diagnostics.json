@@ -1,0 +1,72 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "zai-org/GLM-5.3-Flash": {
+      "arms": {
+        "none": {
+          "n": 60,
+          "valid": 58,
+          "invalid": 2,
+          "finish_reasons": {
+            "stop": 58,
+            "length": 2
+          },
+          "invalid_finish_reasons": {
+            "length": 2
+          }
+        },
+        "matched5": {
+          "n": 60,
+          "valid": 54,
+          "invalid": 6,
+          "finish_reasons": {
+            "stop": 54,
+            "length": 6
+          },
+          "invalid_finish_reasons": {
+            "length": 6
+          }
+        },
+        "own5": {
+          "n": 60,
+          "valid": 52,
+          "invalid": 8,
+          "finish_reasons": {
+            "stop": 53,
+            "length": 7
+          },
+          "invalid_finish_reasons": {
+            "length": 7,
+            "stop": 1
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 48,
+          "correct_left": 40,
+          "correct_right": 29,
+          "sellers_with_valid_pairs": 20,
+          "difference_pp": 22.916666666666668,
+          "bootstrap_95_pp": [
+            2.272727272727273,
+            43.13725490196079
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 50,
+          "correct_left": 42,
+          "correct_right": 13,
+          "sellers_with_valid_pairs": 20,
+          "difference_pp": 58.0,
+          "bootstrap_95_pp": [
+            37.735849056603776,
+            76.47058823529412
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}

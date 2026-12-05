@@ -1,0 +1,85 @@
+{
+  "caps": {
+    "1024": {
+      "sources": [
+        {
+          "path": "runs/hosted/kimi/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bacc84d038d357b412ff1b3408fe68cc7b419798ecb8af4d4b7e4b55d34caa32",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4ff2042d87fb730aadf7781eaf8ff14c8c1669dcc004490678a97602e320d598"
+        },
+        {
+          "path": "runs/hosted/kimi/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b6889b8f766c5587bc932e08d59b351790efb7257e9f2e691c5f8c68c22c5ba4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f8a464f30272ac1002f46b2b15efb823411b27eac905d5d42bfd2635b8c0819e"
+        },
+        {
+          "path": "runs/hosted/kimi/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f0cf5f5770848d831e50e675c1f8ee90b4f3fa62e02fc6fbf5997b5810e1d38c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d77cf6da45879707d86becc56e252cb7e391fa2081b518336366877b15d52509"
+        }
+      ],
+      "model_ids_echoed": {
+        "moonshotai/Kimi-K3.1-Pro": 180
+      },
+      "snapshot_sha256": "99420b4c43a379f68945d962f9ed6ca41ef58eeccd762c9e9366a17a6b5029da"
+    },
+    "4096": {
+      "sources": [
+        {
+          "path": "runs/sensitivity/kimi/test-0/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f018bdbba62ba404c82c87e01b9c3dca0d8912583667de56bc006bbe0d0b76b4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "92e97cd13623b5754d987021b9f579f533a462c7b8a68e82938becbb324e3b8a"
+        },
+        {
+          "path": "runs/sensitivity/kimi/test-1/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e137946e7d0a76bdb50adc598e96698714fcae78139d5fce1487ba5a5f0e043c",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d04bf9622030d499b5824fe6adf30fd5fa57a6ae8a2e89310cf2bbd8d5a00cc6"
+        },
+        {
+          "path": "runs/sensitivity/kimi/test-2/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e4b03a5f877d15a9d67f6190c1f7f22d1d34b7f5c843f6308b47a7c9388b0834",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bfb07d9a2179834d0ef7d512b820f7210e21d3a0bbb43373dc5969d618e5ac26"
+        }
+      ],
+      "model_ids_echoed": {
+        "moonshotai/Kimi-K3.1-Pro": 180
+      },
+      "snapshot_sha256": "069474d6d0a3e0888041c9b6faf8b33d34c7af3626c7d52585085aed76b6c211"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "978b25856b9494c358439d770b135efb07307a92572b77395ddac72e034cec8e",
+    "budget_comparison.json": "476bcbaf5f2b97c3462ceaa785528a3c56bebc24f229dabc47034dd40a77310c",
+    "cap1024/case_scores.csv": "88eca7e22c144ff3955272486b0363221326769c2adfae5367a031d39f00c248",
+    "cap1024/locked_predictions/kimi.jsonl": "99420b4c43a379f68945d962f9ed6ca41ef58eeccd762c9e9366a17a6b5029da",
+    "cap1024/output_diagnostics.json": "cb635384148e9bcaffae4b8025de490ca8d384df2d4f7b5780f9a29d5c8324d1",
+    "cap1024/report.md": "02e9246d8dc1f8fdd009dec1d27c1a440fe51dc9d9de676983d6a6d88cd5dd0f",
+    "cap1024/results.json": "f9fa351bcc232f25d4c799bf6dcdfea8b4f4d627facb746bdd3a4da732529eff",
+    "cap4096/case_scores.csv": "95447a98ca567d0832af7e246744e0bfe1d8fabdfa3e68be7634feef341d52c9",
+    "cap4096/locked_predictions/kimi.jsonl": "069474d6d0a3e0888041c9b6faf8b33d34c7af3626c7d52585085aed76b6c211",
+    "cap4096/output_diagnostics.json": "5dd70dd0156403ca76714ac0d528ebc1320dc559013cf760ed6f3b3cee5f4739",
+    "cap4096/report.md": "568e48b091e88ff589c7f826909d3ef5814126b0bb1efd6a4da11079a7fe74d6",
+    "cap4096/results.json": "0f5632f1bc59ebfbeac2897c5c9a86addc1219ae1074a6b119eed00ee9910eeb",
+    "scoring_plan.json": "b5e4388b1fb2c651bf6bebd8f57bf49868042731d5816183dbdc901289e4a43d"
+  },
+  "registration_sha256": "c8b7324eecadae607af0bf372636a1f7c3b968dbb0f1a13c6b92e758e8acb51c",
+  "scoring_plan_sha256": "b5e4388b1fb2c651bf6bebd8f57bf49868042731d5816183dbdc901289e4a43d"
+}

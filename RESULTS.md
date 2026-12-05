@@ -1,16 +1,29 @@
 # EbayBench results
 
-Each submitted decision is compared with the historical seller's actual manual reply. Every model in a given cohort receives identical offers. Five prior decisions come either from the real seller or from a different seller in a similar category and price range. A missing entry below means an entire registered cohort has yet to be scored.
+Each submitted decision is compared with the historical seller's actual manual reply. Every model in a given cohort receives identical offers. Five prior decisions come either from the real seller or from a different seller in a similar category and price range. A missing entry means a registered cohort has yet to be scored.
 
-[Design and data counts](docs/available-run.md) · [How the output format is being tested](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
+[Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
 
-## Development-qualified response format
+## Direct answers with an 8,192-token allowance
+
+DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. Astra and Luna reuse their original Codex calls on the same small cohort.
+
+| Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
+|---:|---|---:|---:|---:|
+| 345 | [DeepSeek Flash](runs/format-repair/results/direct/deepseek_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
+| 345 | [Qwen 3.8](runs/format-repair/results/direct/qwen_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
+| 60 | [DeepSeek Flash](runs/format-repair/results/direct/deepseek_stage20_results/README.md) | 47 / 33 / 10 | 60 / 60 / 60 | +23.3 pp (+8.3 to +38.3) |
+| 60 | [Qwen 3.8](runs/format-repair/results/direct/qwen_stage20_results/README.md) | 47 / 33 / 9 | 60 / 60 / 60 | +23.3 pp (+6.7 to +41.7) |
+
+## Fallback with default reasoning and a 16,384-token allowance
+
+This panel requires all four Modal models to qualify on the same fallback setting. Any Codex rows reuse the original isolated calls.
 
 Awaiting completed, verified predictions.
 
 ## Original serving configuration
 
-The four Modal endpoints shared a 1,024-token generation budget. Invalid final replies score zero. Some models used the allowance on reasoning before returning a decision. These operational scores include the effect of that limit.
+The Modal endpoints shared a 1,024-token generation budget. Invalid final replies score zero. Some models used the allowance on reasoning before returning a decision.
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
@@ -31,5 +44,7 @@ Each linked sensitivity check reran all 180 conditions on the first 60 offers wi
 
 - [DeepSeek Flash](runs/sensitivity/deepseek/stage20_results/README.md)
 - [Qwen 3.8](runs/sensitivity/qwen/stage20_results/README.md)
+- [Kimi K3.1 Pro](runs/sensitivity/kimi/stage20_results/README.md)
+- [GLM 5.3 Flash](runs/sensitivity/glm/stage20_results/README.md)
 
 The 60 offers are included in the 345-offer sample. The 2,934-offer sample is disjoint. The tables use the number of offers in the left column as the denominator for every condition. A model's report includes cases where history helped or hurt, counter-price errors and per-action recall.

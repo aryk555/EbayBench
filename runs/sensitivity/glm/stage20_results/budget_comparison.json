@@ -1,0 +1,262 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "offers": 60,
+  "sellers": 20,
+  "scope": "Same 60 offers. Output cap fixed after observing truncation in the original low-cap experiment.",
+  "conditions": {
+    "own5": {
+      "caps": {
+        "1024": {
+          "correct": 43,
+          "total": 60,
+          "n": 60,
+          "valid": 52,
+          "invalid": 8,
+          "finish_reasons": {
+            "stop": 53,
+            "length": 7
+          },
+          "invalid_finish_reasons": {
+            "length": 7,
+            "stop": 1
+          }
+        },
+        "4096": {
+          "correct": 44,
+          "total": 60,
+          "n": 60,
+          "valid": 56,
+          "invalid": 4,
+          "finish_reasons": {
+            "stop": 58,
+            "length": 2
+          },
+          "invalid_finish_reasons": {
+            "length": 2,
+            "stop": 2
+          }
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": 1.6666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -10.0,
+          13.333333333333334
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": 6.666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -5.0,
+          18.333333333333332
+        ]
+      },
+      "output_changes": {
+        "correctness_gains_both_valid": 2,
+        "correctness_losses_both_valid": 2,
+        "valid_to_invalid": 2,
+        "lost_valid_and_correct": 2,
+        "invalid_to_valid": 6,
+        "new_valid_and_correct": 3
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 50,
+        "correct_left": 41,
+        "correct_right": 41,
+        "sellers_with_valid_pairs": 20,
+        "difference_pp": 0.0,
+        "bootstrap_95_pp": [
+          -7.6923076923076925,
+          8.333333333333334
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 3,
+        "median_abs_pct_ask": {
+          "1024": 0.0,
+          "4096": 0.0
+        }
+      }
+    },
+    "matched5": {
+      "caps": {
+        "1024": {
+          "correct": 32,
+          "total": 60,
+          "n": 60,
+          "valid": 54,
+          "invalid": 6,
+          "finish_reasons": {
+            "stop": 54,
+            "length": 6
+          },
+          "invalid_finish_reasons": {
+            "length": 6
+          }
+        },
+        "4096": {
+          "correct": 34,
+          "total": 60,
+          "n": 60,
+          "valid": 58,
+          "invalid": 2,
+          "finish_reasons": {
+            "stop": 59,
+            "length": 1
+          },
+          "invalid_finish_reasons": {
+            "stop": 1,
+            "length": 1
+          }
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": 3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          10.0
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": 6.666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -1.6666666666666667,
+          15.0
+        ]
+      },
+      "output_changes": {
+        "correctness_gains_both_valid": 0,
+        "correctness_losses_both_valid": 1,
+        "invalid_to_valid": 6,
+        "new_valid_and_correct": 3,
+        "valid_to_invalid": 2,
+        "lost_valid_and_correct": 0
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 52,
+        "correct_left": 31,
+        "correct_right": 32,
+        "sellers_with_valid_pairs": 20,
+        "difference_pp": -1.9230769230769231,
+        "bootstrap_95_pp": [
+          -6.122448979591836,
+          0.0
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 3,
+        "median_abs_pct_ask": {
+          "1024": 8.727181795448868,
+          "4096": 8.727181795448868
+        }
+      }
+    },
+    "none": {
+      "caps": {
+        "1024": {
+          "correct": 15,
+          "total": 60,
+          "n": 60,
+          "valid": 58,
+          "invalid": 2,
+          "finish_reasons": {
+            "stop": 58,
+            "length": 2
+          },
+          "invalid_finish_reasons": {
+            "length": 2
+          }
+        },
+        "4096": {
+          "correct": 13,
+          "total": 60,
+          "n": 60,
+          "valid": 55,
+          "invalid": 5,
+          "finish_reasons": {
+            "stop": 55,
+            "length": 5
+          },
+          "invalid_finish_reasons": {
+            "length": 5
+          }
+        }
+      },
+      "strict_accuracy_delta": {
+        "difference_pp": -3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -10.0,
+          3.3333333333333335
+        ]
+      },
+      "valid_output_rate_delta": {
+        "difference_pp": -5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -13.333333333333334,
+          3.3333333333333335
+        ]
+      },
+      "output_changes": {
+        "correctness_gains_both_valid": 1,
+        "correctness_losses_both_valid": 3,
+        "valid_to_invalid": 5,
+        "lost_valid_and_correct": 0,
+        "invalid_to_valid": 2,
+        "new_valid_and_correct": 0
+      },
+      "gain_on_same_valid_offers": {
+        "valid_exact_pairs": 53,
+        "correct_left": 13,
+        "correct_right": 15,
+        "sellers_with_valid_pairs": 20,
+        "difference_pp": -3.7735849056603774,
+        "bootstrap_95_pp": [
+          -11.764705882352942,
+          3.5714285714285716
+        ],
+        "draws_with_at_least_one_pair": 20000
+      },
+      "counters_called_under_both_caps": {
+        "n": 5,
+        "median_abs_pct_ask": {
+          "1024": 0.0,
+          "4096": 0.05002501250625028
+        }
+      }
+    }
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "change_in_own_minus_matched_gain_pp": {
+    "difference_pp": -1.6666666666666667,
+    "offers": 60,
+    "sellers": 20,
+    "bootstrap_95_pp": [
+      -16.666666666666668,
+      11.666666666666666
+    ]
+  },
+  "change_in_own_minus_none_gain_pp": {
+    "difference_pp": 5.0,
+    "offers": 60,
+    "sellers": 20,
+    "bootstrap_95_pp": [
+      -10.0,
+      20.0
+    ]
+  }
+}
