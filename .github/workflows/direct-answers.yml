@@ -1,0 +1,44 @@
+name: Benchmark the qualified direct-answer models
+on:
+  push:
+    paths: [".github/workflows/direct-answers.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    concurrency:
+      group: ebaybench-fixed-direct-${{ matrix.provider }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [deepseek, qwen, kimi]
+    env:
+      QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+      QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Verify 270 development receipts and run all original offers
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.provider }}
+        run: |
+          set -euo pipefail
+          test -f runs/expanded/direct_three_expanded_plan.json
+          test "$(python3 benchmark/format_lane.py selected --panel direct3)" = direct
+          for stage in stage20 deadline expanded; do
+            for try in 1 2 3 4 5 6; do
+              jobs=2
+              if test -f "runs/sensitivity/$MODEL/status.json"; then jobs=3; fi
+              result=0
+              python3 -u benchmark/format_lane.py test --panel direct3 --provider "$MODEL" --cohort "$stage" --jobs "$jobs" || result=$?
+              bash benchmark/publish_format.sh "test/direct/$MODEL"
+              if test "$result" = 0; then break; fi
+              if test "$try" = 6; then exit 1; fi
+              sleep 30
+            done
+          done
