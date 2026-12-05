@@ -1,0 +1,15 @@
+{
+  "provider": "modal",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+  "api": "chat",
+  "temperature": 0.0,
+  "effort": null,
+  "json_object": false,
+  "max_output_tokens": 8192,
+  "request_count": 60,
+  "prompt_set_sha256": "60f67bfe2fb16de61446771a96e05a2116f3283b33ceb5d7f41f976550fd6364",
+  "response_validation": "first provider response, strict JSON; invalid recorded as incorrect",
+  "max_attempts_per_invocation": 3,
+  "output_mode": "schema-direct"
+}
