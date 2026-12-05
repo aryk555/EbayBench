@@ -81,6 +81,30 @@ def materialize_receipts(stage,commit):
             sources=[(proof_path.parent/f'cap{cap}',info) for cap,info in proof['caps'].items()]
         for output,info in sources:
             locked=[p for p in (output/'locked_predictions').glob('*.jsonl') if digest(p)==info['snapshot_sha256']]
+            # The separately qualified GLM run can exceed Git's single-file limit.
+            # The original requests are disjoint complete shards. Verify their bytes
+            # and their concatenated hash without creating a second archive copy.
+            if not locked and proof_path.relative_to(stage).as_posix().startswith(
+                    'runs/format-repair/standalone-glm/results/'):
+                combined = hashlib.sha256()
+                for source in info['sources']:
+                    name = safe_name(source['path']).as_posix()
+                    insist(name.startswith('runs/format-repair/standalone-glm/test/') and
+                           name.endswith('/predictions.jsonl'), 'Unknown standalone GLM receipt path.')
+                    source_file = stage / name
+                    count = 0
+                    shard = hashlib.sha256()
+                    with source_file.open('rb') as receipts:
+                        for line in receipts:
+                            count += 1
+                            shard.update(line)
+                            combined.update(line)
+                    insist(count == source['selected_rows'] and shard.hexdigest() == source['selected_bytes_sha256'],
+                           'Standalone GLM shard differs from its sealed projection: ' + name)
+                    cfg = str(PurePosixPath(name).with_name('settings.json'))
+                    settings[cfg] = source['settings_sha256']
+                insist(combined.hexdigest() == info['snapshot_sha256'], 'Standalone GLM snapshot digest mismatch.')
+                continue
             insist(len(locked)==1,'Cannot identify a unique sealed raw snapshot.')
             with locked[0].open('rb') as raw:
                 for source in info['sources']:
