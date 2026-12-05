@@ -1,0 +1,24 @@
+{
+  "arm_lengths": [
+    5,
+    10
+  ],
+  "arms": [
+    "own",
+    "matched"
+  ],
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "budget": "USD 10 combined maximum for all original and supplemental Claude generation, including development.",
+  "calls": 804,
+  "cases": 201,
+  "estimands": [
+    "own10-own5",
+    "matched10-matched5",
+    "(own10-matched10)-(own5-matched5)"
+  ],
+  "model": "claude-opus-5-5",
+  "prompt_protocol": "Identical frozen Modal history-length inputs; original native Claude low-effort, 2048-token structured answer.",
+  "roster_sha256": "8b99bac5bbb4894568780502964495135fe905becc17f13f176ac9e7c28ba6b5",
+  "sellers": 67
+}
