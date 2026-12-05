@@ -7,3 +7,4 @@ raw/
 cache/
 *.sqlite*
 *.gz
+.runner.lock
