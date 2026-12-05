@@ -1,0 +1,45 @@
+name: Resume Qwen benchmark API requests
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/resume-qwen.yml']
+concurrency:
+  group: funded-ebaybench-qwen
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  qwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+      QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Resume from the existing first-response records
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+        run: |
+          set -euo pipefail
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          for cohort in deadline expanded; do
+            for try in 1 2 3 4 5 6 7 8; do
+              rc=0
+              python3 -u benchmark/hosted.py qwen "$cohort" || rc=$?
+              git add runs/hosted/qwen
+              if ! git diff --cached --quiet; then
+                git commit -m "Record Qwen $cohort progress for run $GITHUB_RUN_ID"
+                for push in 1 2 3 4; do
+                  if git pull --rebase origin main && git push origin HEAD:main; then break; fi
+                  if test "$push" = 4; then exit 1; fi
+                  sleep 4
+                done
+              fi
+              if test "$rc" = 0; then break; fi
+              if test "$try" = 8; then exit "$rc"; fi
+              sleep 25
+            done
+          done
