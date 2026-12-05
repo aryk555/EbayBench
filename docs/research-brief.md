@@ -32,6 +32,12 @@ A second post-scoring illustration makes the potential benefit tangible. A buyer
 | Is it pitchable? | 9/10 | One real offer, three prompts and the human response explain the experiment in under a minute. |
 | Are these results meaningful? | 6/10 | The four estimates point in the same direction, but share the same 20 sellers. Output truncation and the small number of declines limit claims about model quality. |
 
+## Updated assessment on 345 offers
+
+I would raise the meaningfulness of the seller-history result to **8/10**. The completed DeepSeek, Qwen and Kimi runs each have 1,035 valid predictions, and each model's 95% seller-level interval for real versus similar history is above zero. They share the same 115 sellers, so these are three measurements on one population. The assessment for an intelligence ranking is **3/10**. With only 20 declines, rare actions still have little precision. The accepted offers make up 264 of 345 responses. Action mix, provider settings and the selected repeat-seller sample matter when interpreting comparisons. See the [345-offer grades](../runs/format-repair/results/direct/modal_only_deadline_results/report.md).
+
+For researchers, the most defensible pitch is a counterfactual about the prompt: **swap only whose past decisions an assistant sees, and measure how often it predicts the same person's next real choice.** It tests a component of behavioral alignment. The existing data do not record sellers' contemporaneous utility or permission to delegate. A prospective revenue study would measure net proceeds and overrides. A consumer-safety study would measure unwanted acceptances and whether asking for confirmation reduces them.
+
 ## What the larger design tests
 
 The audited data currently support 345 offers from 115 sellers plus 2,934 offers from 978 entirely different sellers. Of the latter, 201 offers support both five and twenty examples. Three new conditions are unnecessary for that comparison: reuse the no-history prediction and add one real and one similar twenty-example history. The registered target beyond these cohorts is 2,000 new sellers, 6,000 distinct offers and 500 sellers in a nested twenty-example comparison. At six models that design uses 126,000 predictions. Sample size, funded provider access and completion are recorded separately.
