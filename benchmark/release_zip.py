@@ -37,7 +37,7 @@ def include(name):
     p=safe_name(name)
     if p.name.startswith('.env') or any(v in {'.git','raw','cache','__pycache__','node_modules','.venv'} for v in p.parts):
         return False
-    if p.suffix.lower() in {'.gz','.tgz','.zip','.sqlite','.db','.gguf','.pkl','.key','.pem','.p12','.pyc'}:
+    if p.suffix.lower() in {'.gz','.tgz','.zip','.sqlite','.db','.gguf','.pkl','.key','.pem','.p12','.pyc','.bundle','.sync'}:
         return False
     if p.name=='Codebook.xlsx' or name.startswith('pilots/partial/'):
         return False
