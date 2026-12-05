@@ -73,7 +73,7 @@ def plus(x):
     return 'n/a' if x is None else f'{x:+.1f}'
 
 
-def publish(out,stage,diag):
+def publish(out,stage,diag,configuration=None):
     s=json.loads((out/'results.json').read_text())
     primary=s['primary_model']
     models=s['models']
@@ -84,6 +84,8 @@ def publish(out,stage,diag):
     c.setTitle('Can AI predict this eBay seller?')
     c.setAuthor('EbayBench')
     header(c,1,s['sellers'],s['offers'])
+    if configuration:
+        label(c,X,730,configuration.split('. ')[0],8,color=MUTED)
     label(c,X,705,'Can AI predict this eBay seller?',28,'Times-Bold')
     lo,hi=main['bootstrap_95_pp']
     verdict=('The interval includes zero.' if lo<=0<=hi else
