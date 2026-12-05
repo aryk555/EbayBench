@@ -419,6 +419,22 @@ def run(args):
         tmp.replace(request_bodies)
     done = {row[0] for row in conn.execute("SELECT request FROM predictions")}
     queue = iter([r for r in rows[: args.limit] if r["id"] not in done])
+    # These two hosted lanes checkpoint between shards. Pacing changes leave
+    # frozen model inputs, generation controls and terminal answers intact.
+    workflow = os.getenv("GITHUB_WORKFLOW")
+    hosted_run = os.getenv("GITHUB_ACTIONS") == "true"
+    parts = directory.resolve().parts
+    direct_replication = (hosted_run and workflow == "Benchmark the qualified direct-answer models"
+                          and args.provider == "modal" and "expanded" in parts
+                          and {"format-repair", "direct", "test"}.issubset(parts))
+    claude_test = (hosted_run and workflow == "Score Claude on the original 345 offers"
+                   and args.provider == "anthropic" and "claude" in parts and "test" in parts)
+    if direct_replication or claude_test:
+        args.jobs, args.rpm = (max(args.jobs, 8), max(args.rpm, 360)) if direct_replication else (7, 75)
+        atomic_text(directory/"transport.json", json.dumps({
+            "workers": args.jobs, "starts_per_minute": args.rpm,
+            "http_429_attempt_limit": max(args.attempts, 3),
+        }, indent=2)+"\n")
     limiter = RateLimiter(args.rpm)
     counts = Counter()
     started = time.monotonic()
@@ -487,7 +503,10 @@ def run(args):
                         conn.execute(
                             "INSERT INTO predictions VALUES (?,?,?)", (rid, kind, packed(result))
                         )
-                    elif kind == "transient" and counts[rid] < args.attempts and not stopped:
+                    elif (kind == "transient" and not stopped and
+                          (counts[rid] < args.attempts or
+                           ((direct_replication or claude_test) and res.get("http") == 429
+                            and counts[rid] < 3))):
                         delay = max(min(30, 2 ** (counts[rid] - 1)), res.get("retry_after", 0))
                         retries.append((time.monotonic() + delay, row))
                     elif kind not in ("cancelled",):
