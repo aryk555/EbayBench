@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 import analysis
 import hosted
-from infer import packed
+from infer import answer, body, packed, sha
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = {
@@ -90,6 +90,23 @@ def verify_source(model, path, batches):
             'settings_sha256': analysis.digest(settings_file)}
 
 
+def check_http_receipt(rec, settings, prompt):
+    analysis.require(rec.get('sent_body_sha256')==sha(packed(body(settings,prompt))),
+                     'Sent HTTP payload disagrees with the frozen settings or prompt.')
+    response, raw, valid = {}, None, False
+    try:
+        response=json.loads(rec['provider_body'])
+        raw=answer(response,settings['api'])
+        analysis.validate(raw)
+        valid=True
+    except (ValueError,TypeError,KeyError,IndexError,AttributeError):
+        pass
+    echoed=response.get('model') if isinstance(response,dict) else None
+    analysis.require(echoed==rec.get('returned_model') and raw==rec.get('raw') and
+                     rec.get('kind')==('valid' if valid else 'invalid'),
+                     'Projected reply, validity or model ID disagrees with the original provider envelope.')
+
+
 def seal(root, study, planfile, stage, files, selected, output):
     """Snapshot only the selected raw replies and verify the recorded inference provenance."""
     plan = json.loads(planfile.read_text())
@@ -113,6 +130,8 @@ def seal(root, study, planfile, stage, files, selected, output):
                 proof = verify_source(model, path, batches)
                 if 'endpoint' in proof:
                     endpoints.add(proof['endpoint'])
+                    settings=json.loads((path.parent/'settings.json').read_text())
+                    prompts={r['request']:analysis.prompt(r) for r in batches[path.parent.name]}
                 log_hash = sha256()
                 used = 0
                 with path.open('rb') as raw:
@@ -134,6 +153,7 @@ def seal(root, study, planfile, stage, files, selected, output):
                         else:
                             analysis.require(isinstance(rec.get('http'), int) and 200 <= rec['http'] < 300,
                                              f'No terminal HTTP response for {model}/{rid}.')
+                            check_http_receipt(rec,settings,prompts[rid])
                             returned = rec.get('returned_model')
                             if returned:
                                 analysis.require(returned in (model, model.rsplit('/',1)[-1]),
@@ -172,6 +192,9 @@ def grade(stage, check=False, root=ROOT):
             analysis.require(analysis.digest(final/f)==d, f'Published file changed: {f}.')
         for model, source in proof['models'].items():
             for part in source['sources']:
+                if 'settings_sha256' in part:
+                    setting_file=(root/part['path']).parent/'settings.json'
+                    analysis.require(analysis.digest(setting_file)==part['settings_sha256'],'Published settings changed.')
                 h=sha256()
                 n=0
                 with (root/part['path']).open('rb') as inp:
