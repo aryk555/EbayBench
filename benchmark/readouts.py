@@ -17,6 +17,10 @@ def main():
             jobs.append((f'{frame}/{provider}',grade_hosted.grade,(frame,),{'provider':provider}))
     for frame in grade_hosted.STAGES:
         jobs.append((frame,grade_hosted.grade,(frame,),{}))
+        jobs.append((frame+'/extended',grade_hosted.grade,(frame,),{'extended':True}))
+        for provider in grade_hosted.hosted.EXTRA_MODELS:
+            jobs.append((f'{frame}/{provider}',grade_hosted.grade,(frame,),
+                         {'extended':True,'provider':provider}))
     for provider in ('deepseek','qwen'):
         jobs.append((f'budget/{provider}',grade_budget.grade,(provider,),{}))
     pending=failed=False

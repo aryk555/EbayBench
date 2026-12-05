@@ -11,7 +11,8 @@ import deadline_brief as brief
 from deadline_brief import ARMS, BLUE, INK, MUTED, RIGHT, RULE, WIDTH, X, counts, header, h2, label, para
 
 NAMES = {**brief.NAMES, 'deepseek-ai/DeepSeek-V4.1-Flash-1017': 'DeepSeek Flash',
-         'Qwen/Qwen3.8-2.4T-A95B': 'Qwen 3.8'}
+         'Qwen/Qwen3.8-2.4T-A95B': 'Qwen 3.8', 'moonshotai/Kimi-K3.1-Pro': 'Kimi K3.1 Pro',
+         'zai-org/GLM-5.3-Flash': 'GLM 5.3 Flash'}
 COLORS = ('#1F634B','#98601E','#466A95')
 brief.NAMES.update(NAMES)
 

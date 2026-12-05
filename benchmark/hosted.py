@@ -22,6 +22,12 @@ DEEPSEEK = (
     "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
 )
+EXTRA_MODELS = {
+    "kimi": ("moonshotai/Kimi-K3.1-Pro",
+             "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions"),
+    "glm": ("zai-org/GLM-5.3-Flash",
+            "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions"),
+}
 ORIGIN = "https://back.nber.org/appendix/w24306/bargaining/"
 THREAD_HASH = "f6faeb797a8ed2f0c84d0e3c6e9b82f0ad2bd971df354d57c902b478e757dee9"
 SHARD = 60
@@ -105,6 +111,8 @@ def get_lanes(cohort):
 def model_info(task):
     if task == "deepseek":
         return DEEPSEEK
+    if task in EXTRA_MODELS:
+        return EXTRA_MODELS[task]
     model, endpoint = os.environ.get("QWEN_MODEL_ID", ""), os.environ.get("QWEN_MODEL_URL", "")
     url = urlsplit(endpoint)
     if (
@@ -399,7 +407,7 @@ def build(check):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("task", choices=("build-frame", "deepseek", "qwen"))
+    ap.add_argument("task", choices=("build-frame", "deepseek", "qwen", *EXTRA_MODELS))
     ap.add_argument("cohort", choices=("stage20", "deadline", "expanded", "full"))
     ap.add_argument(
         "--check", action="store_true", help="Verify the local plan without network access or writes."
