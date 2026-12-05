@@ -1,37 +1,47 @@
-name: Package the verified hackathon submission
+name: Release verified six-model competition package
 on:
   push:
-    paths: [".github/workflows/hackathon-release.yml"]
+    branches: [main]
+    paths: [".github/workflows/hackathon-release.yml", "benchmark/hackathon_package.py"]
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: ebaybench-hackathon-release
+  group: ebaybench-hackathon-release-v2
   cancel-in-progress: false
 jobs:
   release:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 40
     env:
       GH_TOKEN: ${{ github.token }}
+      TAG: hackathon-345-six-60-seven-v2
+      BRIEF: runs/original-five/hackathon/report.pdf
+      BRIEF_SHA: 693796d6849023b225c0f2b0ed1eb108d70e30001cd6f6b1f879f2442994543c
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with: {ref: main, fetch-depth: 1}
-      - name: Seal a downloadable release that replays the native outputs
+        with: {fetch-depth: 1}
+      - name: Verify the report, offline replay, and published downloads
+        shell: bash
         run: |
           set -euo pipefail
-          tag=hackathon-345-four-60-seven-v1
-          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
-          for pass in $(seq 1 80); do
-            git fetch --depth=1 origin main
-            git reset --hard FETCH_HEAD
-            if test -f runs/original-five/hackathon/sources.json && python -c 'import json; d=json.load(open("runs/original-five/hackathon/sources.json")); assert len(d["full_models"]) >= 4 and len(d["nested_models"]) == 7' 2>/dev/null; then break; fi
-            sleep 20
-          done
-          python -c 'import json; d=json.load(open("runs/original-five/hackathon/sources.json")); assert len(d["full_models"]) >= 4 and len(d["nested_models"]) == 7'
+          printf '%s  %s\n' "$BRIEF_SHA" "$BRIEF" | sha256sum --check
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release view "$TAG" --json url,assets --jq '{url,assets:[.assets[]|{name,size,digest}]}'
+            exit 0
+          fi
           python3 -m venv "$RUNNER_TEMP/pack"
           py="$RUNNER_TEMP/pack/bin/python"
           "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
-          "$py" benchmark/replay_claude_release.py deadline
-          "$py" benchmark/release_zip.py --output "$RUNNER_TEMP/EbayBench.zip" --verify
-          gh release create "$tag" --target "$(git rev-parse HEAD)" --title "Hackathon report: 345-offer full comparisons and seven models on 60 offers" --notes-file RUN_STATUS.md "$RUNNER_TEMP/EbayBench.zip" runs/original-five/hackathon/report.pdf
+          out="$RUNNER_TEMP/assets"
+          mkdir -p "$out"
+          "$py" benchmark/hackathon_package.py build --commit "$GITHUB_SHA" --output "$out/EbayBench.zip"
+          cp "$BRIEF" "$out/report.pdf"
+          (cd "$out" && sha256sum EbayBench.zip report.pdf > SHA256SUMS)
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "EbayBench: six models on 345 original offers" \
+            --notes "Two-page report and offline replay of six models on 345 offers, seven models on a nested 60 offers, the 2,934-offer replication and the registered history-length comparisons." \
+            "$out/EbayBench.zip" "$out/report.pdf" "$out/SHA256SUMS"
+          mkdir "$RUNNER_TEMP/download"
+          gh release download "$TAG" --dir "$RUNNER_TEMP/download"
+          (cd "$RUNNER_TEMP/download" && sha256sum --check SHA256SUMS)
+          gh release view "$TAG" --json url,assets --jq '{url,assets:[.assets[]|{name,size,digest}]}'
