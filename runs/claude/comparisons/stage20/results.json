@@ -1,0 +1,168 @@
+{
+  "offers": 60,
+  "sellers": 20,
+  "comparisons": {
+    "gpt-6.2-astra": {
+      "model_correct": 48,
+      "claude_correct": 51,
+      "claude_minus_model_own_accuracy": {
+        "difference_pp": 5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          0.0,
+          10.0
+        ],
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          13.333333333333334
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude_minus_model_seller_gain": {
+        "difference_pp": 8.333333333333334,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          1.6666666666666667,
+          16.666666666666668
+        ],
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          20.0
+        ],
+        "comparisons_in_family": 5
+      }
+    },
+    "gpt-5.6-luna": {
+      "model_correct": 50,
+      "claude_correct": 51,
+      "claude_minus_model_own_accuracy": {
+        "difference_pp": 1.6666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -6.666666666666667,
+          11.666666666666666
+        ],
+        "familywise_95_bonferroni_pp": [
+          -8.333333333333334,
+          15.0
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude_minus_model_seller_gain": {
+        "difference_pp": 5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          15.0
+        ],
+        "familywise_95_bonferroni_pp": [
+          -6.666666666666667,
+          18.333333333333332
+        ],
+        "comparisons_in_family": 5
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "model_correct": 47,
+      "claude_correct": 51,
+      "claude_minus_model_own_accuracy": {
+        "difference_pp": 6.666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          1.6666666666666667,
+          13.333333333333334
+        ],
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          15.0
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude_minus_model_seller_gain": {
+        "difference_pp": 5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -1.6666666666666667,
+          11.666666666666666
+        ],
+        "familywise_95_bonferroni_pp": [
+          -3.3333333333333335,
+          15.0
+        ],
+        "comparisons_in_family": 5
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "model_correct": 47,
+      "claude_correct": 51,
+      "claude_minus_model_own_accuracy": {
+        "difference_pp": 6.666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -1.6666666666666667,
+          16.666666666666668
+        ],
+        "familywise_95_bonferroni_pp": [
+          -3.3333333333333335,
+          20.0
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude_minus_model_seller_gain": {
+        "difference_pp": 5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          13.333333333333334
+        ],
+        "familywise_95_bonferroni_pp": [
+          -6.666666666666667,
+          16.666666666666668
+        ],
+        "comparisons_in_family": 5
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "model_correct": 47,
+      "claude_correct": 51,
+      "claude_minus_model_own_accuracy": {
+        "difference_pp": 6.666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          1.6666666666666667,
+          13.333333333333334
+        ],
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          15.0
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude_minus_model_seller_gain": {
+        "difference_pp": 8.333333333333334,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          1.6666666666666667,
+          16.666666666666668
+        ],
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          20.0
+        ],
+        "comparisons_in_family": 5
+      }
+    }
+  },
+  "claude_audit_sha256": "7293c13710ba43e61de01eaec992fa72bf0b79274e7d5462367970cfadf6c2f9",
+  "other_source_sha256": "087b072d3f9cfcfc120dad235371b77c2bb33fe610c8ed2cef25f466553cf590"
+}

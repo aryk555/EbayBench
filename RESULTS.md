@@ -56,6 +56,8 @@ Awaiting completed, verified predictions.
 
 The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions from each of the same two sellers. A first checkpoint uses 30 of those offers. The change in the real-minus-similar advantage measures whether learning more about this particular person improves the prediction.
 
+- [201 offers, comparison graph](runs/format-repair/history-length/summary/67-sellers/report.pdf)
+- [deepseek, 201 paired offers](runs/format-repair/history-length/results/direct/deepseek/67-sellers/README.md)
 - [qwen, 201 paired offers](runs/format-repair/history-length/results/direct/qwen/67-sellers/README.md)
 - [kimi, 201 paired offers](runs/format-repair/history-length/results/direct/kimi/67-sellers/README.md)
 - [30 offers, comparison graph](runs/format-repair/history-length/summary/10-sellers/report.pdf)
@@ -65,7 +67,8 @@ The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions fro
 
 ## Claude on the original 345 offers
 
-Awaiting a completed first Claude checkpoint.
+- [Claude scored on 60 offers](runs/claude/results/stage20/report.pdf)
+- [Paired cross-model comparison, stage20](runs/claude/comparisons/stage20/README.md)
 
 ## Same offers with a higher reasoning budget
 
