@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from hosted import ROOT, RUNS, model_info, rows, save, stamp
+from hosted import EXTRA_MODELS, ROOT, RUNS, model_info, rows, save, stamp
 
 STUDY = RUNS / "deadline"
 PLAN = {
@@ -20,9 +20,15 @@ PLAN = {
     "primary_metric": "All 180 terminal predictions for that model; invalid outputs count as wrong.",
     "generation": "One fresh user message, same model, task prompt and temperature zero. Only generation cap changes.",
 }
+
+def budget_plan(model):
+    if model not in {info[0] for info in EXTRA_MODELS.values()}:
+        return PLAN
+    return dict(PLAN, protocol="output-budget-sensitivity/open-extension-v1",
+                selection="Fixed 4096-token allowance for Kimi and GLM on the original frozen 60 offers. The identical two-cap comparison was registered before either model's higher-cap calls.")
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("model", choices=["qwen", "deepseek"])
+    cli.add_argument("model", choices=["qwen", "deepseek", *EXTRA_MODELS])
     cli.add_argument("--check", action="store_true")
     args = cli.parse_args()
     name, endpoint = model_info(args.model)
@@ -55,7 +61,7 @@ def main():
         received = list(rows(out / "predictions.jsonl"))
         assert len(received) == len(data) and {r["request"] for r in received} == {r["request"] for r in data}
         return received
-    config = dict(**PLAN, model=name, endpoint=endpoint, development_requests=dev_ids,
+    config = dict(**budget_plan(name), model=name, endpoint=endpoint, development_requests=dev_ids,
                   request_set_sha256=sha256(("\n".join(ids) + "\n").encode()).hexdigest())
     save(base / "plan.json", config)
     cap = PLAN["common_cap"]
