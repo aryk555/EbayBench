@@ -145,6 +145,7 @@
       "shard": "test/stage20-0001/part-1"
     },
     {
+      "charge_micro_usd": 29204,
       "request_ids": [
         "6cb153f38498d15aade33018",
         "6dcac094451925b6bfe11123",
@@ -158,6 +159,7 @@
         "768fb383944b2c1a27208f09"
       ],
       "reserve_micro_usd": 613456,
+      "returned": 10,
       "shard": "test/stage20-0001/part-2"
     }
   ],
