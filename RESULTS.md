@@ -4,6 +4,8 @@ Each submitted decision is compared with the historical seller's actual manual r
 
 [Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
 
+**[All seven models on the same 60 offers](runs/original-five/stage20/README.md)** · [Two-page report](runs/original-five/stage20/report.pdf) · [Graph](runs/original-five/stage20/accuracy.png)
+
 ## Direct answers with an 8,192-token allowance
 
 DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. Astra and Luna reuse their original Codex calls on the same small cohort.
@@ -12,6 +14,9 @@ DeepSeek, Qwen and Kimi qualified for direct answers on separate development off
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
+| 2,934 | [DeepSeek Flash](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2047 / 1707 / 782 | 2934 / 2934 / 2934 | +11.6 pp (+9.2 to +14.0) |
+| 2,934 | [Qwen 3.8](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2155 / 1825 / 647 | 2934 / 2934 / 2934 | +11.2 pp (+8.8 to +13.6) |
+| 2,934 | [Kimi K3.1 Pro](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2143 / 1813 / 912 | 2934 / 2934 / 2934 | +11.2 pp (+8.8 to +13.7) |
 | 345 | [DeepSeek Flash](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
 | 345 | [Qwen 3.8](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
 | 345 | [Kimi K3.1 Pro](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 252 / 206 / 90 | 345 / 345 / 345 | +13.3 pp (+6.1 to +20.6) |
@@ -50,7 +55,9 @@ GLM has an independent development gate and uses its own serving configuration. 
 
 Selected setting: direct32768. [Development replay](runs/format-repair/standalone-glm/qualification.json)
 
-Awaiting completed, verified predictions.
+| Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
+|---:|---|---:|---:|---:|
+| 60 | [GLM 5.3 Flash](runs/format-repair/standalone-glm/results/direct32768/glm_stage20_results/README.md) | 46 / 35 / 12 | 58 / 59 / 58 | +18.3 pp (-1.7 to +38.3) |
 
 [History length, 10 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md)
 
@@ -69,6 +76,8 @@ The same 201 offers from 67 sellers support 5, 10, 15 and 20 prior decisions fro
 
 ## Claude on the original 345 offers
 
+- [Claude scored on 345 offers](runs/claude/results/deadline/report.pdf)
+- [Paired cross-model comparison, deadline](runs/claude/comparisons/deadline/README.md)
 - [Claude scored on 60 offers](runs/claude/results/stage20/report.pdf)
 - [Paired cross-model comparison, stage20](runs/claude/comparisons/stage20/README.md)
 
