@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "model": "claude-opus-5-5",
+  "provider": "anthropic",
+  "utc": "2026-12-05T20:57:54.671464+00:00",
+  "planned": 10,
+  "terminal": 10,
+  "valid": 10,
+  "invalid": 0,
+  "pending": 0,
+  "session_terminal_per_minute": 44.01,
+  "remaining_minutes_at_session_rate": 0.0
+}
