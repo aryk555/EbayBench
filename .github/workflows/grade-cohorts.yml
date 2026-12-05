@@ -2,7 +2,7 @@ name: Score completed benchmark cohorts
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["EbayBench", "Run funded benchmark", "Output limit sensitivity", "Resume Qwen benchmark API requests", "Run Kimi and GLM on the frozen offers", "Kimi and GLM output limit sensitivity", "Validate and rerun the decision output format", "Run corrected format on all 2934 additional offers", "Benchmark the qualified direct-answer models", "Compare 5, 10, 15 and 20 prior decisions on Modal"]
+    workflows: ["EbayBench", "Run funded benchmark", "Output limit sensitivity", "Resume Qwen benchmark API requests", "Run Kimi and GLM on the frozen offers", "Kimi and GLM output limit sensitivity", "Validate and rerun the decision output format", "Run corrected format on all 2934 additional offers", "Benchmark the qualified direct-answer models", "Compare 5, 10, 15 and 20 prior decisions on Modal", "Score Claude on the original 345 offers", "Qualify and evaluate standalone GLM"]
     types: [completed]
   push:
     paths: [".github/workflows/grade-cohorts.yml", "runs/deadline/collection_status.json"]
@@ -35,6 +35,7 @@ jobs:
           if test -f benchmark/format_comparison.py; then "$py" benchmark/format_comparison.py; fi
           if test -f benchmark/final_report.py; then "$py" benchmark/final_report.py; fi
           if test -f benchmark/history_curve_report.py; then "$py" benchmark/history_curve_report.py; fi
+          if test -f benchmark/claude_comparison.py; then "$py" benchmark/claude_comparison.py; fi
           "$py" benchmark/status_page.py
           git add runs RESULTS.md
           if git diff --cached --quiet; then exit 0; fi
