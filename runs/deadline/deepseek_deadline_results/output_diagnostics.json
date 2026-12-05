@@ -1,0 +1,71 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "arms": {
+        "matched5": {
+          "n": 345,
+          "valid": 215,
+          "invalid": 130,
+          "finish_reasons": {
+            "stop": 215,
+            "length": 130
+          },
+          "invalid_finish_reasons": {
+            "length": 130
+          }
+        },
+        "none": {
+          "n": 345,
+          "valid": 107,
+          "invalid": 238,
+          "finish_reasons": {
+            "length": 238,
+            "stop": 107
+          },
+          "invalid_finish_reasons": {
+            "length": 238
+          }
+        },
+        "own5": {
+          "n": 345,
+          "valid": 240,
+          "invalid": 105,
+          "finish_reasons": {
+            "stop": 239,
+            "length": 106
+          },
+          "invalid_finish_reasons": {
+            "length": 105
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 170,
+          "correct_left": 150,
+          "correct_right": 139,
+          "sellers_with_valid_pairs": 90,
+          "difference_pp": 6.470588235294118,
+          "bootstrap_95_pp": [
+            0.6211180124223602,
+            12.571428571428571
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 77,
+          "correct_left": 67,
+          "correct_right": 15,
+          "sellers_with_valid_pairs": 56,
+          "difference_pp": 67.53246753246754,
+          "bootstrap_95_pp": [
+            50.68493150684932,
+            83.05149934810946
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "caps": {
+    "1024": {
+      "sources": [
+        {
+          "path": "runs/hosted/deepseek/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "ae8322fe486f04660ac8b93a76642bce20d805d9cf55fad8742a945bac0afb51",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4f3fc560e5f9bfe7222db8d6c43298f4cb10f6255124677094c7df8028d1f2d1"
+        },
+        {
+          "path": "runs/hosted/deepseek/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "c1bb122d97fe9f05a91684e012736ccebece5b6aa1e9319361b301b2ab678545",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "39cd0995515dcb1995d52dbdc34023511332b21c8f0e514ed2a0fd64896287a1"
+        },
+        {
+          "path": "runs/hosted/deepseek/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2b8db5fed2c4ffeae99f61e9df2b363ea60042810688453a3548068925aa5dce",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "05b8a687eaf77842704b0a149869f730c7af5a14e0417eeb0e5ba42a1ae5acce"
+        }
+      ],
+      "model_ids_echoed": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": 180
+      },
+      "snapshot_sha256": "78e2d23c05a6f707919af644e2a42e26775cf5f1cfd7a51e292f29aae86e5721"
+    },
+    "4096": {
+      "sources": [
+        {
+          "path": "runs/sensitivity/deepseek/test-0/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4c22a79acd2a3e7ba6636de74c9b2a38492c7f86f27043f2b8fd8d6bb55a8666",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "505d297ef6c4f5d42c707bb9f81b31ef7ba4b0d51092d46bbc4520e648f69abc"
+        },
+        {
+          "path": "runs/sensitivity/deepseek/test-1/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "f85c56b1bbab69ebb08c877c8f462f5f4dd1c60582cdd1e8c6a96d438831a543",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "4e668480291a652e841703a9de42a59cc2b8fa4203855b9a00a3ceb8b7ef910d"
+        },
+        {
+          "path": "runs/sensitivity/deepseek/test-2/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "8c351c2c64f3a579512f9897b40b415490de7fa6ff36ac4c6512976fa91807ab",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "775d429113c5fa0c96eaeac907ab1092f728c8813d3c7b3d08a874103e678922"
+        }
+      ],
+      "model_ids_echoed": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": 180
+      },
+      "snapshot_sha256": "02d9912dfbf2ea6100d056d2612527d865a2f34d751327eff83d0cd6beebb300"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "0d65fdfaf96f82ed11ed6d37e079039fd7c0eacc8a83293dcf3883b6a8ad25c4",
+    "budget_comparison.json": "3eda4f659f6443ceeaf0764f0929cbe5c538da34a3bc6374b0083b9cad79a641",
+    "cap1024/case_scores.csv": "c60c68e1d9d35c7b8c57e308cab3635299763a8e8e142e7a6a58a512952bd877",
+    "cap1024/locked_predictions/deepseek.jsonl": "78e2d23c05a6f707919af644e2a42e26775cf5f1cfd7a51e292f29aae86e5721",
+    "cap1024/output_diagnostics.json": "5342314770b4a59cf424fa615498c7ad88262f32d9765428c0fae60dcc03a50a",
+    "cap1024/report.md": "ddb9d9d29aa4ee35308240fac06b73c217f2d60c9e4e6480d21dec1837336eb6",
+    "cap1024/results.json": "80074275d50ca6d3312db6d4d9bf174d8bc373113c0d7eeaab43a5a38f55b044",
+    "cap4096/case_scores.csv": "3cf5aa22df8fe78aca8e8ccbdf7610646e20d5dbc4ca95004caa7005e8ae0dd4",
+    "cap4096/locked_predictions/deepseek.jsonl": "02d9912dfbf2ea6100d056d2612527d865a2f34d751327eff83d0cd6beebb300",
+    "cap4096/output_diagnostics.json": "d27a0d69b6b3a8eb8671970c49b56e344967631d3ea275b7f56e279ac90c9bf4",
+    "cap4096/report.md": "fe9b16f0b8f748586eda66e8fa6b9531f5018d2abe6568f5f7e68e75f6e02b8a",
+    "cap4096/results.json": "6b4d08c3506a12278284ede37866c20bd9381695f555dca6ee211f1f5a723d47",
+    "scoring_plan.json": "954db3126f7964359e85c0db1274c9f065a7a3caf8c7347de8c59536b6b91ef0"
+  },
+  "registration_sha256": "12f9274e4ae3cfbaa868c40f5db8f31b5a4c270bb564022fd2aac19ccceec4a7",
+  "scoring_plan_sha256": "954db3126f7964359e85c0db1274c9f065a7a3caf8c7347de8c59536b6b91ef0"
+}
