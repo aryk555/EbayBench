@@ -1,0 +1,16 @@
+{
+  "cohort": "deadline",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-kimi-pro-server.us-west.modal.direct/v1/chat/completions",
+  "frame_sha256": "8a5c7965d39749a1f00035da2820e46610a677e689953ff532f9508e00c269b9",
+  "github_run_attempt": "1",
+  "github_run_id": "47562371979",
+  "github_sha": "b40eb167500105abfe7e652db9504d22fd7a3666",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "outstanding": 0,
+  "phase": "complete",
+  "planned": 1035,
+  "shards": 18,
+  "task": "kimi",
+  "terminal": 1035,
+  "utc": "2026-12-05T20:08:32.264337+00:00"
+}
