@@ -1,0 +1,9 @@
+{
+  "github_run_attempt": "1",
+  "github_run_id": "47561005776",
+  "github_sha": "a61cbc9bc6b9e9dc7fb9dc5735ec17a98580dabb",
+  "phase": "complete",
+  "test_offers": 60,
+  "test_predictions": 180,
+  "utc": "2026-12-05T19:52:59.476092+00:00"
+}

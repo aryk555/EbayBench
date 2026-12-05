@@ -1,0 +1,12 @@
+{
+  "generation_cap": 4096,
+  "github_run_attempt": "1",
+  "github_run_id": "47561005776",
+  "github_sha": "a61cbc9bc6b9e9dc7fb9dc5735ec17a98580dabb",
+  "utc": "2026-12-05T19:41:38.438487+00:00",
+  "valid_dev_by_condition": {
+    "matched5": 3,
+    "none": 3,
+    "own5": 3
+  }
+}
