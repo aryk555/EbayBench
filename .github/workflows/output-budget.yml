@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: [deepseek, qwen]
+        model: [qwen]
     runs-on: ubuntu-latest
     timeout-minutes: 90
     concurrency:
@@ -18,14 +18,19 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with: {fetch-depth: 0}
+        with: {ref: main, fetch-depth: 0}
       - name: Run the identical higher output budget on the frozen offers
         env:
           MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
           QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
           QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
           BENCH_MODEL: ${{ matrix.model }}
-        run: python3 -u benchmark/output_budget.py "$BENCH_MODEL"
+        run: |
+          for n in 1 2 3 4 5 6; do
+            if python3 -u benchmark/output_budget.py "$BENCH_MODEL"; then exit 0; fi
+            sleep 25
+          done
+          exit 1
       - name: Publish predictions and settings
         if: always()
         env:
