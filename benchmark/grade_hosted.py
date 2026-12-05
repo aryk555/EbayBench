@@ -37,12 +37,12 @@ DIRECT_PANELS = {
 }
 
 
-def sources(root, family, model, stage, repair_profile=None):
+def sources(root, family, model, stage, repair_profile=None, repair_root=None):
     provider = PROVIDERS[model]
     if provider in ('astra', 'luna'):
         path = root / 'runs' / family / 'models' / model / 'predictions.jsonl'
         return [path] if path.exists() else []
-    base = (root / 'runs/format-repair/test' / repair_profile / provider / family
+    base = ((repair_root or root / 'runs/format-repair') / 'test' / repair_profile / provider / family
             if repair_profile else root / 'runs/hosted' / provider / family)
     names = {'stage20': ['stage20-*'], 'deadline': ['stage20-*', 'extension95-*'],
              'expanded': ['expanded-*']}[stage]
@@ -187,8 +187,10 @@ def seal(root, study, plan, stage, files, selected, output, cap=1024, output_mod
     return sources_manifest, specs
 
 
-def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=False, direct=False, modal_only=False):
+def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=False, direct=False, modal_only=False, standalone_glm=False):
     family, planname, resultname = STAGES[stage]
+    if standalone_glm:
+        provider, repair = 'glm', True
     if extended or repair:
         planname, resultname = EXTENDED_PANELS[stage]
     if direct:
@@ -208,18 +210,26 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=F
         plan=dict(plan,models=ids,primary_model=ids[0])
         final=study/(provider+'_'+stage+'_results')
     repair_profile, mode, cap = None, None, 1024
+    repair_root = root / 'runs/format-repair'
     if repair:
         import format_lane
-        repair_profile = format_lane.selected('direct3' if direct else 'all')
+        if standalone_glm:
+            import standalone_glm as glm
+            repair_root = repair_root / 'standalone-glm'
+            repair_profile = glm.selected()
+            options = glm.OPTIONS
+        else:
+            repair_profile = format_lane.selected('direct3' if direct else 'all')
+            options = format_lane.OPTIONS
         if not repair_profile:
             print(packed(dict(cohort=stage, state='awaiting_common_format_qualification')))
             return False
-        mode, cap = format_lane.OPTIONS[repair_profile]
-        final = root / 'runs/format-repair' / 'results' / repair_profile / final.name
+        mode, cap = options[repair_profile]
+        final = repair_root / 'results' / repair_profile / final.name
         if not check:
             final.parent.mkdir(parents=True, exist_ok=True)
     assignments, expected = selected_ids(study, plan)
-    files = {model: sources(root, family, model, stage, repair_profile) for model in plan['models']}
+    files = {model: sources(root, family, model, stage, repair_profile, repair_root) for model in plan['models']}
     totals = counts_only(files, assignments, expected)
     opened = all(n == len(expected) for n in totals.values())
     status = dict(cohort=stage, requests_per_model=len(expected), received=totals,
@@ -227,9 +237,12 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=F
     if not opened or check:
         print(packed(status))
         return opened
+    qualification = ({'glm_qualification_sha256': analysis.digest(repair_root/'qualification.json'),
+                      'glm_addendum_sha256': analysis.digest(repair_root/'plan.json')} if standalone_glm else {})
     if final.exists():
         proof=json.loads((final/'source_proof.json').read_text())
         analysis.require(analysis.digest(planfile)==proof['scoring_plan_sha256'], 'Scoring plan changed after publication.')
+        analysis.require(all(proof.get(k) == v for k,v in qualification.items()), 'GLM qualification changed.')
         for f,d in proof['outputs_sha256'].items():
             analysis.require(analysis.digest(final/f)==d, f'Published file changed: {f}.')
         # A later invocation replays the source receipts, including native HTTP
@@ -269,9 +282,14 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=F
                 report.write("\n## Corrected serving configuration\n\n"+explanation+"\n")
         (scored/'README.md').write_text(landing)
         publish(scored, stage, diagnostics, configuration=explanation)
+        if standalone_glm:
+            # The sealed source shards retain every raw response. A single concatenation of
+            # 9,204 reasoning replies can exceed the maximum file size in a Git publication.
+            (scored / 'locked_predictions/glm.jsonl').unlink()
+            (scored / 'locked_predictions').rmdir()
         checks = {p.relative_to(scored).as_posix(): analysis.digest(p) for p in sorted(scored.rglob('*')) if p.is_file()}
         analysis.write_json(scored/'source_proof.json', dict(scoring_plan_sha256=analysis.digest(planfile),
-                                                            cohort=stage, models=proof, outputs_sha256=checks))
+                                                            cohort=stage, models=proof, outputs_sha256=checks, **qualification))
         scored.rename(final)
     status.update(state='published', output=str(final.relative_to(root)))
     print(packed(status))
