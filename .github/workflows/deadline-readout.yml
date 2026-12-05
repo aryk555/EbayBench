@@ -1,0 +1,41 @@
+name: Publish original offer checkpoints during live collection
+on:
+  push:
+    paths: [".github/workflows/deadline-readout.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-original-live-readout
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 1}
+      - name: Replay matched cohorts and publish verified reports
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          python3 -m venv "$RUNNER_TEMP/report"
+          py="$RUNNER_TEMP/report/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          for pass in $(seq 1 95); do
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            "$py" benchmark/original_report.py
+            if test -f runs/deadline/timed750/plan.json && test -f runs/format-repair/results/direct/modal_only_deadline_results/source_proof.json; then
+              "$py" benchmark/timed_checkpoint.py grade
+            fi
+            git add runs/original-five runs/deadline/timed750
+            if ! git diff --cached --quiet; then
+              git commit -m "Publish independently replayed original-five reports and sealed checkpoint responses"
+              if ! git push origin HEAD:main; then sleep 3; continue; fi
+            fi
+            if test -f runs/original-five/deadline/results.json && test -f runs/deadline/timed750/results/results.json; then exit 0; fi
+            sleep 45
+          done
