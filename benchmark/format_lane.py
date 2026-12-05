@@ -14,6 +14,7 @@ from predict import prompt, validate
 
 BASE = hosted.RUNS / "format-repair"
 MODELS = ("deepseek", "qwen", "kimi", "glm")
+DIRECT_MODELS = ("deepseek", "qwen", "kimi")
 OPTIONS = {"direct": ("schema-direct", 8192), "reasoning": ("schema", 16384)}
 ARMS = ("own5", "matched5", "none")
 
@@ -77,15 +78,17 @@ def dev(provider, profile):
     print(packed(result))
 
 
-def selected():
-    for name in OPTIONS:
-        files = [BASE / "dev" / name / provider / "qualification.json" for provider in MODELS]
+def selected(panel="all"):
+    models = DIRECT_MODELS if panel=="direct3" else MODELS
+    profiles = ("direct",) if panel=="direct3" else OPTIONS
+    for name in profiles:
+        files = [BASE / "dev" / name / provider / "qualification.json" for provider in models]
         if not all(p.exists() for p in files):
             return None
         if all(json.loads(p.read_text())["passed"] for p in files):
             cards, assignment = sample_dev()
             prompts = {c["request"]: prompt(c) for c in cards}
-            for provider, path in zip(MODELS,files):
+            for provider, path in zip(models,files):
                 record = json.loads(path.read_text())
                 config = json.loads((path.parent/"settings.json").read_text())
                 mode, cap = OPTIONS[name]
@@ -115,8 +118,10 @@ def selected():
     return None
 
 
-def test(provider, stage, jobs):
-    profile = selected()
+def test(provider, stage, jobs, panel="all"):
+    if panel=="direct3" and provider not in DIRECT_MODELS:
+        raise ValueError("Provider did not qualify for the direct panel.")
+    profile = selected(panel)
     if not profile:
         raise SystemExit("No common development-qualified response configuration.")
     family, _, groups = hosted.get_lanes(stage)
@@ -149,12 +154,13 @@ if __name__ == "__main__":
     parser.add_argument("--profile", choices=OPTIONS, default="direct")
     parser.add_argument("--cohort", choices=["stage20", "deadline", "expanded"], default="deadline")
     parser.add_argument("--jobs", type=int, default=1)
+    parser.add_argument("--panel", choices=["all","direct3"], default="all")
     args = parser.parse_args()
     if args.task == "selected":
-        print(selected() or "pending")
+        print(selected(args.panel) or "pending")
     elif not args.provider:
         parser.error("--provider is required")
     elif args.task == "dev":
         dev(args.provider, args.profile)
     else:
-        test(args.provider, args.cohort, args.jobs)
+        test(args.provider, args.cohort, args.jobs, args.panel)
