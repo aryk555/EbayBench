@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-astra",
+  "interface": "Codex hosted subagent",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "scope": "one new respondent per offer-condition",
+  "temperature": "platform default, not exposed",
+  "decoding_seed": "not exposed",
+  "system_snapshot": "not exposed",
+  "wrapper": "You are an isolated benchmark respondent. Read exactly work/blind/pNNN.txt using cat. Follow that prompt using only its contents. Record the exact JSON you select in work/raw/pNNN.json and return that JSON. Use tools only to read the specified prompt and write that response. Do not inspect any other data.",
+  "sampling_seed": 24306,
+  "bootstrap_seed": 24306,
+  "bootstrap_resamples": 20000,
+  "prediction_seal_utc": "2026-12-05T18:05:17.143640+00:00",
+  "prediction_log_sha256": "d229b3bef34744d2d6fb8d6b029bd77f7ff1dd905ef05c4b4f3142290e583476"
+}

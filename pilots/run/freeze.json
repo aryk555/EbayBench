@@ -1,0 +1,15 @@
+{
+  "frozen_data_sha256": {
+    "answer_key.jsonl": "84ef99ae2d224c61d815eadc222a194b88f519425dcac46b7956456aa57420d9",
+    "assignments.jsonl": "b5e1d822491e112eacfecf9102a18c577c6d7fd1fa016b8ccd8876e6762b22fd",
+    "history_links.jsonl": "66d7944a7e33c12e40b01c433cde8c05e538a1f76fbeb92414e3a13925a68afb",
+    "history_records.jsonl": "6c89e20a950492afb17801cdd3db53c41722f063fa2c1a4607c549d0e13a3733",
+    "requests.jsonl": "bbb841f9a5f1a24a34ba200d9c6192720771e9474a91d3772c1be64ec2b92536",
+    "sample_flow.json": "1c4e8e979c1656bb91d333baa5538187612c89a9905aee4ec9c4838b108037bb"
+  },
+  "uncompressed_prefix_sha256": {
+    "listing_header_plus_240000_rows": "4ffbb25a0a0f99bc8fcc31b9594d90ca20ced12fa8861a5854582b962ab58db7",
+    "thread_header_plus_2000001_rows_including_boundary_lookahead": "2d4a9e78f8efe68222539618fd7f028dea5174368faeac58e4688c67a85b8989"
+  },
+  "codebook_sha256": "35ccde1c33c89cb7e425996f84c032e44a12903e528901bc8ce2da19425718df"
+}

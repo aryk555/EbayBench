@@ -1,0 +1,153 @@
+{
+  "actual": {
+    "accept": 70,
+    "counter": 26,
+    "decline": 3
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 24306,
+  "metrics": {
+    "matched": {
+      "accuracy_pct": 68.68686868686869,
+      "by_action_accuracy_pct": {
+        "accept": 78.57142857142857,
+        "counter": 50.0,
+        "decline": 0.0
+      },
+      "by_action_correct": {
+        "accept": 55,
+        "counter": 13,
+        "decline": 0
+      },
+      "correct": 68,
+      "correct_counters": {
+        "median_abs_price_error_pct_ask": 4.990499049904986,
+        "n": 13
+      },
+      "gap_to_seller_actions_pp": 31.31313131313131,
+      "missed": 31,
+      "predicted_counts": {
+        "accept": 68,
+        "counter": 29,
+        "decline": 2
+      },
+      "shared_counters": {
+        "median_abs_price_error_pct_ask": 3.3301110037001265,
+        "n": 9
+      }
+    },
+    "none": {
+      "accuracy_pct": 48.484848484848484,
+      "by_action_accuracy_pct": {
+        "accept": 34.285714285714285,
+        "counter": 92.3076923076923,
+        "decline": 0.0
+      },
+      "by_action_correct": {
+        "accept": 24,
+        "counter": 24,
+        "decline": 0
+      },
+      "correct": 48,
+      "correct_counters": {
+        "median_abs_price_error_pct_ask": 4.812942832744815,
+        "n": 24
+      },
+      "gap_to_seller_actions_pp": 51.515151515151516,
+      "missed": 51,
+      "predicted_counts": {
+        "accept": 25,
+        "counter": 73,
+        "decline": 1
+      },
+      "shared_counters": {
+        "median_abs_price_error_pct_ask": 5.010501050105016,
+        "n": 9
+      }
+    },
+    "own": {
+      "accuracy_pct": 73.73737373737374,
+      "by_action_accuracy_pct": {
+        "accept": 75.71428571428571,
+        "counter": 69.23076923076923,
+        "decline": 66.66666666666667
+      },
+      "by_action_correct": {
+        "accept": 53,
+        "counter": 18,
+        "decline": 2
+      },
+      "correct": 73,
+      "correct_counters": {
+        "median_abs_price_error_pct_ask": 5.0,
+        "n": 18
+      },
+      "gap_to_seller_actions_pp": 26.262626262626263,
+      "missed": 26,
+      "predicted_counts": {
+        "accept": 62,
+        "counter": 33,
+        "decline": 4
+      },
+      "shared_counters": {
+        "median_abs_price_error_pct_ask": 5.0,
+        "n": 9
+      }
+    },
+    "seller_reference": {
+      "accuracy_pct": 100.0,
+      "by_action_accuracy_pct": {
+        "accept": 100.0,
+        "counter": 100.0,
+        "decline": 100.0
+      },
+      "by_action_correct": {
+        "accept": 70,
+        "counter": 26,
+        "decline": 3
+      },
+      "correct": 99,
+      "correct_counters": {
+        "median_abs_price_error_pct_ask": 0.0,
+        "n": 26
+      },
+      "gap_to_seller_actions_pp": 0.0,
+      "missed": 0,
+      "predicted_counts": {
+        "accept": 70,
+        "counter": 26,
+        "decline": 3
+      },
+      "shared_counters": {
+        "median_abs_price_error_pct_ask": 0.0,
+        "n": 9
+      }
+    }
+  },
+  "model": "gpt-6.2-astra",
+  "offers": 99,
+  "paired": {
+    "matched": {
+      "bootstrap_95_pp": [
+        -5.05050505050505,
+        16.161616161616163
+      ],
+      "difference_pp": 5.05050505050505,
+      "fixed": 17,
+      "spoiled": 12,
+      "unchanged_correctness": 70
+    },
+    "none": {
+      "bootstrap_95_pp": [
+        13.131313131313131,
+        37.37373737373738
+      ],
+      "difference_pp": 25.252525252525253,
+      "fixed": 35,
+      "spoiled": 10,
+      "unchanged_correctness": 54
+    }
+  },
+  "predictions_sha256": "d229b3bef34744d2d6fb8d6b029bd77f7ff1dd905ef05c4b4f3142290e583476",
+  "sellers": 99
+}

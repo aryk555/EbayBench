@@ -1,0 +1,96 @@
+{
+  "condition_counts": {
+    "matched20": 2,
+    "matched5": 52,
+    "none": 52,
+    "own20": 2,
+    "own5": 52
+  },
+  "cutoff": "2013-01-01",
+  "eligible_by_stratum": {
+    "deep": 2,
+    "standard": 57
+  },
+  "exclusion_counts": {
+    "automatic_accept": 5223,
+    "automatic_decline": 4598,
+    "counter_outside_offer_ask": 115,
+    "expired": 2942,
+    "missing_or_duplicate_opening": 15405,
+    "non_us_seller": 1425,
+    "offer_above_ask": 133,
+    "other_offer_accepted": 1281,
+    "response_outside_48h": 4,
+    "revised_or_unknown_asking_price": 19351
+  },
+  "frozen_sha256": {
+    "answer_key.jsonl": "b7d06b09629f49711d2e5e9ddeb2083b4757c2cd7c1c23ba731a0e76a05a4c83",
+    "assignments.jsonl": "c17820c171756c822c3035e33112b461c5ea52345b80a861353d9e19c3fe3f6e",
+    "history_links.jsonl": "361a6ccf360df2832ee11060a50f21f3f70b7b9f35f83abf5860a4db9fc1619b",
+    "history_records.jsonl": "7b7e415d05477448b3ed386fb3a5d2e82e91e172d964d1969e41b99adf1e3c12",
+    "requests.jsonl": "59c90678efc0c9a42241d91ca25fe1353504d85a87cbbaae32b912695d05b9b0"
+  },
+  "frozen_utc": "2026-12-05T19:10:30.934682+00:00",
+  "matching": "Separate donor seller pool, up to first 64 price-eligible donors by fixed category/seed priority. Minimize the sum of two mean absolute quantile distances: log asking price and buyer offer divided by ask. Chronological most recent k; latest 5 nested in 20.",
+  "offers": 52,
+  "previous_pilot_sellers_excluded": 170,
+  "requests": 160,
+  "rows_in_excluded_negotiations": {
+    "automatic_accept": 5223,
+    "automatic_decline": 4598,
+    "counter_outside_offer_ask": 245,
+    "expired": 2970,
+    "missing_or_duplicate_opening": 41429,
+    "non_us_seller": 1953,
+    "offer_above_ask": 150,
+    "other_offer_accepted": 1281,
+    "response_outside_48h": 4,
+    "revised_or_unknown_asking_price": 27557
+  },
+  "run_kind": "deadline",
+  "seed": 24306,
+  "selected_by_stratum": {
+    "deep": 2,
+    "standard": 50
+  },
+  "sellers": 52,
+  "source": {
+    "files": [
+      {
+        "bytes": 39329289,
+        "name": "length_lists_prefix.gz",
+        "sha256": "47e1768c3821085e1ce605c58b87e0c17adb64fe1de5158c6b776d437c6ce28a"
+      },
+      {
+        "bytes": 146693476,
+        "name": "length_threads_prefix.gz",
+        "sha256": "fdec4a5dc06e0c4f148b0c57cee699672d1ab86b75efa80d0f54526b2485b60e"
+      }
+    ],
+    "listing_limit": 800000,
+    "seller_modulus": 1,
+    "thread_limit": 4800000
+  },
+  "source_code_sha256": "1d57621072bd65aec593dbcfc37b6b6b159a646e2d6e17ed5a49128349a6c9ad",
+  "source_flow": {
+    "boundary_seller_events_excluded": 122,
+    "cross_cutoff": 6187,
+    "dev_donor_history_listings": 1754,
+    "dev_donor_target_listings": 1709,
+    "dev_history_listings": 3958,
+    "dev_target_listings": 3543,
+    "donor_history_listings": 3906,
+    "donor_target_listings": 3822,
+    "eligible_manual_negotiations": 70208,
+    "event_rows_scanned": 4800000,
+    "extra_same_listing": 8457,
+    "joined_events": 182246,
+    "joined_negotiations": 120685,
+    "listing_rows_scanned": 800000,
+    "pilot_seller_listings_excluded": 12335,
+    "test_history_listings": 12314,
+    "test_target_listings": 12223,
+    "unjoined_event_rows": 4617632
+  },
+  "split": "dev"
+}

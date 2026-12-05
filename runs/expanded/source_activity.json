@@ -1,0 +1,12 @@
+{
+  "cutoff": "2013-01-01",
+  "distinct_seller_listing_pairs_with_initial_buyer_offers": 19546308,
+  "event_rows": 47377200,
+  "opening_event_rows": 34690855,
+  "raw_sellers_with_any_event": 921370,
+  "sellers_with_at_least_20_past_and_3_future_open_offer_listings": 58165,
+  "sellers_with_at_least_5_past_and_3_future_open_offer_listings": 129729,
+  "sellers_with_initial_buyer_offer": 921370,
+  "sha256": "f6faeb797a8ed2f0c84d0e3c6e9b82f0ad2bd971df354d57c902b478e757dee9",
+  "source": "anon_bo_threads.csv.gz"
+}

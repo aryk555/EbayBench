@@ -1,0 +1,2 @@
+{"session": "m001", "raw": "{\"action\": \"accept\", \"counter_price\": null}", "observed_utc": "2026-12-05T18:49:15.065693+00:00", "model": "Qwen3.7-Plus"}
+{"session": "m003", "raw": "{ \"action\": \"accept\", \"counter_price\": null }", "observed_utc": "2026-12-05T18:50:32.909Z", "model": "Qwen3.7-Plus"}

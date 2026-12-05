@@ -1,0 +1,100 @@
+case,seller_id,listing_id,thread_id,ask,category,offer,history_n,actual,actual_counter,own_action,own_counter,own_correct,matched_action,matched_counter,matched_correct,none_action,none_counter,none_correct
+E001,5258673,83976224,4460722,195.0,Collectibles,94.99,4,decline,,decline,,True,counter,150,False,counter,175.0,False
+E002,4624767,36552602,11541254,20.0,Collectibles,12.01,10,counter,18.0,counter,17,True,counter,17.5,True,counter,16.0,True
+E003,115859,62196230,12437857,40.0,Coins & Paper Money,30.0,10,accept,,counter,37.5,False,accept,,True,counter,35,False
+E004,339293,73868682,9002634,8.99,Toys & Hobbies,5.99,3,counter,6.99,accept,,False,accept,,False,counter,7.99,True
+E005,4117968,25208533,10818659,40.0,"Sports Memorabilia, Cards & Fan Shop",30.0,3,accept,,accept,,True,accept,,True,counter,35,False
+E006,8169208,14818767,5399763,99.99,Collectibles,65.0,3,counter,79.99,counter,90,True,counter,75,True,counter,85.0,True
+E007,2700590,43497305,3083333,7.75,"Sports Memorabilia, Cards & Fan Shop",5.0,5,accept,,accept,,True,accept,,True,counter,6.5,False
+E008,9780081,72251211,5715932,75.0,Collectibles,50.0,4,counter,62.0,accept,,False,counter,60,True,counter,65,True
+E009,5814382,83508445,10537383,12.5,Collectibles,6.0,4,accept,,counter,10.0,False,accept,,True,counter,10.0,False
+E010,7254288,39320841,13406281,19.95,"Sports Memorabilia, Cards & Fan Shop",18.0,3,accept,,accept,,True,accept,,True,accept,,True
+E011,6877115,96773295,12020287,29.99,"Sports Memorabilia, Cards & Fan Shop",20.0,3,accept,,counter,25.0,False,accept,,True,counter,25,False
+E012,8928350,69296449,3525642,50.0,Collectibles,35.0,4,accept,,counter,40,False,accept,,True,counter,45,False
+E013,3916099,31118975,5610922,9.98,Entertainment Memorabilia,3.0,3,accept,,counter,5,False,counter,5.0,False,counter,7.99,False
+E014,58483,14461204,12246578,58.0,Coins & Paper Money,50.0,6,accept,,accept,,True,accept,,True,accept,,True
+E015,9379014,86141883,6025897,75.0,Stamps,62.5,3,accept,,decline,,False,accept,,True,counter,70,False
+E016,5252908,17175095,3631936,10.0,"Sports Memorabilia, Cards & Fan Shop",5.0,10,accept,,accept,,True,accept,,True,counter,8,False
+E017,4977646,55131783,2156961,32.5,Collectibles,15.0,5,counter,26.5,counter,25,True,counter,20.0,True,counter,25.0,True
+E018,762782,47137603,12575699,62.5,Coins & Paper Money,40.0,3,accept,,accept,,True,counter,60,False,counter,55.0,False
+E019,4830795,86791560,1319420,14.95,Collectibles,7.5,10,counter,10.0,accept,,False,counter,12.95,True,counter,12.95,True
+E020,10703272,34910824,4116401,32.0,Collectibles,25.0,6,accept,,accept,,True,accept,,True,counter,28,False
+E021,1771608,74391074,12843279,29.99,"Sports Memorabilia, Cards & Fan Shop",20.0,9,accept,,accept,,True,accept,,True,counter,25.0,False
+E022,1053382,86083556,3972316,6.99,"Sports Memorabilia, Cards & Fan Shop",5.49,4,accept,,accept,,True,accept,,True,accept,,True
+E023,8820288,86028547,6168916,5.0,Collectibles,3.0,10,counter,4.0,counter,4.0,True,accept,,False,counter,4.0,True
+E024,2461988,13875592,7401815,42.0,Stamps,35.0,7,accept,,accept,,True,accept,,True,accept,,True
+E025,4697953,42892993,10334778,24.99,"Sports Memorabilia, Cards & Fan Shop",18.0,5,accept,,accept,,True,accept,,True,counter,22,False
+E026,4460140,54187947,4242857,23.99,Collectibles,15.0,5,accept,,accept,,True,accept,,True,counter,20.0,False
+E027,2809562,79288655,5661396,12.99,Toys & Hobbies,5.0,4,counter,10.0,counter,11.0,True,counter,10,True,counter,10.0,True
+E028,6755890,30918929,12271385,39.99,Antiques,35.0,5,accept,,accept,,True,accept,,True,accept,,True
+E029,6465273,51851099,11168757,9.99,Collectibles,7.0,3,decline,,accept,,False,accept,,False,counter,8.5,False
+E030,2579098,53959004,148897,45.0,Books,26.0,3,accept,,accept,,True,accept,,True,counter,35,False
+E031,458246,29316034,7735659,79.0,Collectibles,60.0,4,accept,,accept,,True,accept,,True,counter,70,False
+E032,5465005,6736581,8952658,9.95,DVDs & Movies,8.0,3,accept,,accept,,True,accept,,True,accept,,True
+E033,622531,38609624,309580,125.0,Books,80.0,3,accept,,counter,95,False,counter,100,False,counter,100,False
+E034,10052613,16199713,12429502,496.0,"Sports Memorabilia, Cards & Fan Shop",350.0,4,counter,390.0,accept,,False,counter,450,True,counter,450,True
+E035,5147563,820955,11060122,24.95,Collectibles,20.0,3,accept,,accept,,True,accept,,True,accept,,True
+E036,6973429,15860686,8854876,32.95,Stamps,22.0,10,counter,26.95,counter,27.5,True,counter,28.0,True,counter,28.0,True
+E037,8804976,56648900,2312531,85.0,Collectibles,45.0,7,accept,,accept,,True,counter,65,False,counter,70,False
+E038,10729762,43286398,5902163,19.99,Collectibles,15.0,6,accept,,accept,,True,accept,,True,counter,18.0,False
+E039,7542925,83533461,1643235,75.0,Entertainment Memorabilia,50.0,3,accept,,counter,65,False,counter,70,False,counter,65,False
+E040,5979664,49202356,1085311,35.0,Business & Industrial,25.0,3,accept,,accept,,True,counter,30,False,counter,30,False
+E041,1213182,42954981,3423569,62.0,Collectibles,45.0,4,accept,,counter,49.6,False,counter,55.0,False,counter,55,False
+E042,225811,88851533,419709,25.0,Collectibles,16.0,4,counter,22.5,counter,20.0,True,accept,,False,counter,20,True
+E043,1227303,46199504,8114332,255.0,Dolls & Bears,225.0,4,accept,,accept,,True,accept,,True,accept,,True
+E044,9233634,57158468,9516029,17.99,Toys & Hobbies,10.0,3,accept,,accept,,True,counter,14.99,False,counter,15,False
+E045,3040353,29569679,6233607,48.95,Collectibles,40.0,6,accept,,accept,,True,accept,,True,counter,45.0,False
+E046,1810202,73827348,6064537,38.5,Collectibles,25.0,10,counter,35.0,counter,30,True,accept,,False,counter,32.5,True
+E047,8233756,33411305,13496103,55.0,Collectibles,25.0,10,accept,,counter,40,False,counter,48.0,False,counter,45,False
+E048,2439977,28385706,4655442,16.99,"Sports Memorabilia, Cards & Fan Shop",12.0,3,counter,14.95,counter,12.74,True,accept,,False,counter,15.0,True
+E049,6432350,9084630,13146381,14.99,Collectibles,12.0,3,accept,,accept,,True,accept,,True,accept,,True
+E050,6142517,59295239,12640524,25.0,Collectibles,15.0,4,accept,,accept,,True,accept,,True,counter,20,False
+E051,5589303,65250077,4113196,24.0,Collectibles,20.0,10,accept,,accept,,True,accept,,True,accept,,True
+E052,5565260,76230033,8465799,15.99,Collectibles,10.0,3,accept,,accept,,True,counter,13.0,False,counter,13.0,False
+E053,3451191,19467569,1902611,12.99,"Sports Memorabilia, Cards & Fan Shop",5.0,3,accept,,counter,8,False,counter,8,False,counter,10.0,False
+E054,7132290,23910112,3515632,150.0,Books,137.0,3,accept,,accept,,True,accept,,True,accept,,True
+E055,867197,54101336,5789869,75.0,"Clothing, Shoes & Accessories",50.0,5,accept,,accept,,True,accept,,True,counter,65,False
+E056,1492690,46920149,10221645,14.99,Collectibles,10.0,3,accept,,accept,,True,accept,,True,counter,12.5,False
+E057,6185381,60058868,1353476,19.99,"Sports Memorabilia, Cards & Fan Shop",8.0,3,counter,12.0,counter,15.0,True,decline,,False,counter,15.0,True
+E058,3830105,44290298,7516648,805.0,Jewelry & Watches,710.0,3,accept,,accept,,True,accept,,True,accept,,True
+E059,657678,60495098,2219597,125.0,Dolls & Bears,100.0,4,counter,112.5,accept,,False,accept,,False,accept,,False
+E060,10686982,89844127,731946,25.0,Books,20.0,10,accept,,accept,,True,accept,,True,accept,,True
+E061,1304971,63955017,6716448,60.0,"Sports Memorabilia, Cards & Fan Shop",45.0,10,accept,,accept,,True,counter,50,False,counter,50,False
+E062,4065274,719285,7104047,299.99,Collectibles,210.0,3,counter,249.99,counter,259.99,True,counter,240,True,counter,275,True
+E063,5351580,96818716,13191525,40.0,Collectibles,25.0,6,counter,32.0,counter,30,True,counter,30,True,counter,35,True
+E064,2230737,59871402,8027595,105.0,Toys & Hobbies,75.0,3,decline,,decline,,True,counter,90,False,counter,90,False
+E065,7638095,17458084,129949,50.0,Pottery & Glass,45.0,3,accept,,accept,,True,accept,,True,accept,,True
+E066,9824982,80437455,6253483,45.5,Collectibles,40.0,10,accept,,accept,,True,accept,,True,accept,,True
+E067,9334252,19853081,9595449,4.99,"Sports Memorabilia, Cards & Fan Shop",2.0,5,accept,,decline,,False,counter,3.5,False,counter,4.0,False
+E068,8166224,34446098,5835276,325.0,Collectibles,275.0,3,accept,,accept,,True,accept,,True,counter,300,False
+E069,2883510,52493051,4004651,40.95,Collectibles,35.0,3,accept,,counter,38.0,False,accept,,True,accept,,True
+E070,7440187,22469226,461235,14.13,Books,8.0,10,accept,,accept,,True,accept,,True,counter,12.0,False
+E071,8792194,29144581,11797474,12.0,"Sports Memorabilia, Cards & Fan Shop",8.05,5,accept,,accept,,True,accept,,True,counter,10,False
+E072,6518761,14364471,10561329,29.99,Art,25.0,4,accept,,accept,,True,accept,,True,accept,,True
+E073,6806778,50791937,11022351,8.99,"Sports Memorabilia, Cards & Fan Shop",7.0,7,accept,,accept,,True,accept,,True,accept,,True
+E074,8911481,66745831,5177594,875.0,"Sports Memorabilia, Cards & Fan Shop",600.0,3,counter,745.0,counter,750,True,accept,,False,counter,750,True
+E075,3193962,14823769,12185367,14.95,"Sports Memorabilia, Cards & Fan Shop",10.0,5,accept,,accept,,True,accept,,True,counter,12.5,False
+E076,1343339,15307145,6603107,20.0,Music,12.65,3,accept,,counter,16.0,False,counter,15.0,False,counter,16.0,False
+E077,139542,87757868,8799364,13.99,"Sports Memorabilia, Cards & Fan Shop",10.0,4,counter,12.0,accept,,False,accept,,False,counter,12.0,True
+E078,7672548,32499684,10788729,99.0,"Sports Memorabilia, Cards & Fan Shop",65.0,4,counter,80.0,counter,80,True,counter,80.0,True,counter,85,True
+E079,1181437,60920999,13431743,45.0,Coins & Paper Money,36.0,10,counter,40.0,accept,,False,accept,,False,counter,40,True
+E080,3906129,5513661,8420754,12.95,Collectibles,9.99,3,accept,,accept,,True,accept,,True,accept,,True
+E081,3517365,30477107,11165927,39.99,Collectibles,27.5,5,accept,,accept,,True,accept,,True,counter,35,False
+E082,1764199,22928888,1107623,42.9,Coins & Paper Money,36.0,10,accept,,accept,,True,accept,,True,counter,40,False
+E083,3671736,576466,5728893,23.97,"Clothing, Shoes & Accessories",17.5,5,accept,,accept,,True,accept,,True,counter,20,False
+E084,5947582,46242914,12056198,200.0,Collectibles,150.0,8,accept,,accept,,True,accept,,True,counter,175,False
+E085,6569289,87588807,10332179,8.0,Collectibles,2.5,10,counter,5.0,counter,6.0,True,counter,7,True,decline,,False
+E086,2046943,66568053,4223547,4.99,"Sports Memorabilia, Cards & Fan Shop",4.0,4,accept,,accept,,True,accept,,True,accept,,True
+E087,2855737,9074553,6427379,16.99,Books,13.0,10,accept,,accept,,True,accept,,True,counter,15.0,False
+E088,4448783,72268651,7197355,37.79,Dolls & Bears,20.0,3,counter,30.0,accept,,False,accept,,False,counter,30.0,True
+E089,5310569,58526391,7364917,24.95,Jewelry & Watches,20.88,3,accept,,accept,,True,accept,,True,accept,,True
+E090,10217343,1619414,11393323,14.0,Books,8.5,3,counter,11.11,counter,11.0,True,accept,,False,counter,12,True
+E091,10143592,47201734,13347993,7.95,"Sports Memorabilia, Cards & Fan Shop",5.0,3,accept,,counter,7.0,False,accept,,True,counter,6.95,False
+E092,614821,11088210,8776116,90.0,Collectibles,70.0,5,counter,80.0,counter,80,True,accept,,False,counter,80,True
+E093,6417856,97665257,6465366,15.0,Toys & Hobbies,10.0,3,accept,,accept,,True,decline,,False,counter,12.5,False
+E094,9032995,2933301,9850999,19.95,Collectibles,13.0,8,accept,,accept,,True,accept,,True,counter,17.95,False
+E095,9677408,97026553,5567521,5.0,Collectibles,3.75,8,accept,,accept,,True,accept,,True,accept,,True
+E096,3611079,24348763,8124271,9.99,Entertainment Memorabilia,7.5,4,accept,,counter,8.99,False,accept,,True,accept,,True
+E097,3300424,25584805,10367067,48.0,Collectibles,40.0,3,accept,,counter,44.0,False,accept,,True,accept,,True
+E098,2827786,16711767,12072741,133.65,Collectibles,100.0,9,counter,122.0,counter,115,True,counter,115,True,counter,120.0,True
+E099,8426598,14178243,6781813,79.99,"Clothing, Shoes & Accessories",59.0,5,accept,,accept,,True,accept,,True,counter,70,False

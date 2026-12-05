@@ -1,0 +1,51 @@
+{
+  "fixed_three_targets_at_5": {
+    "primary_sellers": 311,
+    "deep_all_three": 34,
+    "other_sellers": 277
+  },
+  "joined": 120685,
+  "eligible_manual": 70208,
+  "prior_listings": 23590,
+  "target_listings": 21010,
+  "listing_rows": 800000,
+  "offer_rows": 4800000,
+  "eligibility": {
+    "0": {
+      "sellers_at_least_one": 5398,
+      "eligible_offers": 21010,
+      "sellers_at_least_three": 1693,
+      "offers_three_per_qualified_seller": 5079
+    },
+    "3": {
+      "sellers_at_least_one": 741,
+      "eligible_offers": 7423,
+      "sellers_at_least_three": 460,
+      "offers_three_per_qualified_seller": 1380
+    },
+    "5": {
+      "sellers_at_least_one": 446,
+      "eligible_offers": 5848,
+      "sellers_at_least_three": 311,
+      "offers_three_per_qualified_seller": 933
+    },
+    "10": {
+      "sellers_at_least_one": 209,
+      "eligible_offers": 3894,
+      "sellers_at_least_three": 162,
+      "offers_three_per_qualified_seller": 486
+    },
+    "20": {
+      "sellers_at_least_one": 80,
+      "eligible_offers": 2374,
+      "sellers_at_least_three": 69,
+      "offers_three_per_qualified_seller": 207
+    },
+    "50": {
+      "sellers_at_least_one": 17,
+      "eligible_offers": 783,
+      "sellers_at_least_three": 16,
+      "offers_three_per_qualified_seller": 48
+    }
+  }
+}

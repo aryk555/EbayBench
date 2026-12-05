@@ -1,0 +1,11 @@
+{
+  "model": "Qwen3.7-Plus",
+  "interface": "Qwen guest web chat",
+  "decoding": "UI defaults; temperature and reasoning budget are not exposed",
+  "completed": 2,
+  "attempts": 3,
+  "unscored": true,
+  "pending": "A provider verification slider appeared on the third request.",
+  "order": "Opaque model_comparison schedule grouped by target in first-appearance order. No target action used in ordering. Each prompt sent in a fresh chat.",
+  "predictions_logged_before_new_grading": true
+}

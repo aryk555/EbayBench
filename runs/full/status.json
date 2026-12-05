@@ -1,0 +1,16 @@
+{
+  "phase": "preparing_full_data",
+  "primary_history_examples": 5,
+  "primary_sellers_planned": 2000,
+  "offers_per_seller": 3,
+  "long_history_examples": 20,
+  "long_history_sellers_planned": 500,
+  "unique_test_offers_planned": 6000,
+  "models_planned": 6,
+  "requests_per_model_planned": 21000,
+  "scored_predictions_planned": 126000,
+  "full_frame_frozen": false,
+  "full_run_submitted": 0,
+  "full_run_valid_predictions": 0,
+  "post_run_analysis": "pending"
+}
