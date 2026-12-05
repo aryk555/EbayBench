@@ -1,0 +1,17 @@
+{
+  "effective_utc": "2026-12-05T20:49:52Z",
+  "cohort": "Original five-example, 345-offer trial",
+  "reason": "Increase simultaneous independent model calls by releasing one coordination slot.",
+  "previous_concurrent_respondents": 4,
+  "target_concurrent_respondents": 5,
+  "gpt-6.2-astra": {"coordinator": "p001", "respondent_template": "bNNNN"},
+  "gpt-5.6-luna": {
+    "last_sealed_by_original_coordinator": "b0582",
+    "original_coordinator": "p002",
+    "first_scheduled_under_new_coordinator": "b0583",
+    "new_coordinator": "p001",
+    "new_respondent_template": "lNNNN",
+    "frozen_card_and_receipt_template": "bNNNN"
+  },
+  "settings": "Each card still receives one fresh respondent with fork_turns=none, its original model identifier, low reasoning effort and its frozen prompt. This change affects dispatch only."
+}
