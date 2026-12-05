@@ -202,6 +202,24 @@ The SHA256SUMS file covers every other packaged file. Run `shasum -a 256 -c SHA2
 
 The archived pilot reports are under `pilots/`. The frozen frames, blinded assignments, chronological histories, private joins for auditing and answer keys are under `runs/`. The hosted source settings, exact selected raw envelopes and proof hashes are under `runs/hosted/` and each report's `locked_predictions/` and `source_proof.json`. Codex isolated session settings appear on each raw prediction. Score a new cohort only after all its registered predictions are present.
 """
+        verified_claude=[]
+        for cohort in ("stage20","deadline"):
+            audit_file=stage/"runs/claude/results"/cohort/"audit.json"
+            if audit_file.is_file():
+                audit=json.loads(audit_file.read_text())
+                for name,expected in audit["outputs"].items():
+                    insist(digest(audit_file.parent/name)==expected,"Claude output differs: "+name)
+                verified_claude.append(cohort)
+        start += "\n## Additional independently replayed comparisons\n\n"
+        for panel in sorted((stage/"runs/original-five").rglob("results.json")):
+            rel=panel.parent.relative_to(stage)
+            d=json.loads(panel.read_text())
+            start+=f"- [{len(d['models'])} models on {d['offers']} identical offers]({rel}/report.pdf)\n"
+        for cohort in verified_claude:
+            start+=f"- Reproduce Claude's action and counter-price grades with `python benchmark/replay_claude_release.py {cohort}`.\n"
+        curves=stage/"runs/format-repair/history-length/summary/67-sellers/report.pdf"
+        if curves.is_file():
+            start+=f"- [The 201-offer history-length study]({curves.relative_to(stage)}). Reproduce with `python benchmark/history_curve.py score --provider deepseek`, substituting qwen or kimi as needed.\n"
         (stage/'START_HERE.md').write_text(start)
         files=sorted(p for p in stage.rglob('*') if p.is_file())
         for f in files:scan(f)
