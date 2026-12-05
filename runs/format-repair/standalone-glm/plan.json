@@ -1,0 +1,73 @@
+{
+  "cohort_offers": [
+    60,
+    345,
+    2934
+  ],
+  "cohort_plans": {
+    "deadline": "b50cabbf769af73d1acdb92ac4c8d2c3b0fb740d21fccb0465fb024b923dba4e",
+    "expanded": "3ccf364780adba1bdd2a92d24adf9b9b77d5fc4145452c64f1f8583e598cce0d",
+    "stage20": "8b39f48cc684a861d295e2d7aa782f65129950877228e1969f2fb5c5fdaa7a3c"
+  },
+  "cohort_requests": [
+    180,
+    1035,
+    9204
+  ],
+  "development": {
+    "requests": 90,
+    "required_per_arm": 29,
+    "required_valid": 89,
+    "roster_sha256": "0f181993b46f8c1ccbd964d1445b9ace687175871ee6a8b1797faaa3c9f54313",
+    "rule": "First replay the prior schema/16384 GLM calls. Only on failure, make fresh schema-direct/32768 calls on the identical 90 requests. Both direct thinking flags are false. No target labels inform selection. Stop if neither passes.",
+    "selection_order": [
+      "reasoning16384",
+      "direct32768"
+    ],
+    "settings": {
+      "direct32768": [
+        "schema-direct",
+        32768
+      ],
+      "reasoning16384": [
+        "schema",
+        16384
+      ]
+    },
+    "temperature": 0
+  },
+  "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+  "evaluation": "Separate GLM deployment study, scored within configuration.",
+  "history_length_plan_sha256": "c671d36e999f155dbcf623ebe84788947d26034a3fc7a4201d349752b958f35d",
+  "length_addendum": {
+    "checkpoints": [
+      [
+        10,
+        30,
+        240
+      ],
+      [
+        67,
+        201,
+        1608
+      ]
+    ],
+    "contrasts": "Reuse the registered seller-clustered score for the same offers and nested histories. Compare GLM only within its independently selected setting.",
+    "fresh_calls": true,
+    "histories": [
+      "own",
+      "matched"
+    ],
+    "lengths": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "model": "zai-org/GLM-5.3-Flash"
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "progression": "Score 60 offers and the 30-offer length checkpoint before extending either to the larger rosters.",
+  "provider": "glm",
+  "version": 1
+}
