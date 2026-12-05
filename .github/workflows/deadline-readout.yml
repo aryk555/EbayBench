@@ -31,7 +31,9 @@ jobs:
             if test -f runs/deadline/timed750/plan.json && test -f runs/format-repair/results/direct/modal_only_deadline_results/source_proof.json; then
               "$py" benchmark/timed_checkpoint.py grade
             fi
-            git add runs/original-five runs/deadline/timed750
+            if test -f benchmark/timed_comparison.py; then "$py" benchmark/timed_comparison.py; fi
+            if test -f benchmark/competition_status.py; then "$py" benchmark/competition_status.py; fi
+            git add RUN_STATUS.md runs/original-five runs/deadline/timed750
             if ! git diff --cached --quiet; then
               git commit -m "Publish independently replayed original-five reports and sealed checkpoint responses"
               if ! git push origin HEAD:main; then sleep 3; continue; fi
