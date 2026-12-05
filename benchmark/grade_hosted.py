@@ -69,7 +69,7 @@ def counts_only(files, assignments, selected):
     return counts
 
 
-def verify_source(model, path, batches):
+def verify_source(model, path, batches, cap):
     provider = PROVIDERS[model]
     if provider in ('astra', 'luna'):
         return {'interface': 'Codex isolated respondent', 'reasoning_effort': 'low'}
@@ -84,7 +84,7 @@ def verify_source(model, path, batches):
         analysis.require(endpoint == hosted.DEEPSEEK[1], 'Unregistered DeepSeek endpoint.')
     analysis.require(folder.name in batches, 'Unregistered inference shard.')
     batch = batches[folder.name]
-    analysis.require(hosted.recorded(folder, batch, model, endpoint) == len(batch),
+    analysis.require(hosted.recorded(folder, batch, model, endpoint, cap) == len(batch),
                      f'Incomplete or relocated shard {folder.name}.')
     return {'interface': 'Modal chat completions', 'endpoint': endpoint,
             'settings_sha256': analysis.digest(settings_file)}
@@ -107,11 +107,13 @@ def check_http_receipt(rec, settings, prompt):
                      'Projected reply, validity or model ID disagrees with the original provider envelope.')
 
 
-def seal(root, study, planfile, stage, files, selected, output):
+def seal(root, study, plan, stage, files, selected, output, cap=1024):
     """Snapshot only the selected raw replies and verify the recorded inference provenance."""
-    plan = json.loads(planfile.read_text())
     family, _, batch_list = hosted.get_lanes(stage)
     batches = dict(batch_list)
+    if cap==4096:
+        analysis.require(stage=='stage20','Unexpected sensitivity cohort.')
+        batches={f'test-{i}':batch for i,(_,batch) in enumerate(batch_list)}
     sessions = {}
     if family == 'deadline':
         sessions = analysis.index(study / 'isolated_schedule.jsonl', 'request')
@@ -127,7 +129,7 @@ def seal(root, study, planfile, stage, files, selected, output):
         seen = set()
         with target.open('xb') as dest:
             for path in files[model]:
-                proof = verify_source(model, path, batches)
+                proof = verify_source(model, path, batches, cap)
                 if 'endpoint' in proof:
                     endpoints.add(proof['endpoint'])
                     settings=json.loads((path.parent/'settings.json').read_text())
@@ -171,11 +173,16 @@ def seal(root, study, planfile, stage, files, selected, output):
     return sources_manifest, specs
 
 
-def grade(stage, check=False, root=ROOT):
+def grade(stage, check=False, root=ROOT, provider=None):
     family, planname, resultname = STAGES[stage]
     study = root / 'runs' / family
     planfile, final = study / planname, study / resultname
     plan = json.loads(planfile.read_text())
+    if provider:
+        ids=[m for m in plan['models'] if PROVIDERS[m]==provider]
+        analysis.require(len(ids)==1 and provider in ('deepseek','qwen'),'Unsupported projected model.')
+        plan=dict(plan,models=ids,primary_model=ids[0])
+        final=study/(provider+'_'+stage+'_results')
     assignments, expected = selected_ids(study, plan)
     files = {model: sources(root, family, model, stage) for model in plan['models']}
     totals = counts_only(files, assignments, expected)
@@ -193,7 +200,7 @@ def grade(stage, check=False, root=ROOT):
         # A later invocation replays the source receipts, including native HTTP
         # envelope extraction, before confirming an existing publication.
         with TemporaryDirectory() as folder:
-            source_proof,_=seal(root,study,planfile,stage,files,expected,Path(folder))
+            source_proof,_=seal(root,study,plan,stage,files,expected,Path(folder))
         analysis.require(source_proof==proof['models'],'Published source snapshots or model settings changed.')
         status.update(state='already_published', output=str(final.relative_to(root)))
         print(packed(status))
@@ -203,9 +210,15 @@ def grade(stage, check=False, root=ROOT):
     from hosted_diagnostics import produce, appendix, landing_page
     with TemporaryDirectory(dir=study) as folder:
         temp = Path(folder)
-        proof, logs = seal(root, study, planfile, stage, files, expected, temp)
+        proof, logs = seal(root, study, plan, stage, files, expected, temp)
         scored = temp / 'scored'
-        analysis.score(SimpleNamespace(frame=study/'frame', plan=planfile, log=logs, output_dir=scored))
+        score_plan=planfile
+        if provider:
+            score_plan=temp/'scoring_plan.json'
+            analysis.write_json(score_plan,plan)
+        analysis.score(SimpleNamespace(frame=study/'frame', plan=score_plan, log=logs, output_dir=scored))
+        if provider:
+            score_plan.rename(scored/'scoring_plan.json')
         (temp / 'locked_predictions').rename(scored / 'locked_predictions')
         files={model: scored / 'locked_predictions' / (PROVIDERS[model]+'.jsonl') for model in plan['models']}
         diagnostics=produce(scored, json.loads((scored/'results.json').read_text()), files)
@@ -225,10 +238,11 @@ def grade(stage, check=False, root=ROOT):
 if __name__ == '__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('stage', choices=[*STAGES, 'all'])
+    ap.add_argument('--provider',choices=('deepseek','qwen'),help='Grade one open model on the identical frozen cohort.')
     ap.add_argument('--check',action='store_true', help='Only count receipt IDs and verify prompt hashes. Never grade.')
     ap.add_argument('--require-complete',action='store_true',help='Exit 3 if any requested cohort is outstanding.')
     args=ap.parse_args()
     stages=list(STAGES) if args.stage=='all' else [args.stage]
-    outcomes=[grade(stage,args.check) for stage in stages]
+    outcomes=[grade(stage,args.check,provider=args.provider) for stage in stages]
     if args.require_complete and not all(outcomes):
         raise SystemExit(3)
