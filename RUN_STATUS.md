@@ -1,4 +1,4 @@
-# EbayBench progress · December 05, 04:52 PM Eastern
+# EbayBench progress · December 05, 04:53 PM Eastern
 
 Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
