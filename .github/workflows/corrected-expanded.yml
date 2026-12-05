@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: [deepseek, qwen, kimi, glm]
+        model: [glm]
     concurrency:
       group: ebaybench-corrected-expanded-${{ matrix.model }}
       cancel-in-progress: false
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with: {ref: main, fetch-depth: 0}
-      - name: Run only the development-qualified common setting
+      - name: Run the fourth model after common reasoning-format qualification
         env:
           MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
           MODEL: ${{ matrix.model }}
