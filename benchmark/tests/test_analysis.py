@@ -141,6 +141,14 @@ class AnalysisChecks(unittest.TestCase):
             with patch.object(a, "digest", side_effect=check_access):
                 with self.assertRaisesRegex(ValueError, "1 missing"):
                     a.load_observed(plan, frame, {model: [pred_path]})
+            invalid = dict(predictions[0], raw="Unable to decide.", kind="invalid",
+                           session="b0042", interface="Codex isolated respondent")
+            write_lines(pred_path, [invalid, *predictions[1:]])
+            parsed = a.load_observed(plan, frame, {model: [pred_path]})[1][model]
+            self.assertEqual(parsed[invalid["request"]]["action"], "invalid")
+            write_lines(pred_path, [dict(invalid, raw=""), *predictions[1:]])
+            with self.assertRaisesRegex(ValueError, "without a returned terminal"):
+                a.load_observed(plan, frame, {model: [pred_path]})
             write_lines(pred_path, predictions)
             a.score(
                 SimpleNamespace(
