@@ -24,13 +24,20 @@ Run from the checkout root using Python 3.10+.
 # Registered full trial, using the two complete archives.
 python3 benchmark/frame.py --kind full \
   --listings raw/anon_bo_lists.csv.gz --threads raw/anon_bo_threads.csv.gz \
-  --cache cache/full.sqlite --output runs/full
+  --cache cache/full.sqlite --output runs/full \
+  --exclude-previous-frame runs/deadline/frame
 
 # The independent deadline contingency, using the original archive prefixes.
 python3 benchmark/frame.py --kind deadline \
   --listings raw/length_lists_prefix.gz --threads raw/length_threads_prefix.gz \
   --listings-limit 800000 --threads-limit 4800000 \
   --cache cache/deadline.sqlite --output runs/deadline
+
+# Expanded listing-prefix frame using every event in the official threads file.
+python3 benchmark/frame.py --kind expanded \
+  --listings raw/length_lists_prefix.gz --threads raw/anon_bo_threads.csv.gz \
+  --listings-limit 800000 --cache cache/all-events-800k-listings.sqlite \
+  --output runs/expanded --exclude-previous-frame runs/deadline/frame
 ```
 
 The cache is fingerprinted against both source files and selected scope. Fresh production data go into their own output directory. A successful freeze writes the data files and checksums before atomically exposing that directory. Existing frames are checked on resumption. Full mode refuses a quota shortfall and cannot operate on the small pilot prefixes.
@@ -44,3 +51,5 @@ The cache is fingerprinted against both source files and selected scope. Fresh p
 - `manifest.json` records the source, frozen checksums, split sizes and flow. The historical labels are eligible for model input; each target’s answer is reserved for scoring.
 
 The 800,000-listing, 4.8-million-event freeze selected 115 new test sellers, each with three separate targets, giving 1,035 requests per model. It had zero eligible deep sellers after the prior-pilot and separate-donor exclusions. Its disjoint dev set contains 160 requests for 52 sellers. Direct checks against the original CSV rows revalidated 1,741 source negotiations, 2,246 event rows, all 345 test answers and all 1,035 model prompt hashes. This is a bounded contingency frame. The earlier, less restrictive census and the 2,000-seller full design are separately documented.
+
+The expanded prefix frame joins all 47,377,200 event rows against the same 800,000 listings. Excluding the bounded run’s 115 test sellers yielded 978 new sellers and 2,934 held-out offers. Of these, 67 sellers contributed 201 offers eligible for the 20-example comparison. The total is 9,204 requests per model. The three five-example/no-history arms each cover 2,934 offers. The two additional 20-example arms each cover 201. The 596 matched sellers supported up to 33 targets each. These counts describe the available sample before model execution. To keep a later confirmatory test independent of any scored expanded frame, repeat `--exclude-previous-frame` with that frozen frame’s directory.

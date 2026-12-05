@@ -232,11 +232,12 @@ class Donors:
         return best[1:]
 
 
-def select_people(db,role,donors):
+def select_people(db,role,donors,excluded):
     required=3 if role=='test' else 1
     groups=defaultdict(list)
     q="select seller,item,thread,category,ask,split from obs where role=? order by seller"
     for s,rows in groupby(db.execute(q,(role,)),key=lambda r:r[0]):
+        if s in excluded:continue
         history=defaultdict(list);targets=[]
         for _,item,thread,c,a,split in rows:
             if split=='history':history[c].append(a)
@@ -260,7 +261,7 @@ def features(r):
     return {k:r[k] for k in ('category','ask','offer')}
 
 
-def freeze(db,directory,role,groups,donors,ingest,args):
+def freeze(db,directory,role,groups,donors,ingest,args,exclusion):
     if directory.exists():raise FileExistsError(f"Frozen directory already exists: {directory}")
     directory.parent.mkdir(parents=True,exist_ok=True)
     caps={'standard':args.standard,'deep':args.deep} if role=='test' else {'standard':args.dev,'deep':args.dev}
@@ -306,6 +307,8 @@ def freeze(db,directory,role,groups,donors,ingest,args):
                   seed=SEED,cutoff=CUTOFF,source_code_sha256=hashfile(Path(__file__)),frozen_sha256={n:hashfile(temp/n) for n in files},
                   matching="Separate donor seller pool, up to first 64 price-eligible donors by fixed category/seed priority. Minimize the sum of two mean absolute quantile distances: log asking price and buyer offer divided by ask. Chronological most recent k; latest 5 nested in 20.",
                   frozen_utc=datetime.now(timezone.utc).isoformat())
+    if exclusion:
+        manifest['additional_prior_test_seller_exclusions']=exclusion
     (temp/'manifest.json').write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n')
     temp.rename(directory)
     progress(f"FROZEN {directory}: {len(people)} sellers, {len(keys)} target offers, {len(requests)} conditions, strata {manifest['selected_by_stratum']}")
@@ -318,13 +321,30 @@ def main():
     parser.add_argument('--cache',required=True);parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--listings-limit',type=int);parser.add_argument('--threads-limit',type=int)
     parser.add_argument('--seller-modulus',type=int,default=1)
-    parser.add_argument('--kind',choices=('full','deadline'),required=True)
+    parser.add_argument('--kind',choices=('full','deadline','expanded'),required=True)
+    parser.add_argument('--exclude-previous-frame',type=Path,action='append',default=[],
+                        help='Frozen prior test frame directory; exclude its test sellers. Repeat for additional prior frames.')
     parser.add_argument('--standard',type=int,default=1500);parser.add_argument('--deep',type=int,default=500)
     parser.add_argument('--dev',type=int,default=50,help='Maximum development sellers per stratum; one target per seller')
     args=parser.parse_args()
     if args.seller_modulus<1 or args.standard<1 or args.deep<0 or args.dev<1:parser.error('Invalid counts')
     if args.kind=='full' and (args.listings_limit or args.threads_limit or args.standard!=1500 or args.deep!=500):
         parser.error('The registered full run uses complete source archives and a 1,500/500 sample.')
+    if args.kind in ('expanded','full') and not args.exclude_previous_frame:
+        parser.error('Expanded and full confirmatory runs must exclude previous deadline test sellers.')
+    excluded=set()
+    exclusion=[]
+    for previous in args.exclude_previous_frame:
+        manifest=json.loads((previous/'manifest.json').read_text())
+        key=previous/'answer_key.jsonl'
+        digest=hashfile(key)
+        if manifest['split']!='test' or digest!=manifest['frozen_sha256'][key.name]:
+            raise ValueError(f'Previous test frame failed integrity verification: {previous}')
+        people={r['seller'] for r in json_rows(key)}
+        if any(seller_role(s)!='test' for s in people):
+            raise ValueError('Previous frame has conflicting seller roles; this program uses fixed split assignments.')
+        excluded.update(people)
+        exclusion.append(dict(kind=manifest['run_kind'],answer_key_sha256=digest,sellers=len(people)))
     ingest=index_source(args)
     if args.kind=='full' and ingest['flow']['listing_rows_scanned'] < 88000000:
         raise ValueError("Listings input is shorter than the documented release. Use --kind deadline for a prefix.")
@@ -334,13 +354,13 @@ def main():
             destination=args.output/folder
             if destination.exists():
                 m=json.loads((destination/'manifest.json').read_text())
-                if m['source']!=ingest['source'] or m['run_kind']!=args.kind or m['source_code_sha256']!=hashfile(Path(__file__)):
+                if m['source']!=ingest['source'] or m['run_kind']!=args.kind or m['source_code_sha256']!=hashfile(Path(__file__)) or m.get('additional_prior_test_seller_exclusions',[])!=exclusion:
                     raise ValueError(f"Refusing to mix with another freeze at {destination}")
                 for n,h in m['frozen_sha256'].items():
                     assert hashfile(destination/n)==h
                 continue
             donors=Donors(db,dr)
-            groups=select_people(db,role,donors)
-            freeze(db,destination,role,groups,donors,ingest,args)
+            groups=select_people(db,role,donors,excluded)
+            freeze(db,destination,role,groups,donors,ingest,args,exclusion)
 
 if __name__=='__main__':main()
