@@ -87,24 +87,25 @@ def run(provider, jobs, batches, start, stop):
             raise ValueError("Missing response archive.")
 
 
-def score(provider, batches, deep):
+def score(provider, batches, deep, *, base=BASE, profile=None, config=None):
     import numpy as np
     from analysis import SellerBootstrap
     from grade_hosted import check_http_receipt
-    profile = qualified(provider)
+    profile = profile or qualified(provider)
     model, endpoint = hosted.model_info(provider)
-    cap = format_lane.OPTIONS[profile][1]
-    mode = format_lane.OPTIONS[profile][0]
+    mode, cap = config or format_lane.OPTIONS[profile]
     locked = []
     for i, batch in enumerate(batches if deep else batches[:2]):
-        folder = BASE / "predictions" / profile / provider / f"batch-{i:02d}"
+        folder = base / "predictions" / profile / provider / f"batch-{i:02d}"
         cards = [c for c, _ in batch]
         if hosted.recorded(folder, cards, model, endpoint, cap, mode) != len(cards):
-            return
+            return False
         config = json.loads((folder / "settings.json").read_text())
         envelopes = {r["request"]: r for r in hosted.rows(folder / "predictions.jsonl")}
         for card, assignment in batch:
             raw = envelopes[card["request"]]
+            if not isinstance(raw.get('http'), int) or not 200 <= raw['http'] < 300 or raw.get('returned_model') not in (None, model, model.rsplit('/', 1)[-1]):
+                raise ValueError('Invalid HTTP status or model identity in history study.')
             check_http_receipt(raw, config, prompt(card))
             action = validate(raw["raw"])["action"] if raw["kind"] == "valid" else "invalid"
             locked.append((assignment, action))
@@ -135,10 +136,10 @@ def score(provider, batches, deep):
                         own_change_vs_five=sampler.estimate(hits["own"]-base_own,mask,3),
                         gain_change_vs_five=sampler.estimate(gain-base_gain,mask,3))
     sellers=len({k["seller"] for k in keys})
-    out=BASE/"results"/profile/provider/f"{sellers}-sellers"
+    out=base/"results"/profile/provider/f"{sellers}-sellers"
     hosted.save(out/"results.json",dict(model=model,profile=profile,offers=len(keys),sellers=sellers,
         predictions=len(locked),actual=dict(Counter(k["action"] for k in keys)),lengths=metrics,
-        raw_receipts_sha256=[hosted.digest(BASE/"predictions"/profile/provider/f"batch-{i:02d}"/"predictions.jsonl") for i in range(len(batches) if deep else 2)]))
+        raw_receipts_sha256=[hosted.digest(base/"predictions"/profile/provider/f"batch-{i:02d}"/"predictions.jsonl") for i in range(len(batches) if deep else 2)]))
     table=["# How much does longer seller history help?", "", f"{model} | {len(keys)} offers from {sellers} sellers | {profile} serving configuration.",
            "", "| Examples | Correct, own | Correct, matched | Own advantage (pp) | Change in advantage vs 5 (95% seller interval, pp) |",
            "|---:|---:|---:|---:|---:|"]
@@ -146,6 +147,7 @@ def score(provider, batches, deep):
         d=r["gain_change_vs_five"]; lo,hi=d["bootstrap_95_pp"]
         table.append(f'| {n} | {r["own"]["correct"]}/{len(keys)} | {r["matched"]["correct"]}/{len(keys)} | {r["seller_gain"]["difference_pp"]:+.1f} | {d["difference_pp"]:+.1f} ({lo:+.1f} to {hi:+.1f}) |')
     (out/"README.md").write_text("\n".join(table)+"\n")
+    return True
 
 
 def main():
