@@ -1,0 +1,39 @@
+{
+  "development": [
+    {
+      "length_stops": 2,
+      "output_tokens": 68393,
+      "passed": false,
+      "profile": "reasoning16384",
+      "receipts": "runs/format-repair/dev/reasoning/glm",
+      "receipts_sha256": "7005c0149f73380a6937bec598e3dd27a34c459c70bdf4694e185fdf662e0b8f",
+      "received": 90,
+      "server_returned_reasoning": 90,
+      "settings_sha256": "67fe5a761c4c38c0e09d57530c13baef8005c4c3463a0cf9639c0162ef5277c3",
+      "valid_per_arm": {
+        "matched5": 30,
+        "none": 29,
+        "own5": 29
+      }
+    },
+    {
+      "length_stops": 1,
+      "output_tokens": 65704,
+      "passed": true,
+      "profile": "direct32768",
+      "receipts": "runs/format-repair/standalone-glm/dev/direct32768/glm",
+      "receipts_sha256": "f864559ba5fe488a315992ae69ea18ca811a0b97ed01d21eb59c9964325cacf9",
+      "received": 90,
+      "server_returned_reasoning": 90,
+      "settings_sha256": "3e09c8df483b5e43af18491a447769f4256aa4fb8d70770f87a44ad5cd00836a",
+      "valid_per_arm": {
+        "matched5": 30,
+        "none": 29,
+        "own5": 30
+      }
+    }
+  ],
+  "model": "zai-org/GLM-5.3-Flash",
+  "plan_sha256": "76d459b5c90d520bc2951b6a93b4ce5ee7bdf9ce5f29c8833446d71541069b4a",
+  "profile": "direct32768"
+}
