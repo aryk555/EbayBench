@@ -1,0 +1,20 @@
+{
+  "archives": {},
+  "error": "Official archive transfer failed for anon_bo_lists.csv.gz at byte 0: HTTP Error 403: Forbidden",
+  "github_run_attempt": "1",
+  "github_run_id": "47560222179",
+  "github_sha": "07299060b9939e759b1b3f990248636ec1feae9b",
+  "phase": "failed",
+  "plan": {
+    "deep": 500,
+    "previous_test_sellers": {
+      "deadline": 115,
+      "expanded": 978
+    },
+    "retained_prior_pilot_exclusions": true,
+    "seller_sampling": "fixed 1 in 10, seed 24306",
+    "source": "https://back.nber.org/appendix/w24306/bargaining/",
+    "standard": 1500
+  },
+  "utc": "2026-12-05T19:46:02.802728+00:00"
+}
