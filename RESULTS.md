@@ -4,7 +4,7 @@ Each submitted decision is compared with the historical seller's actual manual r
 
 [Design and data counts](docs/available-run.md) · [Response format study](docs/output-repair.md) · [Downloadable releases](https://github.com/aryk555/EbayBench/releases)
 
-**[6 models on the same 345 offers](runs/original-five/checkpoints/deadline-6-models/README.md)** · [Two-page report](runs/original-five/checkpoints/deadline-6-models/report.pdf) · [Graph](runs/original-five/checkpoints/deadline-6-models/accuracy.png)
+**[7 models on the same 345 offers](runs/original-five/deadline/README.md)** · [Two-page report](runs/original-five/deadline/report.pdf) · [Graph](runs/original-five/deadline/accuracy.png)
 
 **[7 models on the same 60 offers](runs/original-five/stage20/README.md)** · [Two-page report](runs/original-five/stage20/report.pdf) · [Graph](runs/original-five/stage20/accuracy.png)
 
@@ -42,6 +42,7 @@ The Modal endpoints shared a 1,024-token generation budget. Invalid final replie
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
+| 2,934 | [Qwen 3.8](runs/expanded/qwen_expanded_results/README.md) | 1567 / 1373 / 218 | 1852 / 1818 / 1099 | +6.6 pp (+4.2 to +9.1) |
 | 2,934 | [Kimi K3.1 Pro](runs/expanded/kimi_expanded_results/README.md) | 1710 / 1472 / 609 | 2115 / 2083 / 1951 | +8.1 pp (+5.8 to +10.5) |
 | 345 | [Astra](runs/deadline/six_deadline_results/README.md) | 265 / 211 / 131 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.6) |
 | 345 | [Luna](runs/deadline/six_deadline_results/README.md) | 265 / 209 / 85 | 345 / 345 / 345 | +16.2 pp (+9.3 to +23.2) |
@@ -64,6 +65,7 @@ Selected setting: direct32768. [Development replay](runs/format-repair/standalon
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
+| 345 | [GLM 5.3 Flash](runs/format-repair/standalone-glm/results/direct32768/glm_deadline_results/README.md) | 257 / 197 / 83 | 342 / 340 / 335 | +17.4 pp (+10.7 to +24.1) |
 | 60 | [GLM 5.3 Flash](runs/format-repair/standalone-glm/results/direct32768/glm_stage20_results/README.md) | 46 / 35 / 12 | 58 / 59 / 58 | +18.3 pp (-1.7 to +38.3) |
 
 [GLM history length, 30 offers from 10 sellers](runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/README.md)

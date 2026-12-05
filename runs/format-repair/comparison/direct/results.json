@@ -461,6 +461,83 @@
       "corrected": "format-repair/results/direct/kimi_deadline_results/source_proof.json"
     }
   },
+  "expanded/qwen": {
+    "model": "Qwen/Qwen3.8-2.4T-A95B",
+    "sellers": 978,
+    "arms": {
+      "own5": {
+        "offers": 2934,
+        "original_correct": 1567,
+        "corrected_correct": 2155,
+        "original_valid": 1852,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 591,
+        "original_correct_now_invalid": 0,
+        "common_valid": 1852,
+        "delta": {
+          "difference_pp": 20.040899795501023,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            18.26857532379005,
+            21.813224267211996
+          ]
+        }
+      },
+      "matched5": {
+        "offers": 2934,
+        "original_correct": 1373,
+        "corrected_correct": 1825,
+        "original_valid": 1818,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 466,
+        "original_correct_now_invalid": 0,
+        "common_valid": 1818,
+        "delta": {
+          "difference_pp": 15.405589638718473,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            13.837764144512612,
+            16.973415132924334
+          ]
+        }
+      },
+      "none": {
+        "offers": 2934,
+        "original_correct": 218,
+        "corrected_correct": 647,
+        "original_valid": 1099,
+        "corrected_valid": 2934,
+        "original_invalid_now_correct": 434,
+        "original_correct_now_invalid": 0,
+        "common_valid": 1099,
+        "delta": {
+          "difference_pp": 14.621676891615541,
+          "offers": 2934,
+          "sellers": 978,
+          "bootstrap_95_pp": [
+            13.190184049079754,
+            16.087252897068847
+          ]
+        }
+      }
+    },
+    "change_in_seller_specific_gain": {
+      "difference_pp": 4.635310156782549,
+      "offers": 2934,
+      "sellers": 978,
+      "bootstrap_95_pp": [
+        2.4539877300613497,
+        6.850715746421268
+      ]
+    },
+    "profile": "direct",
+    "source_proofs": {
+      "original": "expanded/qwen_expanded_results/source_proof.json",
+      "corrected": "format-repair/results/direct/qwen_expanded_results/source_proof.json"
+    }
+  },
   "expanded/kimi": {
     "model": "moonshotai/Kimi-K3.1-Pro",
     "sellers": 978,
