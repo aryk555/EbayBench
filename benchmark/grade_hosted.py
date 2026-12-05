@@ -30,6 +30,11 @@ EXTENDED_PANELS = {
     'deadline': ('six_deadline_plan.json', 'six_deadline_results'),
     'expanded': ('four_open_expanded_plan.json', 'four_open_expanded_results'),
 }
+DIRECT_PANELS = {
+    'stage20': ('direct_five_stage20_plan.json','five_direct_stage20_results'),
+    'deadline': ('direct_five_deadline_plan.json','five_direct_deadline_results'),
+    'expanded': ('direct_three_expanded_plan.json','three_direct_expanded_results'),
+}
 
 
 def sources(root, family, model, stage, repair_profile=None):
@@ -182,13 +187,20 @@ def seal(root, study, plan, stage, files, selected, output, cap=1024, output_mod
     return sources_manifest, specs
 
 
-def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=False):
+def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=False, direct=False, modal_only=False):
     family, planname, resultname = STAGES[stage]
     if extended or repair:
         planname, resultname = EXTENDED_PANELS[stage]
+    if direct:
+        repair=True
+        planname,resultname=DIRECT_PANELS[stage]
     study = root / 'runs' / family
     planfile, final = study / planname, study / resultname
     plan = json.loads(planfile.read_text())
+    if modal_only:
+        ids=[m for m in plan['models'] if PROVIDERS[m] not in ('astra','luna')]
+        plan=dict(plan,models=ids,primary_model=ids[0])
+        final=study/('modal_only_'+stage+'_results')
     if provider:
         ids=[m for m in plan['models'] if PROVIDERS[m]==provider]
         analysis.require(len(ids)==1 and provider in ('deepseek','qwen',*hosted.EXTRA_MODELS),
@@ -198,7 +210,7 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=F
     repair_profile, mode, cap = None, None, 1024
     if repair:
         import format_lane
-        repair_profile = format_lane.selected()
+        repair_profile = format_lane.selected('direct3' if direct else 'all')
         if not repair_profile:
             print(packed(dict(cohort=stage, state='awaiting_common_format_qualification')))
             return False
@@ -236,11 +248,11 @@ def grade(stage, check=False, root=ROOT, provider=None, extended=False, repair=F
         proof, logs = seal(root, study, plan, stage, files, expected, temp, cap, mode)
         scored = temp / 'scored'
         score_plan=planfile
-        if provider:
+        if provider or modal_only:
             score_plan=temp/'scoring_plan.json'
             analysis.write_json(score_plan,plan)
         analysis.score(SimpleNamespace(frame=study/'frame', plan=score_plan, log=logs, output_dir=scored))
-        if provider:
+        if provider or modal_only:
             score_plan.rename(scored/'scoring_plan.json')
         (temp / 'locked_predictions').rename(scored / 'locked_predictions')
         files={model: scored / 'locked_predictions' / (PROVIDERS[model]+'.jsonl') for model in plan['models']}
@@ -272,10 +284,13 @@ if __name__ == '__main__':
     ap.add_argument('--provider',choices=('deepseek','qwen',*hosted.EXTRA_MODELS),help='Grade one open model on the identical frozen cohort.')
     ap.add_argument('--extended',action='store_true',help='Use the separately frozen panel including Kimi and GLM.')
     ap.add_argument('--repair',action='store_true',help='Grade the separate development-qualified responses.')
+    ap.add_argument('--direct',action='store_true',help='Grade the three models that passed direct-answer development.')
+    ap.add_argument('--modal-only',action='store_true',help='Only include the eligible Modal models from the chosen panel.')
     ap.add_argument('--check',action='store_true', help='Only count receipt IDs and verify prompt hashes. Never grade.')
     ap.add_argument('--require-complete',action='store_true',help='Exit 3 if any requested cohort is outstanding.')
     args=ap.parse_args()
     stages=list(STAGES) if args.stage=='all' else [args.stage]
-    outcomes=[grade(stage,args.check,provider=args.provider,extended=args.extended,repair=args.repair) for stage in stages]
+    outcomes=[grade(stage,args.check,provider=args.provider,extended=args.extended,repair=args.repair,
+                    direct=args.direct,modal_only=args.modal_only) for stage in stages]
     if args.require_complete and not all(outcomes):
         raise SystemExit(3)
