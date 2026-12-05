@@ -1,0 +1,171 @@
+{
+  "scoring_plan_sha256": "b50cabbf769af73d1acdb92ac4c8d2c3b0fb740d21fccb0465fb024b923dba4e",
+  "cohort": "deadline",
+  "models": {
+    "zai-org/GLM-5.3-Flash": {
+      "sources": [
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3a659a3d4b7ca986378621d414621a994aa3b80af64d3f2ff5d04deb7627a2fa",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f5c5521bd5dd4099946888a16bee8581d91e04867c4299c59c12300592c64c36"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "d414c5f4dc6520324ea9af34ef8694060cdb9b178c50c9d2c1520de96e2d0e81",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "6a3cecf2577c9ea4c31b7ff0a64ea7fbe62f322fa2ce201bf8c0f03fca6d06a5"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "feb7fb14db4921c5b70d604409482ba659e3cdc47a6d07cf747acab6bc8a6653",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "33158f83bb26183d1021473cadc15661b24510d6d02f64a9f0af3e639bc555c5"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0003/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e743df41bbc86834d53b4882e29b17656fd30af964e5760ae83c34729d7f2afc",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "e1b2fece3aaca2db6b960648993166e652c8b192eb2ce379170d880fd41a2d10"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0004/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "017d1ce5c73d4c0c98ab55fb150e33b4ad7498f126e041b67ce077035adc2c97",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "446c555abf8e8099440df471403ddf3f7782a392586f8ba452b4b03c8e1ba140"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0005/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "3a83429fbc709cd792b8280e6bf43b79c58fb5c2bcbca0441c20c6700fb65d2f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c87af5b93d08566b31ade03d1ff950d545fe550c591b316ffbb542654fe35ead"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0006/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "b57e65c5e0672ac45a8a0ea24322da1ace38918ec57c817ef179506a3bb14b96",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "147292f578112a380ba0ac966e2f55caa3c84b2da2c0f2bc34ebbeeb83f31055"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0007/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "1548b976581fe1d7ee7142a93e46baee4a4dfc52cd1b4f0eea164c57dd1d44e1",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "bc81c0017bedd33ebdc16f33f6663f890995d4289f494c313b3fe9d7a8cffa01"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0008/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "0fe51aca5e82f8667b41f5dad4a880e88e2719978220bbce1c10566652283189",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "694f6fd193a7102917c13fb5ac6b43045d344b7746317b720dfac2335ad2766b"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0009/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "4dee79aa16498091ebf6ace2966680974500d36d189e5f66b69dc90cdc71f3a6",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f77b6d9b99da3e5894d73481ca386f154d9c1df6b527c2f3ba0eead9284a82d4"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0010/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "521c73c19e54a5c7f0a2eb99e19ec7adc6d975643be63c7df672f9b39a3fe2b5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "dec3c565036b4d672fd68a5ecc25fd31d73a39f5eb67bb3feb0d782ec36bb6a4"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0011/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "e5ca3864b339d84fb37dbaacb912133f8e63666bfdedf6bd0f41f38f963b7d12",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "c73328e85548b0af28a07fd4ebf7350f18f91712f9f400457cc7a803895b9946"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0012/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "52fb5d8c1ac05d1991d7fed6e9bd8deb842d0119975e115ccb665b8f691ffae5",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "d570edf623c15fc30fc7f88884dde48de0fe8392963d4a0e6ec22f15cd93e31a"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0013/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "bc030162ec1b378b0b8d989fc987293f28bdbff074dcb5baa52234dcce678b9e",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "1ffb6432081fdd20acb4a67da157ebde7ead6ec4d21d446a21bdd0259771b38f"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/extension95-0014/predictions.jsonl",
+          "selected_rows": 15,
+          "selected_bytes_sha256": "a3642b8ee66f01a248388c7bce165193d7bb551b3fe6b51aa3630001c53e18b4",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "65a91049a4cd97e63ef55bd97104d6287e54fd52a499739b0e01f76c79745d79"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "947920b72fa3502b89e312a75778605a27c13f8da6d6ffa384a33e1389f2339f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "741ff999475ec4d93d3a0828b45fb239624c12a729e703d5eaee2cde91448a6a"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7762d1a01e70bfb497413b5d7cb067a3fe04824fb74e797dc01755642157bdb7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "12cba4c0c76b606e941403cf3efd1fa3e8d7dcda1c8f51fd165cd92ccd5f7ec0"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2f1a52167920edaaa398b273b4de63807d4a771633c1320f7faba20c94d899f3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f207b67469e1bc8c4b8fe745aa183b1488712aeb441889c0811fcf3ecea96950"
+        }
+      ],
+      "model_ids_echoed": {
+        "zai-org/GLM-5.3-Flash": 1035
+      },
+      "snapshot_sha256": "a6487ea4725c4355fdd69a6a9cbc646dac67e56743828d2c8a0e0d41d2628ff2"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "634e5e3be27755fa8f027821cc90b775461c6aab34fc779b0a2c383813d977ae",
+    "accuracy.pdf": "b58697571efe161ce4a451187c08d33602e9d56f4c8876da79376a2e2e16e97a",
+    "accuracy.png": "cd1aeec7a109e8fb97717ebed0a683276f46830077642db3e3c3978cdf8b6306",
+    "case_scores.csv": "3f54af1886de4606fba029f1d4e5dde66399680c0a6fef405a8923660e65f08a",
+    "output_diagnostics.json": "cd0143f817d57bd2b382a799812401c16f9f04b089a3b0741aca9ac28db2c704",
+    "report.md": "6ece395e52c91ef32ab2c0ec75f3141bdc5d8fd31eb253f80fab2f786f7c650c",
+    "report.pdf": "1189d0efc1069a0beaade35c668a1e521afd904a3a502d32f4e55e3be6c91532",
+    "results.json": "06d578e421c130a7bfeca1ab807a806023356c5919905df02c682706ae98e185",
+    "scoring_plan.json": "cea4fc856275ac0e0b30e8d23e9f1f0beabff8b69579f650a9944f88112fbf67"
+  },
+  "glm_qualification_sha256": "3fea03871e98461f4439ec04ecc041abe40330ee4e84d2f66c1d17bbea1de2b1",
+  "glm_addendum_sha256": "76d459b5c90d520bc2951b6a93b4ce5ee7bdf9ce5f29c8833446d71541069b4a"
+}
