@@ -170,6 +170,7 @@ def score(stage):
         summary=load(result/"results.json")
         diag=produce(result,summary,{MODEL:result/"predictions.jsonl"})
         with (result/"report.md").open("a") as f: f.write(appendix(diag))
+        (result/"README.md").write_text((result/"report.md").read_text())
         NAMES[MODEL]="Claude Opus 5.5"
         brief(result,stage,diag,configuration="Claude Opus 5.5, native JSON schema and low reasoning effort.")
         hosted.save(result/"audit.json",dict(model=MODEL, predictions_sha256=hosted.digest(result/"predictions.jsonl"),
