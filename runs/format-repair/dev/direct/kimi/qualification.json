@@ -1,0 +1,17 @@
+{
+  "expected": 90,
+  "length_stops": 0,
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "output_tokens": 1112,
+  "passed": true,
+  "profile": "direct",
+  "provider": "kimi",
+  "received": 90,
+  "server_returned_reasoning": 0,
+  "status_code": 0,
+  "valid_per_arm": {
+    "matched5": 30,
+    "none": 30,
+    "own5": 30
+  }
+}
