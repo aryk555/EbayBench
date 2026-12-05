@@ -52,7 +52,7 @@ def compare(old, new, model):
         change_in_seller_specific_gain=sampler.estimate(delta['own5']-delta['matched5'],all_cases))
 
 
-def read_summary(folder, profile=None):
+def read_summary(folder, profile=None, repair_root=Path('runs/format-repair')):
     """Check the published summary and the serving route recorded for each model."""
     proof = json.loads((folder / 'source_proof.json').read_text())
     summary = folder / 'results.json'
@@ -67,7 +67,7 @@ def read_summary(folder, profile=None):
         if provider in ('astra', 'luna'):
             base = Path('runs', family, 'models', model)
         elif profile:
-            base = Path('runs/format-repair/test', profile, provider, family)
+            base = repair_root / 'test' / profile / provider / family
         else:
             base = Path('runs/hosted', provider, family)
         if not details['sources'] or not all(Path(s['path']).is_relative_to(base) for s in details['sources']):
