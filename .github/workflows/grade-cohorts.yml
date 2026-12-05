@@ -1,0 +1,46 @@
+name: Score completed benchmark cohorts
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["EbayBench", "Run funded benchmark", "Output limit sensitivity"]
+    types: [completed]
+  push:
+    paths: [".github/workflows/grade-cohorts.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: offline-ebaybench-grading
+  cancel-in-progress: false
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Verify raw replies and publish complete cohorts
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! test -f benchmark/readouts.py || ! test -f benchmark/report-requirements.txt; then
+            echo 'Scoring code is being synchronized. The next source checkpoint will start grading.'
+            exit 0
+          fi
+          python3 -m venv "$RUNNER_TEMP/ebay-score"
+          py="$RUNNER_TEMP/ebay-score/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          "$py" benchmark/readouts.py
+          git add runs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          git commit -m "Publish verified model readouts for scoring job $GITHUB_RUN_ID"
+          for i in 1 2 3 4; do
+            if git fetch --unshallow origin main 2>/dev/null || git fetch origin main; then
+              if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            fi
+            sleep 2
+          done
+          exit 1
