@@ -1,4 +1,4 @@
-# EbayBench progress · December 05, 04:27 PM Eastern
+# EbayBench progress · December 05, 04:28 PM Eastern
 
 Can an AI learn how one particular seller responds to offers? The answer key is the actual manual reply to the first offer on a held-out listing. Each target is shown three times in isolated contexts. The two history prompts contain five earlier decisions formatted identically. A matched seller is a different seller with similar items, asking prices and discounts.
 
@@ -51,8 +51,8 @@ This secondary roster was frozen during collection using the original dispatch o
 
 Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.
 
-- Astra: 835/1,035 recorded.
-- Luna: 834/1,035 recorded.
+- Astra: 858/1,035 recorded.
+- Luna: 857/1,035 recorded.
 - Claude Opus 5.5: 1,035/1,035 recorded. Settled Claude API use including development: USD 3.13.
 - GLM uses its separately qualified 32,768-token serving configuration. [Raw development qualification](runs/format-repair/standalone-glm/qualification.json).
 
