@@ -172,13 +172,28 @@ def load_observed(plan, frame, logs):
                     require(
                         r.get("prompt_sha256") == hashes[rid], f"Prompt hash mismatch: {model}/{rid}"
                     )
-                    # The production runner records the first returned 2xx provider body, even
-                    # for a refusal, a truncated structured reply or an invalid JSON envelope.
+                    # HTTP endpoints and hosted Codex sessions provide different evidence
+                    # that the provider actually returned a terminal response.
                     if r.get("kind") == "invalid":
-                        require(
-                            isinstance(r.get("provider_body"), str) and 200 <= r.get("http", 0) < 300,
-                            f"Invalid row without a returned provider envelope: {model}/{rid}",
+                        is_http = isinstance(r.get("provider_body"), str) and 200 <= r.get("http", 0) < 300
+                        is_isolated = (
+                            r.get("interface") == "Codex isolated respondent"
+                            and isinstance(r.get("session"), str)
+                            and r["session"].startswith("b") and r["session"][1:].isdigit()
+                            and isinstance(r.get("raw"), str) and bool(r["raw"].strip())
+                            and r.get("error") is None
                         )
+                        require(
+                            is_http or is_isolated,
+                            f"Invalid row without a returned terminal reply: {model}/{rid}",
+                        )
+                        if is_isolated:
+                            try:
+                                validate(r["raw"])
+                            except (ValueError, TypeError):
+                                pass
+                            else:
+                                raise ValueError(f"Valid isolated reply mislabeled invalid: {model}/{rid}")
                         result[rid] = {"action": "invalid", "counter_price": None}
                         continue
                     require(
@@ -350,8 +365,17 @@ class SellerBootstrap:
 def illustrations(keys, model, arm_ids, prompts, parsed):
     results = []
     pres = parsed[model]
-    for sign, kind in ((1, "helped"), (-1, "misled")):
+    # Prefer one fix and one spoil, then fill with genuine available illustrations.
+    selected = set()
+    for sign, kind in (
+        (1, "helped"), (-1, "misled"), (1, "helped"), (-1, "misled"),
+        (0, "left correctness unchanged"), (0, "left correctness unchanged"),
+    ):
+        if len(results) == 2:
+            break
         for k in keys:
+            if k["case"] in selected:
+                continue
             arms = arm_ids[k["case"]]
             forecasts = {a: pres[r] for a, r in arms.items()}
             own = forecasts["own5"]["action"] == k["action"]
@@ -377,6 +401,7 @@ def illustrations(keys, model, arm_ids, prompts, parsed):
                     history=evidence,
                 )
             )
+            selected.add(k["case"])
             break
     return results
 
