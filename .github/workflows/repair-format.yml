@@ -1,0 +1,88 @@
+name: Validate and rerun the decision output format
+on:
+  push:
+    paths: [".github/workflows/repair-format.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+  QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+jobs:
+  direct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [deepseek, qwen, kimi, glm]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Freeze the direct-answer protocol before any evaluation calls
+        shell: bash
+        run: |
+          for n in $(seq 1 70); do
+            if test -f benchmark/format_lane.py && test -f benchmark/publish_format.sh; then exit 0; fi
+            git pull --ff-only origin main
+            sleep 8
+          done
+          exit 1
+      - name: Check completion on separate development offers
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.model }}
+        run: python3 -u benchmark/format_lane.py dev --provider "$MODEL" --profile direct
+      - name: Publish development probes and validity counts
+        if: always()
+        env: {MODEL: ${{ matrix.model }}}
+        run: bash benchmark/publish_format.sh "dev/direct/$MODEL"
+  fallback:
+    needs: direct
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [deepseek, qwen, kimi, glm]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Qualify the reasoning-enabled fallback only if the direct protocol failed
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.model }}
+        run: |
+          if test "$(python3 benchmark/format_lane.py selected)" = direct; then exit 0; fi
+          python3 -u benchmark/format_lane.py dev --provider "$MODEL" --profile reasoning
+          bash benchmark/publish_format.sh "dev/reasoning/$MODEL"
+  test:
+    needs: fallback
+    runs-on: ubuntu-latest
+    timeout-minutes: 190
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [deepseek, qwen, kimi, glm]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Evaluate all conditions on the frozen 345-offer cohort
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          MODEL: ${{ matrix.model }}
+        run: |
+          cfg=$(python3 benchmark/format_lane.py selected)
+          if test "$cfg" = pending; then echo 'No setting qualified on development.'; exit 0; fi
+          for stage in stage20 deadline; do
+            jobs=1
+            if test -f "runs/sensitivity/$MODEL/status.json"; then jobs=3; fi
+            for try in 1 2 3 4; do
+              result=0
+              python3 -u benchmark/format_lane.py test --provider "$MODEL" --cohort "$stage" --jobs "$jobs" || result=$?
+              bash benchmark/publish_format.sh "test/$cfg/$MODEL"
+              if test "$result" = 0; then break; fi
+              if test "$try" = 4; then exit 1; fi
+              sleep 30
+            done
+          done
