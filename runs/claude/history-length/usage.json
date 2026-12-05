@@ -1223,6 +1223,22 @@
       "reserve_micro_usd": 617716,
       "returned": 10,
       "shard": "test/paired-11/part-1"
+    },
+    {
+      "request_ids": [
+        "c84e955785a6320af7e35879",
+        "564a13c369fe6d6131b21c5a",
+        "1325e9d11ce75284774cdd18",
+        "e832dcc3e1b76b294774194d",
+        "c600da5054d71920c11e2ce1",
+        "ca55e76e575d459e0b363a2d",
+        "9c05e8c4fafbb877fd35598e",
+        "7b2ee8720a797a7c6e441671",
+        "9948fa8190671431908a3561",
+        "7fede36bceeeb230ef335ef5"
+      ],
+      "reserve_micro_usd": 620124,
+      "shard": "test/paired-11/part-2"
     }
   ],
   "development_micro_usd": 3128504
