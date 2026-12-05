@@ -1,0 +1,22 @@
+{
+  "session": "b0118",
+  "request": "4dce399f7be012b0d1cbab8e",
+  "corrected_before_scoring": true,
+  "invalidated_row": {
+    "session": "b0118",
+    "request": "4dce399f7be012b0d1cbab8e",
+    "prompt_sha256": "0f20206c70ea856d777566dc5b76b4e96f4de13d7533e34de16071c48aa3ca72",
+    "raw": "{\"action\":\"accept\",\"counter_price\":null}",
+    "kind": "valid",
+    "model": "gpt-6.2-astra",
+    "utc": "2026-12-05T19:35:30.800898+00:00",
+    "interface": "Codex isolated respondent",
+    "reasoning_effort": "low"
+  },
+  "misfiled_from": "/root/p002/b0118",
+  "verified_first_astra_reply_from": "/root/p001/b0118",
+  "verified_first_astra_reply_utc": "2026-12-05T19:36:09.889080+00:00",
+  "both_raw_files_sha256": "16d142644abd1293998dd6299bd63d0bff922e7700b0ad40ea1f2128aed50fcd",
+  "both_raw_texts_identical": true,
+  "outcomes_accessed": false
+}
