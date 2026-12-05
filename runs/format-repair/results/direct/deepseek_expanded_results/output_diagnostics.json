@@ -1,0 +1,104 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "arms": {
+        "matched5": {
+          "n": 2934,
+          "valid": 2934,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 2934
+          },
+          "invalid_finish_reasons": {}
+        },
+        "none": {
+          "n": 2934,
+          "valid": 2934,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 2934
+          },
+          "invalid_finish_reasons": {}
+        },
+        "own5": {
+          "n": 2934,
+          "valid": 2934,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 2934
+          },
+          "invalid_finish_reasons": {}
+        },
+        "own20": {
+          "n": 201,
+          "valid": 201,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 201
+          },
+          "invalid_finish_reasons": {}
+        },
+        "matched20": {
+          "n": 201,
+          "valid": 201,
+          "invalid": 0,
+          "finish_reasons": {
+            "stop": 201
+          },
+          "invalid_finish_reasons": {}
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 2934,
+          "correct_left": 2047,
+          "correct_right": 1707,
+          "sellers_with_valid_pairs": 978,
+          "difference_pp": 11.588275391956374,
+          "bootstrap_95_pp": [
+            9.202453987730062,
+            14.008179959100204
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 2934,
+          "correct_left": 2047,
+          "correct_right": 782,
+          "sellers_with_valid_pairs": 978,
+          "difference_pp": 43.115201090661216,
+          "bootstrap_95_pp": [
+            40.49079754601227,
+            45.77368779822768
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own20_minus_matched20": {
+          "valid_exact_pairs": 201,
+          "correct_left": 168,
+          "correct_right": 151,
+          "sellers_with_valid_pairs": 67,
+          "difference_pp": 8.457711442786069,
+          "bootstrap_95_pp": [
+            1.9900497512437811,
+            15.422885572139304
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own20_minus_none": {
+          "valid_exact_pairs": 201,
+          "correct_left": 168,
+          "correct_right": 55,
+          "sellers_with_valid_pairs": 67,
+          "difference_pp": 56.21890547263681,
+          "bootstrap_95_pp": [
+            45.27363184079602,
+            66.18159203979991
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}
