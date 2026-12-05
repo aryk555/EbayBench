@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'EbayBench.bundle'
+      - 'EbayBench.sync'
       - '.github/workflows/ebaybench.yml'
   workflow_dispatch:
     inputs:
@@ -38,11 +39,17 @@ jobs:
       - name: Import the signed-in owner's local Git checkpoint
         if: inputs.task == 'sync' || github.event_name == 'push'
         run: |
+          if test -f EbayBench.sync; then base64 --decode EbayBench.sync > EbayBench.bundle; fi
           if test -f EbayBench.bundle; then
             git bundle verify EbayBench.bundle
             git fetch ./EbayBench.bundle refs/heads/main:refs/remotes/local-bench/main
             git merge --allow-unrelated-histories --no-ff -m "Sync recorded benchmark work" refs/remotes/local-bench/main
-            git rm EbayBench.bundle
+            if git ls-files --error-unmatch EbayBench.sync >/dev/null 2>&1; then
+              git rm EbayBench.sync
+              rm EbayBench.bundle
+            else
+              git rm EbayBench.bundle
+            fi
             git commit -m "Archive synchronized source snapshot in Git history"
             git fetch origin main
             git rebase --rebase-merges origin/main
