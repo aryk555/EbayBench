@@ -1,0 +1,39 @@
+name: Publish each disjoint 2934-offer replication at completion
+on:
+  push:
+    paths: [".github/workflows/replication-readouts.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [deepseek, qwen, kimi]
+    env:
+      PROVIDER: ${{ matrix.provider }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 1}
+      - name: Replay every native receipt before opening the disjoint expansion key
+        run: |
+          set -euo pipefail
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          python3 -m venv "$RUNNER_TEMP/replay"
+          py="$RUNNER_TEMP/replay/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          for pass in $(seq 1 110); do
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            if ! test -f "runs/format-repair/test/direct/$PROVIDER/expanded/expanded-status.json"; then sleep 30; continue; fi
+            "$py" benchmark/grade_hosted.py expanded --direct --provider "$PROVIDER" --require-complete
+            git add "runs/format-repair/results/direct/${PROVIDER}_expanded_results"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Publish all 2,934 disjoint offers graded for $PROVIDER"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 3
