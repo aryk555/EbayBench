@@ -14,14 +14,14 @@ import analysis
 import grade_hosted
 import hosted_diagnostics
 from infer import packed
-from output_budget import PLAN as BUDGET_PLAN
+from output_budget import budget_plan
 
 ARMS=('own5','matched5','none')
 
 
 def budget_registration(base, study, model):
     conf=json.loads((base/'plan.json').read_text())
-    analysis.require(all(conf.get(k)==v for k,v in BUDGET_PLAN.items()) and conf['model']==model,
+    analysis.require(all(conf.get(k)==v for k,v in budget_plan(model).items()) and conf['model']==model,
                      'Budget repeat registration does not match the fixed protocol.')
     analysis.require(conf['request_set_sha256']==analysis.digest(study/'stage20_requests.txt'),
                      'Budget repeat target IDs changed.')
@@ -144,7 +144,8 @@ def report(d):
 
 def grade(provider, check=False, root=grade_hosted.ROOT):
     study=root/'runs/deadline'
-    planfile=study/'stage20_four_models_scoring_plan.json'
+    planfile=study/('six_stage20_plan.json' if provider in grade_hosted.hosted.EXTRA_MODELS
+                    else 'stage20_four_models_scoring_plan.json')
     original=json.loads(planfile.read_text())
     model=next(m for m in original['models'] if grade_hosted.PROVIDERS[m]==provider)
     plan=dict(original,models=[model],primary_model=model)
@@ -202,6 +203,6 @@ def grade(provider, check=False, root=grade_hosted.ROOT):
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('provider',choices=['deepseek','qwen'])
+    cli.add_argument('provider',choices=['deepseek','qwen',*grade_hosted.hosted.EXTRA_MODELS])
     cli.add_argument('--check',action='store_true')
     opts=cli.parse_args();grade(opts.provider,opts.check)
