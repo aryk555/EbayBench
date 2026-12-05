@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "provider": "modal",
+  "utc": "2026-12-05T20:23:39.578223+00:00",
+  "planned": 60,
+  "terminal": 60,
+  "valid": 47,
+  "invalid": 13,
+  "pending": 0,
+  "session_terminal_per_minute": 105.49,
+  "remaining_minutes_at_session_rate": 0.0
+}
