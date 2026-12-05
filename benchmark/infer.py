@@ -427,7 +427,8 @@ def run(args):
     direct_replication = (hosted_run and workflow == "Benchmark the qualified direct-answer models"
                           and args.provider == "modal" and "expanded" in parts
                           and {"format-repair", "direct", "test"}.issubset(parts))
-    claude_test = (hosted_run and workflow == "Score Claude on the original 345 offers"
+    claude_test = (hosted_run and workflow in ("Score Claude on the original 345 offers",
+                                              "Test Claude on five and ten earlier decisions")
                    and args.provider == "anthropic" and "claude" in parts and "test" in parts)
     if direct_replication or claude_test:
         args.jobs, args.rpm = (max(args.jobs, 8), max(args.rpm, 360)) if direct_replication else (7, 75)
