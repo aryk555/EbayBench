@@ -1,0 +1,253 @@
+{
+  "offers": 139,
+  "sellers": 76,
+  "models": {
+    "gpt-6.2-astra": {
+      "correct": {
+        "own5": 103,
+        "matched5": 87,
+        "none": 46
+      },
+      "seller_gain": {
+        "difference_pp": 11.510791366906474,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          0.6896551724137931,
+          22.62773722627737
+        ]
+      }
+    },
+    "gpt-5.6-luna": {
+      "correct": {
+        "own5": 102,
+        "matched5": 86,
+        "none": 30
+      },
+      "seller_gain": {
+        "difference_pp": 11.510791366906474,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          0.0,
+          22.794117647058822
+        ]
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "correct": {
+        "own5": 91,
+        "matched5": 81,
+        "none": 24
+      },
+      "seller_gain": {
+        "difference_pp": 7.194244604316546,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -3.7037037037037037,
+          17.80821917808219
+        ]
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "correct": {
+        "own5": 99,
+        "matched5": 82,
+        "none": 21
+      },
+      "seller_gain": {
+        "difference_pp": 12.23021582733813,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          1.4285714285714286,
+          23.404255319148938
+        ]
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "correct": {
+        "own5": 96,
+        "matched5": 85,
+        "none": 31
+      },
+      "seller_gain": {
+        "difference_pp": 7.913669064748201,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -3.076923076923077,
+          19.23076923076923
+        ]
+      }
+    },
+    "claude-opus-5-5": {
+      "correct": {
+        "own5": 106,
+        "matched5": 84,
+        "none": 38
+      },
+      "seller_gain": {
+        "difference_pp": 15.827338129496402,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          4.929577464788732,
+          26.573426573426573
+        ]
+      }
+    }
+  },
+  "own_accuracy_differences": {
+    "gpt-6.2-astra": {
+      "gpt-5.6-luna": {
+        "difference_pp": 0.7194244604316546,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -5.517241379310345,
+          7.299715150436137
+        ],
+        "familywise_95_bonferroni_pp": [
+          -7.407407407407407,
+          9.489224887035142
+        ],
+        "comparisons_in_family": 5
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "difference_pp": 8.633093525179856,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          1.4184397163120568,
+          16.31205673758865
+        ],
+        "familywise_95_bonferroni_pp": [
+          -0.7299270072992701,
+          18.791971539587227
+        ],
+        "comparisons_in_family": 5
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "difference_pp": 2.8776978417266186,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -4.026845637583893,
+          9.79020979020979
+        ],
+        "familywise_95_bonferroni_pp": [
+          -6.122658652502096,
+          11.940298507462687
+        ],
+        "comparisons_in_family": 5
+      },
+      "moonshotai/Kimi-K3.1-Pro": {
+        "difference_pp": 5.0359712230215825,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          0.0,
+          10.144927536231885
+        ],
+        "familywise_95_bonferroni_pp": [
+          -1.35139731568303,
+          11.940298507462687
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude-opus-5-5": {
+        "difference_pp": -2.158273381294964,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -5.405405405405405,
+          0.746268656716418
+        ],
+        "familywise_95_bonferroni_pp": [
+          -6.521739130434782,
+          1.5151515151515151
+        ],
+        "comparisons_in_family": 5
+      }
+    },
+    "gpt-5.6-luna": {
+      "gpt-6.2-astra": {
+        "difference_pp": -0.7194244604316546,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -7.246376811594203,
+          5.517241379310345
+        ],
+        "familywise_95_bonferroni_pp": [
+          -9.589095890410958,
+          7.382674620929679
+        ],
+        "comparisons_in_family": 5
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "difference_pp": 7.913669064748201,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          1.4184397163120568,
+          14.634534721143357
+        ],
+        "familywise_95_bonferroni_pp": [
+          -0.7194244604316546,
+          16.91176470588235
+        ],
+        "comparisons_in_family": 5
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "difference_pp": 2.158273381294964,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -3.125,
+          7.638888888888889
+        ],
+        "familywise_95_bonferroni_pp": [
+          -4.6875,
+          9.333429256594744
+        ],
+        "comparisons_in_family": 5
+      },
+      "moonshotai/Kimi-K3.1-Pro": {
+        "difference_pp": 4.316546762589928,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -1.6263494602159132,
+          10.638297872340425
+        ],
+        "familywise_95_bonferroni_pp": [
+          -3.7037037037037037,
+          12.592592592592593
+        ],
+        "comparisons_in_family": 5
+      },
+      "claude-opus-5-5": {
+        "difference_pp": -2.8776978417266186,
+        "offers": 139,
+        "sellers": 76,
+        "bootstrap_95_pp": [
+          -9.30232558139535,
+          3.2056451612902777
+        ],
+        "familywise_95_bonferroni_pp": [
+          -11.363728750923872,
+          5.14724945533773
+        ],
+        "comparisons_in_family": 5
+      }
+    }
+  },
+  "note": "Descriptive six-model comparison on the 139-case timed roster; confidence intervals resample whole sellers.",
+  "source_sha256": {
+    "timed_case_scores": "f1b33bcf867da0794638706d9bdfae2b88a16371069a4ae0b95689df007c1b1b",
+    "claude_case_scores": "0e9568220d158e284b2262a2e800eddc4e015f3906d164a49d90bcc4637c479e"
+  }
+}
