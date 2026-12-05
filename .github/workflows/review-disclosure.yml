@@ -10,7 +10,7 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -42,6 +42,9 @@ jobs:
           import shutil
           import subprocess as sp
           import tempfile
+          import time
+          import urllib.error
+          import urllib.request
           import zipfile
           
           tmp = Path(os.environ['RUNNER_TEMP'])
@@ -151,7 +154,34 @@ jobs:
               print('Objects and commits:',len(todo),cmd('git','rev-list','--count','--all').decode().strip(),flush=True)
           gitobjs()
           def download(path):
-              return cmd('gh','api','-H','Accept: application/octet-stream',path)
+              # GitHub redirects Actions ZIPs to temporary signed storage URLs.
+              # Only the initial API request carries the repository credential.
+              archive = '/actions/' in path
+              media = 'application/vnd.github+json' if archive else 'application/octet-stream'
+              api = os.environ.get('GITHUB_API_URL', 'https://api.github.com')
+              for attempt in range(3):
+                  request = urllib.request.Request(f'{api}/{path}', headers={
+                      'Accept': media, 'User-Agent': 'EbayBench-repository-audit',
+                      'Cache-Control': 'no-cache'})
+                  request.add_unredirected_header('Authorization', 'Bearer ' + os.environ['GH_TOKEN'])
+                  try:
+                      with urllib.request.urlopen(request, timeout=90) as response:
+                          data = response.read()
+                      if archive and not zipfile.is_zipfile(io.BytesIO(data)):
+                          raise OSError('The download did not contain a ZIP.')
+                      return data
+                  except urllib.error.HTTPError as error:
+                      status = error.code
+                      if status not in (403, 408, 429, 500, 502, 503, 504) or attempt == 2:
+                          break
+                  except (OSError, EOFError):
+                      status = 'transport-or-format'
+                      if attempt == 2:
+                          break
+                  time.sleep(2 ** attempt)
+              # Report only the API path and response code, never the signed redirect.
+              print('DOWNLOAD_UNAVAILABLE', path, status, flush=True)
+              raise sp.CalledProcessError(1, ['download', path])
           for release in read_api(f'repos/{repo}/releases?per_page=100'):
               check((release['name']+'\n'+release['body']).encode(),'release metadata',release['tag_name'],True)
               for asset in release['assets']:
@@ -166,6 +196,7 @@ jobs:
                   except sp.CalledProcessError:
                       unread.append(['action artifacts', str(a['id']), 'unavailable']); continue
                   content(payload,'action artifacts',a['name'],True)
+                  print('ARTIFACT_SCANNED',a['id'],len(payload),hashlib.sha256(payload).hexdigest(),flush=True)
           for run in read_api(f'repos/{repo}/actions/runs?per_page=100')['workflow_runs']:
               if run['status']!='completed': continue
               try: logs=download(f"repos/{repo}/actions/runs/{run['id']}/logs")
