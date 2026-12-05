@@ -28,6 +28,12 @@ def main():
         for provider in ('deepseek','qwen',*grade_hosted.hosted.EXTRA_MODELS):
             jobs.append((f'{frame}/corrected/{provider}',grade_hosted.grade,(frame,),
                          {'repair':True,'provider':provider}))
+        jobs.append((frame+'/direct',grade_hosted.grade,(frame,),{'direct':True}))
+        if frame!='expanded':
+            jobs.append((frame+'/direct/only-modal',grade_hosted.grade,(frame,),{'direct':True,'modal_only':True}))
+        for provider in ('deepseek','qwen','kimi'):
+            jobs.append((f'{frame}/direct/{provider}',grade_hosted.grade,(frame,),
+                         {'direct':True,'provider':provider}))
     pending=failed=False
     for name,fn,pos,kw in jobs:
         try:
