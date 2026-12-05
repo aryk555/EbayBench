@@ -1,6 +1,7 @@
 {
   "attempts": [
     {
+      "charge_micro_usd": 27044,
       "request_ids": [
         "03665bf474cd2a76e80dbf1c",
         "03cf7950a0181352c24c88bb",
@@ -14,6 +15,7 @@
         "12592040620f907d95fe37ae"
       ],
       "reserve_micro_usd": 609292,
+      "returned": 10,
       "shard": "test/stage20-0000/part-0"
     }
   ],

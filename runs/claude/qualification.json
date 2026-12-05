@@ -1,0 +1,10 @@
+{
+  "native_sha256": "af06c92fa171103c82f8c8358b3f65cc6dd48102521ae092abe5ac5528e0096f",
+  "passed": true,
+  "received": 90,
+  "valid_per_arm": {
+    "matched5": 30,
+    "none": 30,
+    "own5": 30
+  }
+}
