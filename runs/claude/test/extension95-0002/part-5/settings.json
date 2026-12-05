@@ -1,0 +1,15 @@
+{
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "endpoint": "https://api.anthropic.com/v1/messages",
+  "api": "anthropic",
+  "temperature": null,
+  "effort": "low",
+  "json_object": false,
+  "max_output_tokens": 2048,
+  "request_count": 10,
+  "prompt_set_sha256": "d90d9ac53f9dcccb690a9ae8c24eecd8ef0795da0f23e39d9802eab50158dd82",
+  "response_validation": "first provider response, strict JSON; invalid recorded as incorrect",
+  "max_attempts_per_invocation": 1,
+  "output_mode": "anthropic-schema"
+}
