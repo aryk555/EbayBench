@@ -1,0 +1,5 @@
+{
+  "workers": 7,
+  "starts_per_minute": 75,
+  "http_429_attempt_limit": 3
+}
