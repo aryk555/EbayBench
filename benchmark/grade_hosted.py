@@ -190,20 +190,11 @@ def grade(stage, check=False, root=ROOT):
         analysis.require(analysis.digest(planfile)==proof['scoring_plan_sha256'], 'Scoring plan changed after publication.')
         for f,d in proof['outputs_sha256'].items():
             analysis.require(analysis.digest(final/f)==d, f'Published file changed: {f}.')
-        for model, source in proof['models'].items():
-            for part in source['sources']:
-                if 'settings_sha256' in part:
-                    setting_file=(root/part['path']).parent/'settings.json'
-                    analysis.require(analysis.digest(setting_file)==part['settings_sha256'],'Published settings changed.')
-                h=sha256()
-                n=0
-                with (root/part['path']).open('rb') as inp:
-                    for line in inp:
-                        if line.strip() and json.loads(line)['request'] in expected:
-                            h.update(line)
-                            n+=1
-                analysis.require(h.hexdigest()==part['selected_bytes_sha256'] and n==part['selected_rows'],
-                                 f"Published source changed: {part['path']}.")
+        # A later invocation replays the source receipts, including native HTTP
+        # envelope extraction, before confirming an existing publication.
+        with TemporaryDirectory() as folder:
+            source_proof,_=seal(root,study,planfile,stage,files,expected,Path(folder))
+        analysis.require(source_proof==proof['models'],'Published source snapshots or model settings changed.')
         status.update(state='already_published', output=str(final.relative_to(root)))
         print(packed(status))
         return True
