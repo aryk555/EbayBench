@@ -14,13 +14,13 @@
     "bounded115": {
       "required_per_model": 1035,
       "received": {
-        "gpt-6.2-astra": 817,
-        "gpt-5.6-luna": 817
+        "gpt-6.2-astra": 835,
+        "gpt-5.6-luna": 834
       }
     }
   },
   "completed_reports": [
     "stage20"
   ],
-  "last_progress_utc": "2026-12-05T21:22:57.501Z"
+  "last_progress_utc": "2026-12-05T21:25:21.009Z"
 }
