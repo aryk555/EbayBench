@@ -1,0 +1,21 @@
+{
+  "attempts": [
+    {
+      "request_ids": [
+        "03665bf474cd2a76e80dbf1c",
+        "03cf7950a0181352c24c88bb",
+        "0499b3044f321c900f146fc8",
+        "05d3a20dcb7aaa06ae75a65d",
+        "06b6775bbbcf042f52a07c84",
+        "08e2da945d8d404caaeb529b",
+        "10074d2847da049742c825fb",
+        "101606ba654ac35835a5d2c3",
+        "102d4c9dabd2bf5f3f3e73d0",
+        "12592040620f907d95fe37ae"
+      ],
+      "reserve_micro_usd": 609292,
+      "shard": "test/stage20-0000/part-0"
+    }
+  ],
+  "development_micro_usd": 250460
+}
