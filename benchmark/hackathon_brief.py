@@ -41,6 +41,13 @@ def build(full, small):
     y=graph(c,{"models":full["models"]},X,y-7,WIDTH)
     y=para(c,y-3,"The graph shows action accuracy. The human sellers accepted 264 offers, declined 20, and countered 61. "
            "Each interval resamples sellers together with all their offers.",9.4,12)
+    if "claude-opus-5-5" in full.get("post_hoc_accept_reference",{}):
+        b=full["post_hoc_accept_reference"]["claude-opus-5-5"]
+        g=b["own_minus_constant"];lo,hi=g["bootstrap_95_pp"]
+        y=para(c,y-3,f"<b>Would always accepting do as well?</b> It gets {b['constant_correct']}/345 correct. "
+               f"Claude gets {b['own_correct']}/345, a difference of {g['difference_pp']:+.1f} points "
+               f"(95% interval {lo:+.1f} to {hi:+.1f}). It caught {b['non_accepts_correct']} declines or counters "
+               f"but missed {b['accepts_missed']} accepts. This descriptive comparison was added after scoring.",9.4,12)
     y=h2(c,y-6,"All seven models on the same first 60 offers")
     rows=[]
     for key,m in small["models"].items():
