@@ -26,5 +26,13 @@
     "runs/format-repair/results/direct/five_direct_stage20_results": "087b072d3f9cfcfc120dad235371b77c2bb33fe610c8ed2cef25f466553cf590",
     "runs/format-repair/standalone-glm/results/direct32768/glm_stage20_results": "e71915dd9d8bbc0f65be826f1c2561e4f127ef4530f547fb33600f30cb92f74c",
     "runs/claude/results/stage20": "7293c13710ba43e61de01eaec992fa72bf0b79274e7d5462367970cfadf6c2f9"
+  },
+  "followup_results_sha256": {
+    "runs/claude/history-length/results.json": "f587d7131a65f4fec5adf1c01e0f42573f68c01bd838c3292e1195852faaae6e",
+    "runs/format-repair/history-length/results/direct/qwen/67-sellers/results.json": "935d00173853d4182939f92c9aeed6072e37926c8e0139600f95e0350f31b7bb",
+    "runs/format-repair/history-length/results/direct/kimi/67-sellers/results.json": "a2b2c2bb6ed90de7b4fe264cb50a1786adf2ec1e130d0adc991b57391e547938",
+    "runs/format-repair/history-length/results/direct/deepseek/67-sellers/results.json": "24c6c7f968bc63c32175210f234ede200097b659707fb0f8fab1aeb577e06d33",
+    "runs/format-repair/standalone-glm/history-length/results/direct32768/glm/10-sellers/results.json": "974b90ba8f39d01a226aabab3fb991fb613246cf9fb31cc0ddbdf1e802dbccf0",
+    "runs/original-five/replication/results.json": "0869213c32612ecc183220b0057f4e8a948970291bc72eea30a6faf65dd7341f"
   }
 }
