@@ -1,0 +1,50 @@
+name: Output limit sensitivity
+on:
+  push:
+    paths: ['.github/workflows/output-budget.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [deepseek, qwen]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency:
+      group: ebaybench-output-budget-${{ matrix.model }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {fetch-depth: 0}
+      - name: Run the identical higher output budget on the frozen offers
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+          QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+          QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+          BENCH_MODEL: ${{ matrix.model }}
+        run: python3 -u benchmark/output_budget.py "$BENCH_MODEL"
+      - name: Publish predictions and settings
+        if: always()
+        env:
+          BENCH_MODEL: ${{ matrix.model }}
+        run: |
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          git add "runs/sensitivity/$BENCH_MODEL"
+          git diff --cached --quiet && exit 0
+          git commit -m "Record $BENCH_MODEL output allowance sensitivity"
+          for n in 1 2 3 4; do
+            git fetch origin main && git rebase origin/main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          exit 1
+      - name: Retain complete response data
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: output-budget-${{ matrix.model }}-${{ github.run_id }}
+          path: runs/sensitivity/${{ matrix.model }}
+          retention-days: 14
