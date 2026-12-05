@@ -23,6 +23,12 @@ PROVIDERS = {
     'Qwen/Qwen3.8-2.4T-A95B': 'qwen',
     'gpt-6.2-astra': 'astra',
     'gpt-5.6-luna': 'luna',
+    **{model: provider for provider, (model, _) in hosted.EXTRA_MODELS.items()},
+}
+EXTENDED_PANELS = {
+    'stage20': ('six_stage20_plan.json', 'six_stage20_results'),
+    'deadline': ('six_deadline_plan.json', 'six_deadline_results'),
+    'expanded': ('four_open_expanded_plan.json', 'four_open_expanded_results'),
 }
 
 
@@ -82,6 +88,8 @@ def verify_source(model, path, batches, cap):
                      not u.query and u.path.endswith('/chat/completions'), 'Invalid hosted endpoint.')
     if provider == 'deepseek':
         analysis.require(endpoint == hosted.DEEPSEEK[1], 'Unregistered DeepSeek endpoint.')
+    if provider in hosted.EXTRA_MODELS:
+        analysis.require((model, endpoint) == hosted.EXTRA_MODELS[provider], 'Model deployment changed.')
     analysis.require(folder.name in batches, 'Unregistered inference shard.')
     batch = batches[folder.name]
     analysis.require(hosted.recorded(folder, batch, model, endpoint, cap) == len(batch),
@@ -173,14 +181,17 @@ def seal(root, study, plan, stage, files, selected, output, cap=1024):
     return sources_manifest, specs
 
 
-def grade(stage, check=False, root=ROOT, provider=None):
+def grade(stage, check=False, root=ROOT, provider=None, extended=False):
     family, planname, resultname = STAGES[stage]
+    if extended:
+        planname, resultname = EXTENDED_PANELS[stage]
     study = root / 'runs' / family
     planfile, final = study / planname, study / resultname
     plan = json.loads(planfile.read_text())
     if provider:
         ids=[m for m in plan['models'] if PROVIDERS[m]==provider]
-        analysis.require(len(ids)==1 and provider in ('deepseek','qwen'),'Unsupported projected model.')
+        analysis.require(len(ids)==1 and provider in ('deepseek','qwen',*hosted.EXTRA_MODELS),
+                         'Unsupported projected model.')
         plan=dict(plan,models=ids,primary_model=ids[0])
         final=study/(provider+'_'+stage+'_results')
     assignments, expected = selected_ids(study, plan)
@@ -238,11 +249,12 @@ def grade(stage, check=False, root=ROOT, provider=None):
 if __name__ == '__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('stage', choices=[*STAGES, 'all'])
-    ap.add_argument('--provider',choices=('deepseek','qwen'),help='Grade one open model on the identical frozen cohort.')
+    ap.add_argument('--provider',choices=('deepseek','qwen',*hosted.EXTRA_MODELS),help='Grade one open model on the identical frozen cohort.')
+    ap.add_argument('--extended',action='store_true',help='Use the separately frozen panel including Kimi and GLM.')
     ap.add_argument('--check',action='store_true', help='Only count receipt IDs and verify prompt hashes. Never grade.')
     ap.add_argument('--require-complete',action='store_true',help='Exit 3 if any requested cohort is outstanding.')
     args=ap.parse_args()
     stages=list(STAGES) if args.stage=='all' else [args.stage]
-    outcomes=[grade(stage,args.check,provider=args.provider) for stage in stages]
+    outcomes=[grade(stage,args.check,provider=args.provider,extended=args.extended) for stage in stages]
     if args.require_complete and not all(outcomes):
         raise SystemExit(3)
