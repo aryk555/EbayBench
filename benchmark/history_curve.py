@@ -59,7 +59,7 @@ def plan(batches):
     records = [a for batch in batches for _, a in batch]
     return dict(version=1, seed=24306, models=list(format_lane.DIRECT_MODELS), separate_glm="reasoning if development-qualified",
                 lengths=list(LENGTHS), cases=len({r["case"] for r in records}), sellers=len({r["seller"] for r in records}),
-                calls_per_model=len(records), paired_checkpoint_sellers=[10, 67], settings=format_lane.OPTIONS,
+                calls_per_model=len(records), paired_checkpoint_sellers=[10, 67], settings={k: list(v) for k, v in format_lane.OPTIONS.items()},
                 roster_sha256=sha(packed(records)), frame_request_sha256=hosted.digest(FRAME/"requests.jsonl"),
                 primary="Original 5-example trial unchanged. This supplemental experiment was requested after the pilot.",
                 contrasts="Real minus matched at each length, and its paired change versus five. Resample 67 whole sellers.",
