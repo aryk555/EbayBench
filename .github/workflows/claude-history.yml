@@ -1,0 +1,29 @@
+name: Test Claude on five and ten earlier decisions
+on:
+  push:
+    paths: [".github/workflows/claude-history.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-claude-length
+  cancel-in-progress: false
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 0}
+      - name: Run four blinded conditions and replay every native response
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set -euo pipefail
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          python3 -m venv "$RUNNER_TEMP/claude"
+          py="$RUNNER_TEMP/claude/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          "$py" -u benchmark/claude_history.py run
+          "$py" benchmark/claude_history.py score
