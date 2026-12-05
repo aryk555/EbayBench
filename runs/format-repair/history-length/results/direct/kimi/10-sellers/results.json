@@ -1,0 +1,205 @@
+{
+  "actual": {
+    "accept": 22,
+    "counter": 8
+  },
+  "lengths": {
+    "5": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 17,
+        "valid": 30
+      },
+      "own": {
+        "correct": 23,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          43.333333333333336
+        ],
+        "difference_pp": 20.0,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "10": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -23.333333333333332,
+          33.333333333333336
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 3.3333333333333335,
+        "familywise_95_bonferroni_pp": [
+          -26.666666666666668,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 20,
+        "valid": 30
+      },
+      "own": {
+        "correct": 27,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 13.333333333333334,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          33.333333333333336
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          3.3333333333333335,
+          43.333333333333336
+        ],
+        "difference_pp": 23.333333333333332,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "15": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -26.666666666666668,
+          30.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          -30.0,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 20,
+        "valid": 30
+      },
+      "own": {
+        "correct": 26,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          26.666666666666668
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 10.0,
+        "familywise_95_bonferroni_pp": [
+          -6.666666666666667,
+          30.0
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          0.0,
+          40.0
+        ],
+        "difference_pp": 20.0,
+        "offers": 30,
+        "sellers": 10
+      }
+    },
+    "20": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -20.0,
+          33.333333333333336
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 6.666666666666667,
+        "familywise_95_bonferroni_pp": [
+          -23.333333333333332,
+          36.666666666666664
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "matched": {
+        "correct": 19,
+        "valid": 30
+      },
+      "own": {
+        "correct": 27,
+        "valid": 30
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          -3.3333333333333335,
+          30.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 13.333333333333334,
+        "familywise_95_bonferroni_pp": [
+          -6.666666666666667,
+          33.333333333333336
+        ],
+        "offers": 30,
+        "sellers": 10
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          10.0,
+          46.666666666666664
+        ],
+        "difference_pp": 26.666666666666668,
+        "offers": 30,
+        "sellers": 10
+      }
+    }
+  },
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "offers": 30,
+  "predictions": 240,
+  "profile": "direct",
+  "raw_receipts_sha256": [
+    "6a43191222c6359f38402cebb6b5a47eb061d90f6b8b0eb7a5b38cf62ea02fcc",
+    "bd107862192f25c22da837c694bb2ffd3fd8a8e28fef641b37577a044f999c08"
+  ],
+  "sellers": 10
+}
