@@ -1,0 +1,17 @@
+{
+  "expected": 90,
+  "length_stops": 4,
+  "model": "Qwen/Qwen3.8-2.4T-A95B",
+  "output_tokens": 232548,
+  "passed": false,
+  "profile": "reasoning",
+  "provider": "qwen",
+  "received": 90,
+  "server_returned_reasoning": 90,
+  "status_code": 0,
+  "valid_per_arm": {
+    "matched5": 29,
+    "none": 30,
+    "own5": 27
+  }
+}
