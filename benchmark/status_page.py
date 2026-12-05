@@ -1,5 +1,6 @@
 """Build a front-page index of verified model/cohort reports without opening any answer key."""
 import json
+from pathlib import Path
 
 from analysis import digest
 from format_comparison import read_summary
@@ -16,13 +17,13 @@ MODELS = {
 ARMS = ("own5", "matched5", "none")
 
 
-def panel_rows(folders, profile):
+def panel_rows(folders, profile, repair_root=Path('runs/format-repair')):
     records = {}
     for folder in sorted(folders):
         diag_file = folder / "output_diagnostics.json"
         if not (folder / "source_proof.json").is_file() or not diag_file.is_file():
             continue
-        data, proof = read_summary(folder, profile)
+        data, proof = read_summary(folder, profile, repair_root)
         if digest(diag_file) != proof["outputs_sha256"][diag_file.name]:
             raise ValueError(f"Diagnostic checksum changed in {folder}.")
         diagnostics = json.loads(diag_file.read_text())["models"]
@@ -85,6 +86,24 @@ def main():
         else:
             folders = [f for family in ("deadline", "expanded") for f in (runs / family).glob("*_results")]
         lines.extend(panel_rows(folders, profile))
+
+    standalone = repaired / 'standalone-glm'
+    if (standalone / 'plan.json').is_file():
+        plan = (standalone / 'plan.json').relative_to(ROOT)
+        lines.extend(["## Separately qualified GLM deployment", "",
+                      f"GLM has an independent development gate and uses its own serving configuration. [Registered addendum]({plan})", ""])
+        if (standalone / 'qualification.json').is_file():
+            q = json.loads((standalone / 'qualification.json').read_text())
+            profile = q['profile']
+            lines.extend([f"Selected setting: {profile or 'neither qualified'}. "
+                          f"[Development replay]({standalone.relative_to(ROOT)}/qualification.json)", ""])
+            if profile:
+                lines.extend(panel_rows((standalone / 'results' / profile).glob('*_results'), profile,
+                                        standalone.relative_to(ROOT)))
+                for file in sorted((standalone/'history-length/results'/profile/'glm').glob('*/README.md')):
+                    lines.extend([f"[History length, {file.parent.name.replace('-', ' ')}]({file.relative_to(ROOT)})", ""])
+        else:
+            lines.extend(["Awaiting development qualification.", ""])
 
     lines.extend(["## Same offers with a higher reasoning budget", "",
                   "Each linked sensitivity check reran all 180 conditions on the first 60 offers with 4,096 "
