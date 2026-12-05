@@ -1,0 +1,14 @@
+{
+  "provider": "modal",
+  "model": "zai-org/GLM-5.3-Flash",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+  "api": "chat",
+  "temperature": 0.0,
+  "effort": null,
+  "json_object": false,
+  "max_output_tokens": 1024,
+  "request_count": 60,
+  "prompt_set_sha256": "7bde94fdaf96a8d326e0e643f6232fbe16d78a04c543628301c077ea57c5bbd0",
+  "response_validation": "first provider response, strict JSON; invalid recorded as incorrect",
+  "max_attempts_per_invocation": 3
+}

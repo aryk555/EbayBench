@@ -1,0 +1,16 @@
+{
+  "cohort": "expanded",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+  "frame_sha256": "fbf793ac1208adceb651e8131e9ff0cee5bd6227c902627b140bd3378923780c",
+  "github_run_attempt": "1",
+  "github_run_id": "47562371979",
+  "github_sha": "b40eb167500105abfe7e652db9504d22fd7a3666",
+  "model": "zai-org/GLM-5.3-Flash",
+  "outstanding": 2824,
+  "phase": "interrupted",
+  "planned": 9204,
+  "shards": 154,
+  "task": "glm",
+  "terminal": 6380,
+  "utc": "2026-12-05T21:01:48.505359+00:00"
+}

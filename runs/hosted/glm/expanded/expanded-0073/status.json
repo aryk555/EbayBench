@@ -1,0 +1,13 @@
+{
+  "phase": "complete",
+  "model": "zai-org/GLM-5.3-Flash",
+  "provider": "modal",
+  "utc": "2026-12-05T20:43:35.664845+00:00",
+  "planned": 60,
+  "terminal": 60,
+  "valid": 53,
+  "invalid": 7,
+  "pending": 0,
+  "session_terminal_per_minute": 96.07,
+  "remaining_minutes_at_session_rate": 0.0
+}
