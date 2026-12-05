@@ -51,8 +51,8 @@ This secondary roster was frozen during collection using the original dispatch o
 
 Each original model needs 1,035 predictions for 345 offers. These are recorded lower bounds.
 
-- Astra: 858/1,035 recorded.
-- Luna: 857/1,035 recorded.
+- Astra: 884/1,035 recorded.
+- Luna: 883/1,035 recorded.
 - Claude Opus 5.5: 1,035/1,035 recorded. Settled Claude API use including development: USD 3.13.
 - GLM uses its separately qualified 32,768-token serving configuration. [Raw development qualification](runs/format-repair/standalone-glm/qualification.json).
 
