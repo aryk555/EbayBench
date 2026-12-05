@@ -92,6 +92,11 @@ def body(settings, text):
         data = {"model": model, "messages": [{"role": "user", "content": text}], "max_tokens": limit}
         if settings["json_object"]:
             data["response_format"] = {"type": "json_object"}
+        if settings.get("output_mode") in ("schema", "schema-direct"):
+            data["response_format"] = {"type": "json_schema", "json_schema": {
+                "name": "prediction", "strict": True, "schema": SCHEMA}}
+            if settings["output_mode"] == "schema-direct":
+                data["chat_template_kwargs"] = {"enable_thinking": False, "thinking": False}
     if settings["effort"]:
         if api == "responses":
             data["reasoning"] = {"effort": settings["effort"]}
@@ -331,6 +336,10 @@ def run(args):
         response_validation="first provider response, strict JSON; invalid recorded as incorrect",
         max_attempts_per_invocation=args.attempts,
     )
+    if getattr(args, "output_mode", None):
+        if api != "chat" or args.json_object:
+            raise ValueError("Constrained output requires the chat API without JSON-object mode.")
+        settings["output_mode"] = args.output_mode
     if args.check:
         print(
             packed(
@@ -544,6 +553,8 @@ def main():
         help="Only run the first N frozen inputs; omit to resume the full frame later",
     )
     ap.add_argument("--effort", help="Send provider-native reasoning effort, such as low")
+    ap.add_argument("--output-mode", choices=["schema", "schema-direct"],
+                    help="Request the prediction JSON schema; schema-direct also requests disabled thinking.")
     ap.add_argument("--temperature", type=float, help="Omit for the provider default")
     ap.add_argument(
         "--json-object", action="store_true", help="Enable JSON object mode on compatible chat endpoints"
