@@ -1,0 +1,51 @@
+{
+  "scoring_plan_sha256": "8b39f48cc684a861d295e2d7aa782f65129950877228e1969f2fb5c5fdaa7a3c",
+  "cohort": "stage20",
+  "models": {
+    "zai-org/GLM-5.3-Flash": {
+      "sources": [
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0000/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "947920b72fa3502b89e312a75778605a27c13f8da6d6ffa384a33e1389f2339f",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "741ff999475ec4d93d3a0828b45fb239624c12a729e703d5eaee2cde91448a6a"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0001/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "7762d1a01e70bfb497413b5d7cb067a3fe04824fb74e797dc01755642157bdb7",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "12cba4c0c76b606e941403cf3efd1fa3e8d7dcda1c8f51fd165cd92ccd5f7ec0"
+        },
+        {
+          "path": "runs/format-repair/standalone-glm/test/direct32768/glm/deadline/stage20-0002/predictions.jsonl",
+          "selected_rows": 60,
+          "selected_bytes_sha256": "2f1a52167920edaaa398b273b4de63807d4a771633c1320f7faba20c94d899f3",
+          "interface": "Modal chat completions",
+          "endpoint": "https://aryankhattar5--ep-ebaybench-glm-flash-server.us-west.modal.direct/v1/chat/completions",
+          "settings_sha256": "f207b67469e1bc8c4b8fe745aa183b1488712aeb441889c0811fcf3ecea96950"
+        }
+      ],
+      "model_ids_echoed": {
+        "zai-org/GLM-5.3-Flash": 180
+      },
+      "snapshot_sha256": "a74bb6466f53989d99a1b9e9bea50c84a3dd95c9edba3707f7e46d7b1aab6f28"
+    }
+  },
+  "outputs_sha256": {
+    "README.md": "e188a338d79c57655be425cc02c15f48c27b46adf48470bad0a2e64fdb203478",
+    "accuracy.pdf": "9609aed13402e5ba6f220623962237549750efb482c8cd5b24637cf9cc6bbe5c",
+    "accuracy.png": "ea0b0f9a76918d7187ed335fc3f2acf009a31f5f925d33d800201c4cfbc3edb4",
+    "case_scores.csv": "d0df0c3d4df8420d0d1d73edef721d34bc90811871615f7ad8dd179499f466e9",
+    "output_diagnostics.json": "ee4ead1347b3b0345717c1d549d62eb4d470b43a4940cd39d690a1bd44afef9b",
+    "report.md": "10721edd477ad5e30ff53264f2ea1119abfb3ee0d27d1aef512c648980f461fa",
+    "report.pdf": "7ede6df44478536764265dc59469172c22bd39c61e25e2175a74eaa26d0f6c42",
+    "results.json": "6f81760add8822e5a5b721271fc7116c2f13dde6402e014204d632ed771756da",
+    "scoring_plan.json": "e2e65421fd90b7adc1498964da6b048b5323602db0df209328457a55ec88becc"
+  },
+  "glm_qualification_sha256": "3fea03871e98461f4439ec04ecc041abe40330ee4e84d2f66c1d17bbea1de2b1",
+  "glm_addendum_sha256": "76d459b5c90d520bc2951b6a93b4ce5ee7bdf9ce5f29c8833446d71541069b4a"
+}
