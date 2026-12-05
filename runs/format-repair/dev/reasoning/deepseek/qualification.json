@@ -1,0 +1,13 @@
+{
+  "expected": 90,
+  "length_stops": 0,
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "output_tokens": 1129,
+  "passed": false,
+  "profile": "reasoning",
+  "provider": "deepseek",
+  "received": 90,
+  "server_returned_reasoning": 90,
+  "status_code": 0,
+  "valid_per_arm": {}
+}

@@ -1,0 +1,15 @@
+{
+  "provider": "modal",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "endpoint": "https://aryankhattar5--ep-ebaybench-deepseek-flash-server.us-west.modal.direct/v1/chat/completions",
+  "api": "chat",
+  "temperature": 0.0,
+  "effort": null,
+  "json_object": false,
+  "max_output_tokens": 16384,
+  "request_count": 90,
+  "prompt_set_sha256": "4983334371e6f2ce45de2eef1a83d813f1bd11addc09b2d7a136177e70147d0b",
+  "response_validation": "first provider response, strict JSON; invalid recorded as incorrect",
+  "max_attempts_per_invocation": 3,
+  "output_mode": "schema"
+}
