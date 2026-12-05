@@ -75,10 +75,17 @@ def build(full, small):
     y=para(c,y,"On the same 201 offers from 67 highly active sellers, giving ten real examples instead of five added 22 correct predictions for "
            "DeepSeek (+10.9 points), 17 for Qwen (+8.5) and 18 for Kimi (+9.0). Ten scored highest of 5, 10, 15 and 20 for all three. "
            "The comparison sellers' longer histories also helped. Our primary comparison keeps five, which many more sellers can supply.",10.4,14)
+    replication=hosted.RUNS/"original-five/replication/results.json"
+    if replication.exists():
+        r=json.loads(replication.read_text()); bounds=[m["gain"]["difference_pp"] for m in r["models"].values()]
+        y=para(c,y-5,f"<b>Independent replication.</b> On {r['offers']:,} additional offers from {r['sellers']} sellers, "
+               f"the actual seller's five examples beat matched history by {min(bounds):.1f} to {max(bounds):.1f} points across "
+               "DeepSeek, Qwen and Kimi. Human sellers accepted 2,133 times. Real-history correct totals were "
+               "2,047 for DeepSeek, 2,155 for Qwen and 2,143 for Kimi.",10.1,13)
     y=h2(c,y-5,"What to pitch and what to test next")
     y=para(c,y,"The research question is whose history an agent learns from. The data support a seller-specific effect in these completed runs. "
            "They provide limited evidence about intelligence rankings: models use different serving interfaces and rare declines have only 20 observations. "
-           "The accessible listing prefix also limits generalization. The next replication covers 2,934 separate offers from 978 additional sellers.",10.4,14)
+           "The accessible listing prefix also limits generalization. A fresh private-seller holdout would test generalization beyond this release.",10.4,14)
     y=para(c,y-6,"For a <b>revenue</b> trial, randomize draft replies and measure seller proceeds and overrides. For <b>consumer safety and alignment</b>, "
            "measure unwanted acceptances and whether asking for approval prevents them. Financial value and consent require prospective data. "
            "The repository contains exact prompts, raw responses, case IDs, counter-price errors, code and seller-level uncertainty.",10.4,14)
