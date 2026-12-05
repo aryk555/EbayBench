@@ -1,0 +1,218 @@
+{
+  "actual": {
+    "accept": 151,
+    "counter": 43,
+    "decline": 7
+  },
+  "lengths": {
+    "5": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "matched": {
+        "correct": 139,
+        "valid": 199
+      },
+      "own": {
+        "correct": 156,
+        "valid": 198
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 0.0,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          0.0
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          0.4975124378109453,
+          16.417910447761194
+        ],
+        "difference_pp": 8.457711442786069,
+        "offers": 201,
+        "sellers": 67
+      }
+    },
+    "10": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -1.492537313432836,
+          10.447761194029852
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 4.477611940298507,
+        "familywise_95_bonferroni_pp": [
+          -2.487562189054726,
+          11.940298507462687
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "matched": {
+        "correct": 141,
+        "valid": 198
+      },
+      "own": {
+        "correct": 167,
+        "valid": 199
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.9950248756218906,
+          9.950248756218905
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 5.472636815920398,
+        "familywise_95_bonferroni_pp": [
+          0.0,
+          11.442786069651742
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          6.467661691542289,
+          19.90049751243781
+        ],
+        "difference_pp": 12.935323383084578,
+        "offers": 201,
+        "sellers": 67
+      }
+    },
+    "15": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -4.975124378109452,
+          8.955223880597014
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 1.9900497512437811,
+        "familywise_95_bonferroni_pp": [
+          -6.965174129353234,
+          10.447761194029852
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "matched": {
+        "correct": 151,
+        "valid": 201
+      },
+      "own": {
+        "correct": 172,
+        "valid": 200
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          3.482587064676617,
+          12.935323383084578
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 7.960199004975125,
+        "familywise_95_bonferroni_pp": [
+          2.487562189054726,
+          13.930348258706468
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          4.477611940298507,
+          16.417910447761194
+        ],
+        "difference_pp": 10.447761194029852,
+        "offers": 201,
+        "sellers": 67
+      }
+    },
+    "20": {
+      "gain_change_vs_five": {
+        "bootstrap_95_pp": [
+          -8.457711442786069,
+          6.965174129353234
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": -0.4975124378109453,
+        "familywise_95_bonferroni_pp": [
+          -10.447761194029852,
+          8.457711442786069
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "matched": {
+        "correct": 150,
+        "valid": 199
+      },
+      "own": {
+        "correct": 166,
+        "valid": 199
+      },
+      "own_change_vs_five": {
+        "bootstrap_95_pp": [
+          0.0,
+          10.447761194029852
+        ],
+        "comparisons_in_family": 3,
+        "difference_pp": 4.975124378109452,
+        "familywise_95_bonferroni_pp": [
+          -1.492537313432836,
+          11.442786069651742
+        ],
+        "offers": 201,
+        "sellers": 67
+      },
+      "seller_gain": {
+        "bootstrap_95_pp": [
+          1.9900497512437811,
+          14.427860696517413
+        ],
+        "difference_pp": 7.960199004975125,
+        "offers": 201,
+        "sellers": 67
+      }
+    }
+  },
+  "model": "zai-org/GLM-5.3-Flash",
+  "offers": 201,
+  "predictions": 1608,
+  "profile": "direct32768",
+  "raw_receipts_sha256": [
+    "9068f0343eaf03ac10ae0cf274ad853fa320035aaa10b616f79fb98108b75333",
+    "d53a500abc26f0ae8d38a26b3446728bf56d1eca27bbb001bb625949cba7a384",
+    "7e73ec068c95073c6b5005b5a25ca1154d79b194bd347827f15d1a606a0bea3a",
+    "a6218a533bcd66392571532aae7f641b8e470d3b7d16c55d43e20ad71d677ca4",
+    "6a248e58630a51473566eaa5987ca7c3b2d78c3c35ecda43c9cbcc5dee1335dd",
+    "3dd919149de26b45b1cde0b93eec921a3ba1b3ac15425159c1e266f59402e4c4",
+    "bf313eee0397ae62c582c8b9780570e3e07e7a4848487f1a050326eb17a19bfa",
+    "fc628b36c222eac4d9cde844df12cbaae860330fa2a6f02f8740b42e1d2f488c",
+    "7323525ae9f982faef2a63e40876c8dbf3f57824ef219be5384c331e3fabedf4",
+    "a353ccba1a50211506d9fadabcba070d9600f2c737f71ff58923d4a57a7e6f8c",
+    "f5113b9befcc840a8b338c34675ec101ac4ed2d41e70bceda5a83af26b62e094",
+    "50d6f35e58645e0fff961c9fab4ff22bdabb6fafa397ae982f9d13801f7f7b7b",
+    "f13a0fbee71a10ce70627487983b49e83ba9c3a45473091582e6241f5e612184",
+    "4af5ea020e31d4734c0229c179d9d27966a6a1bf58ac7738a674f0393e882f2e"
+  ],
+  "sellers": 67
+}
