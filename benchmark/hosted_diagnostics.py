@@ -69,7 +69,11 @@ def produce(folder, summary, model_files):
             if isinstance(body,str):
                 try:
                     provider=json.loads(body)
-                    reason=provider['choices'][0].get('finish_reason') or 'not disclosed'
+                    if rec.get('provider') == 'anthropic':
+                        stop = provider.get('stop_reason')
+                        reason = 'length' if stop == 'max_tokens' else (stop or 'not disclosed')
+                    else:
+                        reason=provider['choices'][0].get('finish_reason') or 'not disclosed'
                 except (ValueError, KeyError, TypeError, IndexError):
                     pass
             d['finish_reasons'][reason]+=1
