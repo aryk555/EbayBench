@@ -1,0 +1,37 @@
+name: Package the verified hackathon submission
+on:
+  push:
+    paths: [".github/workflows/hackathon-release.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ebaybench-hackathon-release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {ref: main, fetch-depth: 1}
+      - name: Seal a downloadable release that replays the native outputs
+        run: |
+          set -euo pipefail
+          tag=hackathon-345-four-60-seven-v1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          for pass in $(seq 1 80); do
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            if test -f runs/original-five/hackathon/sources.json && python -c 'import json; d=json.load(open("runs/original-five/hackathon/sources.json")); assert len(d["full_models"]) >= 4 and len(d["nested_models"]) == 7' 2>/dev/null; then break; fi
+            sleep 20
+          done
+          python -c 'import json; d=json.load(open("runs/original-five/hackathon/sources.json")); assert len(d["full_models"]) >= 4 and len(d["nested_models"]) == 7'
+          python3 -m venv "$RUNNER_TEMP/pack"
+          py="$RUNNER_TEMP/pack/bin/python"
+          "$py" -m pip install --disable-pip-version-check -r benchmark/report-requirements.txt
+          "$py" benchmark/replay_claude_release.py deadline
+          "$py" benchmark/release_zip.py --output "$RUNNER_TEMP/EbayBench.zip" --verify
+          gh release create "$tag" --target "$(git rev-parse HEAD)" --title "Hackathon report: 345-offer full comparisons and seven models on 60 offers" --notes-file RUN_STATUS.md "$RUNNER_TEMP/EbayBench.zip" runs/original-five/hackathon/report.pdf
