@@ -90,6 +90,8 @@ def body(settings, text):
         }
     else:
         data = {"model": model, "messages": [{"role": "user", "content": text}], "max_tokens": limit}
+        if api == "anthropic" and settings.get("output_mode") == "anthropic-schema":
+            data["output_config"] = {"format": {"type": "json_schema", "schema": SCHEMA}}
         if settings["json_object"]:
             data["response_format"] = {"type": "json_object"}
         if settings.get("output_mode") in ("schema", "schema-direct"):
@@ -100,6 +102,8 @@ def body(settings, text):
     if settings["effort"]:
         if api == "responses":
             data["reasoning"] = {"effort": settings["effort"]}
+        elif api == "anthropic":
+            data.setdefault("output_config", {})["effort"] = settings["effort"]
         elif api == "chat":
             data["reasoning_effort"] = settings["effort"]
     if settings["temperature"] is not None:
@@ -320,7 +324,7 @@ def run(args):
         raise ValueError(
             "Supply an HTTPS inference endpoint without URL credentials or query parameters"
         )
-    if args.effort and api == "anthropic" or args.json_object and api != "chat":
+    if args.json_object and api != "chat":
         raise ValueError("Requested generation setting is incompatible with this provider API")
     settings = dict(
         provider=args.provider,
@@ -337,8 +341,10 @@ def run(args):
         max_attempts_per_invocation=args.attempts,
     )
     if getattr(args, "output_mode", None):
-        if api != "chat" or args.json_object:
-            raise ValueError("Constrained output requires the chat API without JSON-object mode.")
+        allowed = (api == "chat" and args.output_mode in ("schema", "schema-direct")) or (
+            api == "anthropic" and args.output_mode == "anthropic-schema")
+        if not allowed or args.json_object:
+            raise ValueError("Constrained output mode is incompatible with the selected API.")
         settings["output_mode"] = args.output_mode
     if args.check:
         print(
@@ -553,7 +559,7 @@ def main():
         help="Only run the first N frozen inputs; omit to resume the full frame later",
     )
     ap.add_argument("--effort", help="Send provider-native reasoning effort, such as low")
-    ap.add_argument("--output-mode", choices=["schema", "schema-direct"],
+    ap.add_argument("--output-mode", choices=["schema", "schema-direct", "anthropic-schema"],
                     help="Request the prediction JSON schema; schema-direct also requests disabled thinking.")
     ap.add_argument("--temperature", type=float, help="Omit for the provider default")
     ap.add_argument(
