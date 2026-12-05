@@ -1,0 +1,79 @@
+name: Run Kimi and GLM on the frozen offers
+on:
+  push:
+    paths:
+      - '.github/workflows/open-expansion.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compute:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [kimi, glm]
+    concurrency:
+      group: funded-ebaybench-${{ matrix.task }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      TASK: ${{ matrix.task }}
+      QWEN_MODEL_ID: Qwen/Qwen3.8-2.4T-A95B
+      QWEN_MODEL_URL: https://aryankhattar5--ep-ebaybench-qwen-max-server.us-west.modal.direct/v1/chat/completions
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Run independent model API requests or build the registered frame
+        env:
+          MODAL_MODEL_KEY: ${{ secrets.MODAL_MODEL_KEY }}
+        run: |
+          set -euo pipefail
+          git config user.name EbayBench
+          git config user.email ebaybench@users.noreply.github.com
+          save_progress() {
+            git add runs
+            git diff --cached --quiet && return 0
+            git commit -m "Record ${TASK} ${1} for run ${GITHUB_RUN_ID}"
+            for attempt in 1 2 3 4; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && return 0
+              sleep 3
+            done
+            return 1
+          }
+          if test "$TASK" = build-frame; then
+            result=0
+            python3 -u benchmark/hosted.py build-frame full || result=$?
+            save_progress full-frame
+            exit "$result"
+          fi
+          for n in $(seq 1 50); do
+            if test -f runs/deadline/six_stage20_plan.json && grep -q 'EXTRA_MODELS' benchmark/hosted.py; then break; fi
+            git pull --ff-only origin main
+            sleep 8
+          done
+          test -f runs/deadline/six_stage20_plan.json
+          for cohort in stage20 deadline expanded; do
+            echo "Beginning $TASK $cohort"
+            result=0
+            python3 -u benchmark/hosted.py "$TASK" "$cohort" || result=$?
+            save_progress "$cohort"
+            if test "$result" != 0; then exit "$result"; fi
+          done
+          if test -f runs/full/frame_audit.json; then
+            result=0
+            python3 -u benchmark/hosted.py "$TASK" full || result=$?
+            save_progress full
+            exit "$result"
+          fi
+      - name: Preserve returned responses and audit receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ebaybench-${{ matrix.task }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            runs/hosted/${{ matrix.task }}
+            runs/full
+          if-no-files-found: ignore
+          retention-days: 14
