@@ -1,0 +1,251 @@
+{
+  "interpretation": "Both generations must have schema-valid terminal output for a case to enter this post-hoc comparison. Dropping cases based on model output changes the population. The strict preregistered scores remain primary.",
+  "models": {
+    "gpt-6.2-astra": {
+      "arms": {
+        "none": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "matched5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "own5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 345,
+          "correct_left": 265,
+          "correct_right": 211,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 15.652173913043478,
+          "bootstrap_95_pp": [
+            8.695652173913043,
+            22.608695652173914
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 345,
+          "correct_left": 265,
+          "correct_right": 131,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 38.84057971014493,
+          "bootstrap_95_pp": [
+            31.304347826086957,
+            46.3768115942029
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    },
+    "gpt-5.6-luna": {
+      "arms": {
+        "none": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "matched5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        },
+        "own5": {
+          "n": 345,
+          "valid": 345,
+          "invalid": 0,
+          "finish_reasons": {
+            "not disclosed": 345
+          },
+          "invalid_finish_reasons": {}
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 345,
+          "correct_left": 265,
+          "correct_right": 209,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 16.231884057971016,
+          "bootstrap_95_pp": [
+            9.27536231884058,
+            23.18840579710145
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 345,
+          "correct_left": 265,
+          "correct_right": 85,
+          "sellers_with_valid_pairs": 115,
+          "difference_pp": 52.17391304347826,
+          "bootstrap_95_pp": [
+            43.47826086956522,
+            60.29710144927473
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "arms": {
+        "matched5": {
+          "n": 345,
+          "valid": 215,
+          "invalid": 130,
+          "finish_reasons": {
+            "stop": 215,
+            "length": 130
+          },
+          "invalid_finish_reasons": {
+            "length": 130
+          }
+        },
+        "none": {
+          "n": 345,
+          "valid": 107,
+          "invalid": 238,
+          "finish_reasons": {
+            "length": 238,
+            "stop": 107
+          },
+          "invalid_finish_reasons": {
+            "length": 238
+          }
+        },
+        "own5": {
+          "n": 345,
+          "valid": 240,
+          "invalid": 105,
+          "finish_reasons": {
+            "stop": 239,
+            "length": 106
+          },
+          "invalid_finish_reasons": {
+            "length": 105
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 170,
+          "correct_left": 150,
+          "correct_right": 139,
+          "sellers_with_valid_pairs": 90,
+          "difference_pp": 6.470588235294118,
+          "bootstrap_95_pp": [
+            0.6211180124223602,
+            12.571428571428571
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 77,
+          "correct_left": 67,
+          "correct_right": 15,
+          "sellers_with_valid_pairs": 56,
+          "difference_pp": 67.53246753246754,
+          "bootstrap_95_pp": [
+            50.68493150684932,
+            83.05149934810946
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "arms": {
+        "matched5": {
+          "n": 345,
+          "valid": 197,
+          "invalid": 148,
+          "finish_reasons": {
+            "stop": 197,
+            "length": 148
+          },
+          "invalid_finish_reasons": {
+            "length": 148
+          }
+        },
+        "none": {
+          "n": 345,
+          "valid": 135,
+          "invalid": 210,
+          "finish_reasons": {
+            "length": 210,
+            "stop": 135
+          },
+          "invalid_finish_reasons": {
+            "length": 210
+          }
+        },
+        "own5": {
+          "n": 345,
+          "valid": 226,
+          "invalid": 119,
+          "finish_reasons": {
+            "length": 120,
+            "stop": 225
+          },
+          "invalid_finish_reasons": {
+            "length": 119
+          }
+        }
+      },
+      "paired_valid_sensitivity": {
+        "own5_minus_matched5": {
+          "valid_exact_pairs": 147,
+          "correct_left": 132,
+          "correct_right": 122,
+          "sellers_with_valid_pairs": 84,
+          "difference_pp": 6.802721088435374,
+          "bootstrap_95_pp": [
+            0.7246376811594203,
+            13.235294117647058
+          ],
+          "draws_with_at_least_one_pair": 20000
+        },
+        "own5_minus_none": {
+          "valid_exact_pairs": 100,
+          "correct_left": 88,
+          "correct_right": 12,
+          "sellers_with_valid_pairs": 67,
+          "difference_pp": 76.0,
+          "bootstrap_95_pp": [
+            63.63636363636363,
+            86.91588785046729
+          ],
+          "draws_with_at_least_one_pair": 20000
+        }
+      }
+    }
+  }
+}

@@ -10,16 +10,18 @@ Each submitted decision is compared with the historical seller's actual manual r
 
 DeepSeek, Qwen and Kimi qualified for direct answers on separate development offers. Astra and Luna reuse their original Codex calls on the same small cohort.
 
-[Change from the original format](runs/format-repair/comparison/direct/README.md)
+[Five-model brief](runs/format-repair/final/report.pdf) · [Change from the original format](runs/format-repair/comparison/direct/README.md)
 
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
 | 2,934 | [DeepSeek Flash](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2047 / 1707 / 782 | 2934 / 2934 / 2934 | +11.6 pp (+9.2 to +14.0) |
 | 2,934 | [Qwen 3.8](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2155 / 1825 / 647 | 2934 / 2934 / 2934 | +11.2 pp (+8.8 to +13.6) |
 | 2,934 | [Kimi K3.1 Pro](runs/format-repair/results/direct/three_direct_expanded_results/README.md) | 2143 / 1813 / 912 | 2934 / 2934 / 2934 | +11.2 pp (+8.8 to +13.7) |
-| 345 | [DeepSeek Flash](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
-| 345 | [Qwen 3.8](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
-| 345 | [Kimi K3.1 Pro](runs/format-repair/results/direct/modal_only_deadline_results/README.md) | 252 / 206 / 90 | 345 / 345 / 345 | +13.3 pp (+6.1 to +20.6) |
+| 345 | [Astra](runs/format-repair/results/direct/five_direct_deadline_results/README.md) | 265 / 211 / 131 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.6) |
+| 345 | [Luna](runs/format-repair/results/direct/five_direct_deadline_results/README.md) | 265 / 209 / 85 | 345 / 345 / 345 | +16.2 pp (+9.3 to +23.2) |
+| 345 | [DeepSeek Flash](runs/format-repair/results/direct/five_direct_deadline_results/README.md) | 245 / 191 / 71 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.9) |
+| 345 | [Qwen 3.8](runs/format-repair/results/direct/five_direct_deadline_results/README.md) | 259 / 193 / 66 | 345 / 345 / 345 | +19.1 pp (+12.2 to +26.1) |
+| 345 | [Kimi K3.1 Pro](runs/format-repair/results/direct/five_direct_deadline_results/README.md) | 252 / 206 / 90 | 345 / 345 / 345 | +13.3 pp (+6.1 to +20.6) |
 | 60 | [Astra](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 48 / 36 / 17 | 60 / 60 / 60 | +20.0 pp (+0.0 to +40.0) |
 | 60 | [Luna](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 50 / 36 / 13 | 60 / 60 / 60 | +23.3 pp (+5.0 to +43.3) |
 | 60 | [DeepSeek Flash](runs/format-repair/results/direct/five_direct_stage20_results/README.md) | 47 / 33 / 10 | 60 / 60 / 60 | +23.3 pp (+8.3 to +38.3) |
@@ -39,10 +41,12 @@ The Modal endpoints shared a 1,024-token generation budget. Invalid final replie
 | Real offers | Model | Correct, real / similar / none | Valid, real / similar / none | Real minus similar (95% seller interval) |
 |---:|---|---:|---:|---:|
 | 2,934 | [Kimi K3.1 Pro](runs/expanded/kimi_expanded_results/README.md) | 1710 / 1472 / 609 | 2115 / 2083 / 1951 | +8.1 pp (+5.8 to +10.5) |
-| 345 | [DeepSeek Flash](runs/deadline/deepseek_deadline_results/README.md) | 210 / 164 / 26 | 240 / 215 / 107 | +13.3 pp (+6.7 to +20.0) |
-| 345 | [Qwen 3.8](runs/deadline/qwen_deadline_results/README.md) | 199 / 155 / 21 | 226 / 197 / 135 | +12.8 pp (+5.8 to +19.7) |
-| 345 | [Kimi K3.1 Pro](runs/deadline/kimi_deadline_results/README.md) | 212 / 175 / 65 | 250 / 237 / 249 | +10.7 pp (+3.5 to +18.0) |
-| 345 | [GLM 5.3 Flash](runs/deadline/glm_deadline_results/README.md) | 238 / 187 / 84 | 308 / 298 / 313 | +14.8 pp (+7.2 to +22.3) |
+| 345 | [Astra](runs/deadline/six_deadline_results/README.md) | 265 / 211 / 131 | 345 / 345 / 345 | +15.7 pp (+8.7 to +22.6) |
+| 345 | [Luna](runs/deadline/six_deadline_results/README.md) | 265 / 209 / 85 | 345 / 345 / 345 | +16.2 pp (+9.3 to +23.2) |
+| 345 | [DeepSeek Flash](runs/deadline/six_deadline_results/README.md) | 210 / 164 / 26 | 240 / 215 / 107 | +13.3 pp (+6.7 to +20.0) |
+| 345 | [Qwen 3.8](runs/deadline/six_deadline_results/README.md) | 199 / 155 / 21 | 226 / 197 / 135 | +12.8 pp (+5.8 to +19.7) |
+| 345 | [Kimi K3.1 Pro](runs/deadline/six_deadline_results/README.md) | 212 / 175 / 65 | 250 / 237 / 249 | +10.7 pp (+3.5 to +18.0) |
+| 345 | [GLM 5.3 Flash](runs/deadline/six_deadline_results/README.md) | 238 / 187 / 84 | 308 / 298 / 313 | +14.8 pp (+7.2 to +22.3) |
 | 60 | [Astra](runs/deadline/six_stage20_results/README.md) | 48 / 36 / 17 | 60 / 60 / 60 | +20.0 pp (+0.0 to +40.0) |
 | 60 | [Luna](runs/deadline/six_stage20_results/README.md) | 50 / 36 / 13 | 60 / 60 / 60 | +23.3 pp (+5.0 to +43.3) |
 | 60 | [DeepSeek Flash](runs/deadline/six_stage20_results/README.md) | 38 / 30 / 5 | 43 / 35 / 21 | +13.3 pp (-5.0 to +31.7) |

@@ -1,5 +1,7 @@
 {
   "full_models": [
+    "gpt-6.2-astra",
+    "gpt-5.6-luna",
     "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "Qwen/Qwen3.8-2.4T-A95B",
     "moonshotai/Kimi-K3.1-Pro",
@@ -7,7 +9,7 @@
   ],
   "full_offers": 345,
   "full_proofs": {
-    "runs/format-repair/results/direct/modal_only_deadline_results": "ea761ae787e9de3658ae2ad0268d2a67ca4f8f067dd369b04c5c402428fb9034",
+    "runs/format-repair/results/direct/five_direct_deadline_results": "0a4f556f3f85eb209c1edce90d84fe150fa227ad5a354ac3a19fab2a45e78c3b",
     "runs/claude/results/deadline": "d8ccd58012157de925c12f4cab57cc028fc4a93edbcc1e7fc8527f782752be63"
   },
   "nested_models": [
