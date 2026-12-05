@@ -7,18 +7,20 @@
     "stage20": {
       "required_per_model": 180,
       "received": {
-        "gpt-6.2-astra": 150,
-        "gpt-5.6-luna": 146
+        "gpt-6.2-astra": 180,
+        "gpt-5.6-luna": 180
       }
     },
     "bounded115": {
       "required_per_model": 1035,
       "received": {
-        "gpt-6.2-astra": 150,
-        "gpt-5.6-luna": 146
+        "gpt-6.2-astra": 200,
+        "gpt-5.6-luna": 180
       }
     }
   },
-  "completed_reports": [],
-  "last_progress_utc": "2026-12-05T19:41:05+00:00"
+  "completed_reports": [
+    "stage20"
+  ],
+  "last_progress_utc": "2026-12-05T19:48:10+00:00"
 }
