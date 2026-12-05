@@ -2032,6 +2032,113 @@
       }
     }
   },
+  "post_hoc_accept_reference": {
+    "gpt-6.2-astra": {
+      "constant_correct": 49,
+      "own_correct": 48,
+      "non_accepts_correct": 7,
+      "accepts_missed": 8,
+      "own_minus_constant": {
+        "difference_pp": -1.6666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -11.666666666666666,
+          8.374999999996362
+        ]
+      }
+    },
+    "gpt-5.6-luna": {
+      "constant_correct": 49,
+      "own_correct": 50,
+      "non_accepts_correct": 6,
+      "accepts_missed": 5,
+      "own_minus_constant": {
+        "difference_pp": 1.6666666666666667,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -8.333333333333334,
+          13.333333333333334
+        ]
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "constant_correct": 49,
+      "own_correct": 47,
+      "non_accepts_correct": 7,
+      "accepts_missed": 9,
+      "own_minus_constant": {
+        "difference_pp": -3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -15.0,
+          8.333333333333334
+        ]
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "constant_correct": 49,
+      "own_correct": 47,
+      "non_accepts_correct": 4,
+      "accepts_missed": 6,
+      "own_minus_constant": {
+        "difference_pp": -3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -11.666666666666666,
+          5.0
+        ]
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "constant_correct": 49,
+      "own_correct": 47,
+      "non_accepts_correct": 6,
+      "accepts_missed": 8,
+      "own_minus_constant": {
+        "difference_pp": -3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -16.666666666666668,
+          8.333333333333334
+        ]
+      }
+    },
+    "zai-org/GLM-5.3-Flash": {
+      "constant_correct": 49,
+      "own_correct": 46,
+      "non_accepts_correct": 5,
+      "accepts_missed": 8,
+      "own_minus_constant": {
+        "difference_pp": -5.0,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -16.666666666666668,
+          5.0
+        ]
+      }
+    },
+    "claude-opus-5-5": {
+      "constant_correct": 49,
+      "own_correct": 51,
+      "non_accepts_correct": 8,
+      "accepts_missed": 6,
+      "own_minus_constant": {
+        "difference_pp": 3.3333333333333335,
+        "offers": 60,
+        "sellers": 20,
+        "bootstrap_95_pp": [
+          -6.666666666666667,
+          13.333333333333334
+        ]
+      }
+    }
+  },
   "sources": {
     "runs/format-repair/results/direct/five_direct_stage20_results": "087b072d3f9cfcfc120dad235371b77c2bb33fe610c8ed2cef25f466553cf590",
     "runs/format-repair/standalone-glm/results/direct32768/glm_stage20_results": "e71915dd9d8bbc0f65be826f1c2561e4f127ef4530f547fb33600f30cb92f74c",

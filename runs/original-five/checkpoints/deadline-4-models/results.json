@@ -1195,6 +1195,68 @@
       }
     }
   },
+  "post_hoc_accept_reference": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "constant_correct": 264,
+      "own_correct": 245,
+      "non_accepts_correct": 44,
+      "accepts_missed": 63,
+      "own_minus_constant": {
+        "difference_pp": -5.507246376811594,
+        "offers": 345,
+        "sellers": 115,
+        "bootstrap_95_pp": [
+          -12.173913043478262,
+          1.1594202898550725
+        ]
+      }
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "constant_correct": 264,
+      "own_correct": 259,
+      "non_accepts_correct": 39,
+      "accepts_missed": 44,
+      "own_minus_constant": {
+        "difference_pp": -1.4492753623188406,
+        "offers": 345,
+        "sellers": 115,
+        "bootstrap_95_pp": [
+          -7.246376811594203,
+          4.3478260869565215
+        ]
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "constant_correct": 264,
+      "own_correct": 252,
+      "non_accepts_correct": 42,
+      "accepts_missed": 54,
+      "own_minus_constant": {
+        "difference_pp": -3.4782608695652173,
+        "offers": 345,
+        "sellers": 115,
+        "bootstrap_95_pp": [
+          -9.855072463768115,
+          2.608695652173913
+        ]
+      }
+    },
+    "claude-opus-5-5": {
+      "constant_correct": 264,
+      "own_correct": 267,
+      "non_accepts_correct": 48,
+      "accepts_missed": 45,
+      "own_minus_constant": {
+        "difference_pp": 0.8695652173913043,
+        "offers": 345,
+        "sellers": 115,
+        "bootstrap_95_pp": [
+          -5.217391304347826,
+          7.246376811594203
+        ]
+      }
+    }
+  },
   "sources": {
     "runs/format-repair/results/direct/modal_only_deadline_results": "ea761ae787e9de3658ae2ad0268d2a67ca4f8f067dd369b04c5c402428fb9034",
     "runs/claude/results/deadline": "d8ccd58012157de925c12f4cab57cc028fc4a93edbcc1e7fc8527f782752be63"
