@@ -739,6 +739,7 @@
       "shard": "test/paired-06/part-4"
     },
     {
+      "charge_micro_usd": 34612,
       "request_ids": [
         "0ab1068f86bb90eb344c3441",
         "84ba942c7c4f2827d46366bb",
@@ -752,6 +753,7 @@
         "52546845f03b97c14d383f4b"
       ],
       "reserve_micro_usd": 624936,
+      "returned": 10,
       "shard": "test/paired-06/part-5"
     }
   ],
